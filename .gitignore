@@ -7,6 +7,20 @@ dist/
 generated/*
 !generated/README.md
 !generated/manifest.json
+!generated/playlists-manifest.json
+!generated/catalog-manifest.json
+!generated/endpoints.json
+!generated/station-endpoints.json
+!generated/provenance.json
+!generated/review-required.json
+!generated/stations.json
+
+# Playlists are committed
+playlists/*
+!playlists/
+!playlists/**/
+!playlists/*.m3u
+!playlists/**/*.m3u
 
 # Reports are ephemeral
 reports/*
@@ -23,3 +37,4 @@ Thumbs.db
 .env.local
 *.key
 *.pem
+.catalog-dry-run/*
