@@ -3,7 +3,33 @@
   "locale": "de",
   "fallbackLocale": "en",
   "titleKey": "defaults.de.title",
-  "stationIds": [],
-  "collections": ["popular", "music", "news", "driving"],
+  "stationIds": [
+    "manual-bbn-radio-german",
+    "candidate-c0ef004cae4bdb6dd00d",
+    "candidate-c90534942c46a8db1253",
+    "candidate-a55f2ff90de821b6b52d",
+    "candidate-a888fea1fcdd61714bde",
+    "candidate-1fa80a23ee5c0db305a0",
+    "candidate-f1120c629b89ef133bfe",
+    "candidate-e02cfcf7bc73507599be",
+    "candidate-46f74001af25b93642df",
+    "candidate-e3ed3a50aa7086287f90",
+    "candidate-3e5d4240078caed58dca",
+    "candidate-1c4487238390681f44fb",
+    "candidate-0f867b6446c7c67f2acd",
+    "candidate-2fce16648d2d7dcce858",
+    "candidate-606de794bce443aa478f",
+    "candidate-c4dcf94dee872041c6ee",
+    "candidate-871753c6bbbfb3901519",
+    "candidate-b1bc66818ac00f1e7cae",
+    "candidate-cde44cea31c1bcff56aa",
+    "candidate-6f363f0a1e5b32867b43"
+  ],
+  "collections": [
+    "popular",
+    "music",
+    "news",
+    "driving"
+  ],
   "maximumVisibleStations": 20
 }

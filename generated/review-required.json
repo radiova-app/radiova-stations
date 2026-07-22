@@ -1,0 +1,290 @@
+[
+  {
+    "id": "candidate-979258fe1bb6a885085b",
+    "name": "[RMF SMOOTH JAZZ ] - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-1ee3bedc78cc78f87314",
+    "name": "011.FM - Jazz Collection - 192 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-7316d34042c082857aed",
+    "name": "011.FM - Smooth Jazz - 192 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-14879b441fcf2e391c3a",
+    "name": "1.FM - Adore Jazz Radio - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-9d75bf4ff19ee78c9121",
+    "name": "91.5 Jazz &amp; More | KUNV Las Vegas - 192 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-100e292da8a6a3bf187a",
+    "name": "95.5 Smooth Jazz Radio - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-8c7fbd7affb706f1cc5e",
+    "name": "96.9 The Oasis - 192 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-d346ee51ea77a4839706",
+    "name": "A Taste of Jazz - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-f0f0830fe761f77c97c2",
+    "name": "AceRadio-The Smooth Jazz Channel - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-efe479fc4f8b251bce62",
+    "name": "AceRadio-The Vocal Jazz Channel - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-c3bc2084cc13a65a5ce8",
+    "name": "BEST SMOOTH JAZZ - UK (LONDON) HOST ROD LUCAS - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-b93a545bcf304eb54775",
+    "name": "Brokenbeats.net - Atmospheric Drum&#039;n&#039;Base DNB s0urce - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-22f6bc4f21f10ccd1878",
+    "name": "Cool Jazz Florida - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-4428dd7705826fdef0e3",
+    "name": "Gdynia Radio - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-5c8aa11e5ff11578634f",
+    "name": "hr2 - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-254cd32db5b7abe1d646",
+    "name": "Jazz Cafe - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-8e6882708c73c848dace",
+    "name": "Jazz London Radio - 256 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-153fde871199742d28b4",
+    "name": "Jazz Lounge - 320 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-460f26e69d88c3b260cc",
+    "name": "JAZZ RADIO NATIONALE - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-9f5e4ae541636795f957",
+    "name": "Jazz Sakura - asia DREAM radio - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-7b22c55d2156a12b4d30",
+    "name": "jazzloft - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-102715379d44756fd23d",
+    "name": "JazzRadio (MRG.fm) - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-9a4cd62687118bf6bb03",
+    "name": "Lounge Motion FM - MotionFM.com - 96 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-0d16def491c11ee75711",
+    "name": "monstermusik - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-a9ff7f211c32fed7bb83",
+    "name": "My Station name - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-09a0f0e96d34adf77489",
+    "name": "no name - 96 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-4e9b1a2b8df10154ae52",
+    "name": "Qfm Jazz - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-e85b657fbdda1b3c15e2",
+    "name": "RADIO ESTILO LEBLON - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-36beadd95c6aa2b256ac",
+    "name": "Radio Radio Network - Marbella v2 - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-51d9442866ee0b7b587a",
+    "name": "SGR SMOOTH GROOVING - UK - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-4b3a7a94ad496e6f4a8f",
+    "name": "shalimar - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-fa05313e45d025e1e08c",
+    "name": "Smooth Groove Radio &quot;The Vibe&quot; - 320 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-1eb0ec0b4d222bc587c4",
+    "name": "Smooth Jazz - Tampa Bay - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-f808ced3c43ac02022ca",
+    "name": "Smooth Jazz - Tampa Bay HD - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-71f86cdf5d4a0c753dd5",
+    "name": "Smooth Jazz - Tampa Bay WJTB-DB - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-b5d47133e057bdee9acc",
+    "name": "Smooth Jazz Florida 64K - 64 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-480193cd94c825a50160",
+    "name": "Smooth Jazz Florida Plus HD - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-6ea578f7d32a1e20a5ea",
+    "name": "Smooth Jazz Florida Worldwide - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-489417473845899d17da",
+    "name": "Smooth Jazz Mix NYC - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-c935993903a384e01453",
+    "name": "Smooth Jazz Wave Sarasota HD - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-c302f677bdc6b35d44d7",
+    "name": "SmoothJazz.com Global - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-a3c27e7f2637676853d3",
+    "name": "SmoothLounge.com - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-154e8e85d7ae3fe1693b",
+    "name": "The Great American Songbook - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-6d4ef432eb67394214ac",
+    "name": "Unspecified name - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-e6643db1b728106c79dd",
+    "name": "UrbanRadio Smooth Jazz - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-968eca9bb22bee0b169d",
+    "name": "WDCB - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-bd194b0a49c0aeed687e",
+    "name": "WUCF - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  },
+  {
+    "id": "candidate-d1b4e583c175141cf4ec",
+    "name": "WUCF-HD2_Fallback - 128 kbit/s",
+    "reason": "locale_unresolved",
+    "detail": "Could not determine locale from language codes, country code, or source path"
+  }
+]

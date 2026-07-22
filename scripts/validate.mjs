@@ -1,5 +1,5 @@
 import { readFileSync, readdirSync, existsSync } from "fs";
-import { join, dirname } from "path";
+import { join, dirname, relative } from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -89,6 +89,66 @@ function validateTranslations(path, locale, knownKeys) {
   }
 }
 
+function listFilesRecursive(dir, suffix) {
+  const out = [];
+  if (!existsSync(dir)) return out;
+  for (const entry of readdirSync(dir, { withFileTypes: true })) {
+    const path = join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...listFilesRecursive(path, suffix));
+    else if (entry.isFile() && entry.name.endsWith(suffix)) out.push(path);
+  }
+  return out.sort();
+}
+
+function canonicalUrl(value) {
+  try {
+    const url = new URL(value);
+    url.hash = "";
+    return url.toString();
+  } catch {
+    return value;
+  }
+}
+
+function validateManualLayer() {
+  const stations = readJSON(join(ROOT, "manual", "stations.json"));
+  const defaults = readJSON(join(ROOT, "manual", "defaults.json"));
+  if (!stations || !defaults) return;
+  if (stations.schemaVersion !== 1) error("schemaVersion must be 1", "manual/stations.json#/schemaVersion");
+  if (!Array.isArray(stations.stations)) error("stations must be an array", "manual/stations.json#/stations");
+  const stationIds = new Set();
+  const endpointIds = new Set();
+  for (const [stationIndex, station] of (stations.stations || []).entries()) {
+    const stationPath = `manual/stations.json#/stations/${stationIndex}`;
+    if (!station.id) error("Station missing id", `${stationPath}/id`);
+    if (stationIds.has(station.id)) error(`Duplicate station id: ${station.id}`, `${stationPath}/id`);
+    stationIds.add(station.id);
+    if (!station.name) error("Station missing name", `${stationPath}/name`);
+    if (!Array.isArray(station.languageCodes)) error("languageCodes must be an array", `${stationPath}/languageCodes`);
+    if (!Array.isArray(station.endpoints)) error("endpoints must be an array", `${stationPath}/endpoints`);
+    const stationUrls = new Set();
+    for (const [endpointIndex, endpoint] of (station.endpoints || []).entries()) {
+      const endpointPath = `${stationPath}/endpoints/${endpointIndex}`;
+      if (!endpoint.id) error("Endpoint missing id", `${endpointPath}/id`);
+      if (endpointIds.has(endpoint.id)) error(`Duplicate endpoint id: ${endpoint.id}`, `${endpointPath}/id`);
+      endpointIds.add(endpoint.id);
+      if (!endpoint.url) error("Endpoint missing url", `${endpointPath}/url`);
+      const canonical = canonicalUrl(endpoint.url || "");
+      if (stationUrls.has(canonical)) error(`Duplicate canonical URL inside station: ${canonical}`, `${endpointPath}/url`);
+      stationUrls.add(canonical);
+    }
+  }
+  if (defaults.schemaVersion !== 1) error("schemaVersion must be 1", "manual/defaults.json#/schemaVersion");
+  for (const [locale, playlist] of Object.entries(defaults.playlists || {})) {
+    for (const key of ["requiredStationIds", "preferredStationIds"]) {
+      if (!Array.isArray(playlist[key])) error(`${key} must be an array`, `manual/defaults.json#/playlists/${locale}/${key}`);
+      for (const id of playlist[key] || []) {
+        if (!stationIds.has(id)) error(`Unknown station id: ${id}`, `manual/defaults.json#/playlists/${locale}/${key}`);
+      }
+    }
+  }
+}
+
 async function main() {
   console.log("=== radiova-stations Validation ===\n");
 
@@ -136,6 +196,8 @@ async function main() {
         error(`Invalid country code: ${c.code}`, "config/countries.json");
     }
   }
+
+  validateManualLayer();
 
   // 4. Presets
   const defaultsDir = join(ROOT, "defaults");
@@ -250,7 +312,93 @@ async function main() {
     }
   }
 
-  // 9. Check generated README exists
+  // 9. Validate M3U playlists
+  const playlistsDir = join(ROOT, "playlists");
+  if (existsSync(playlistsDir)) {
+    const playlistFiles = listFilesRecursive(playlistsDir, ".m3u");
+    const stationsJsonPath = join(ROOT, "generated", "stations.json");
+    const endpointsJsonPath = join(ROOT, "generated", "endpoints.json");
+    const verifiedIds = new Set();
+    const endpointIds = new Set();
+    if (existsSync(stationsJsonPath)) {
+      try {
+        const stationsData = JSON.parse(readFileSync(stationsJsonPath, "utf-8"));
+        for (const s of stationsData) if (s.id) verifiedIds.add(s.id);
+      } catch { /* skip id check if stations.json invalid */ }
+    }
+    if (existsSync(endpointsJsonPath)) {
+      try {
+        const endpointsData = JSON.parse(readFileSync(endpointsJsonPath, "utf-8"));
+        for (const endpoint of endpointsData) if (endpoint.id) endpointIds.add(endpoint.id);
+      } catch { /* skip endpoint id check if endpoints.json invalid */ }
+    }
+
+    for (const filePath of playlistFiles) {
+      const pf = relative(ROOT, filePath).replace(/\\/g, "/");
+      const content = readFileSync(filePath, "utf-8");
+
+      // Must start with #EXTM3U
+      if (!content.startsWith("#EXTM3U")) {
+        error(`Missing #EXTM3U header`, pf);
+        continue;
+      }
+
+      const lines = content.split(/\r?\n/);
+      const urls = [];
+      let extinfCount = 0;
+      let urlCount = 0;
+      let i = 0;
+
+      // Skip header line
+      if (lines[0] === "#EXTM3U") i = 1;
+
+      while (i < lines.length) {
+        const line = lines[i].trim();
+        if (!line) { i++; continue; }
+
+        if (line.startsWith("#EXTINF:")) {
+          extinfCount++;
+          // Extract tvg-id if present
+          const tvgIdMatch = line.match(/tvg-id="([^"]*)"/);
+          if (tvgIdMatch && tvgIdMatch[1]) {
+            if (!verifiedIds.has(tvgIdMatch[1])) {
+              error(`tvg-id "${tvgIdMatch[1]}" not found in generated/stations.json`, pf);
+            }
+          }
+          const endpointIdMatch = line.match(/radio-endpoint-id="([^"]*)"/);
+          if (endpointIdMatch && endpointIdMatch[1] && endpointIds.size > 0 && !endpointIds.has(endpointIdMatch[1])) {
+            error(`radio-endpoint-id "${endpointIdMatch[1]}" not found in generated/endpoints.json`, pf);
+          }
+          i++;
+          // Next non-empty line should be URL
+          while (i < lines.length && !lines[i].trim()) i++;
+          if (i < lines.length) {
+            const urlLine = lines[i].trim();
+            if (!urlLine.startsWith("#")) {
+              if (!urlLine) {
+                error(`Empty URL after EXTINF`, pf);
+              } else {
+                urlCount++;
+                if (urls.includes(urlLine)) {
+                  error(`Duplicate URL: ${urlLine}`, pf);
+                }
+                urls.push(urlLine);
+              }
+            }
+          }
+          i++;
+        } else {
+          i++;
+        }
+      }
+
+      if (extinfCount !== urlCount) {
+        error(`Mismatched EXTINF (${extinfCount}) vs URLs (${urlCount})`, pf);
+      }
+    }
+  }
+
+  // 10. Check generated README exists
   if (!existsSync(join(ROOT, "generated", "README.md"))) {
     warn("Missing generated/README.md");
   }

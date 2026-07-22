@@ -3,7 +3,32 @@
   "locale": "en",
   "fallbackLocale": "global",
   "titleKey": "defaults.en.title",
-  "stationIds": [],
-  "collections": ["popular", "music", "news", "relax", "work"],
+  "stationIds": [
+    "manual-bbn-radio-english",
+    "st-replay-news-english-news-radio-every-5-minutes-e-cce8b16f8b6c2165",
+    "st-al-jazeera-english-en-ac8345f614303298",
+    "st-english-pound-radio-en-a6cfe9a818619e59",
+    "st-jesus-alive-radio-0-india-english-worship-radio--945131687a4f8fed",
+    "st-radiomv-english-128-the-united-states-of-america-1e87e090e4ac3702",
+    "st-radiomv-english-old-testament-128-the-united-sta-6ac60e3b45ab6260",
+    "st-theophony-english-christian-internet-radio-en-9731340da19fa004",
+    "st-world-radio-network-wrn-in-english-for-europe-en-58147060884d123f",
+    "st-07-4-felovebible-english-en-6d32a49fa21a0d4c",
+    "st-ancient-faith-english-en-0f82f4d7a6ac2898",
+    "st-atos420-english-en-b2f52f2b70523997",
+    "st-bbn-english-aac-en-7961aa421b89a3e5",
+    "st-bbn-english-en-a911afa1f791e095",
+    "st-bible-broadcasting-network-english-en-ac922825ef95df68",
+    "st-bible-radio-network-english-channel-en-981f8b8d2f65962e",
+    "st-k219db-bbn-english-fm-91-7-en-5b055260e09d0edd",
+    "st-malayalam-english-christian-radio-en-45b8d5cfc02b3da0",
+    "st-radio-santec-english-en-f8c59efdcd9fb680",
+    "st-sikhnet-radio-sri-guru-granth-sahib-in-english-w-92410d1645f82c19"
+  ],
+  "collections": [
+    "popular",
+    "music",
+    "news"
+  ],
   "maximumVisibleStations": 20
 }

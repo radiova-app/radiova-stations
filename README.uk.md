@@ -1,5 +1,7 @@
 # radiova-stations
 
+Документація ручного каталогу: [manual/README.uk.md](manual/README.uk.md).
+
 [English](README.md) | **Українська** | [Deutsch](README.de.md)
 
 Керована конфігурація станцій, налаштування за замовчуванням, правила та метадані каталогу для [Radiova](https://radiova.app).

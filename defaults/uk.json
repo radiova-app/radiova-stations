@@ -3,7 +3,32 @@
   "locale": "uk",
   "fallbackLocale": "en",
   "titleKey": "defaults.uk.title",
-  "stationIds": [],
-  "collections": ["popular", "music", "news"],
+  "stationIds": [
+    "st-made-in-ukraine-uk-f70576e9b7bd5ea3",
+    "st-nrj-ukraine-uk-34b57141cc8cae43",
+    "st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8",
+    "st-radio-maria-ukraine-uk-e26e6997f707d3bb",
+    "st-fm-pop-hits-from-ukraine-uk-04c4b5bf2ad70a41",
+    "st-lux-fm-p-lviv-104-7-fm-lviv-l-vivs-ka-oblast-ua--5267b069ff2b61f9",
+    "st-misto-fm-beats-dance-beats-from-ukraine-uk-155d3544251fb699",
+    "st-misto-fm-deep-dance-beats-from-ukraine-uk-5d87e798fd7a07df",
+    "st-misto-fm-juda-dance-beats-from-ukraine-uk-6adced2b32fe4d73",
+    "st-ua-talk-radio-from-ukraine-uk-ae768777faa9f53e",
+    "st-kiev-kyiv-city-ua-uk-8309cacf99da105e",
+    "st-hit-fm-ukrainian-uk-2c284a3c0ac0d1e7",
+    "st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988",
+    "st-radio-free-ukraine-uk-3e1b013daece9681",
+    "st-radio-sfera-music-eclectic-mix-from-ukraine-uk-eda6de4f8d68c79b",
+    "st-sun-fm-rock-kiev-kyiv-city-ua-uk-e792a691cc4e2b00",
+    "st-sun-fm-ukraine-uk-30e1455c9bde657e",
+    "st-sunfm-ukraine-uk-d30de2bb06e5e41e",
+    "st-tunemofm-dance-beats-from-ukraine-uk-f3f969bd0f8ca99d",
+    "st-ukrainian-radio-uk-3d21bb72079c8252"
+  ],
+  "collections": [
+    "popular",
+    "music",
+    "news"
+  ],
   "maximumVisibleStations": 20
 }

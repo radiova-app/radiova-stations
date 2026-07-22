@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "stations": [
+    {
+      "id": "manual-bbn-radio-english",
+      "name": "BBN Radio English",
+      "aliases": ["BBN English", "Bible Broadcasting Network English"],
+      "countryCode": "US",
+      "languageCodes": ["en"],
+      "genres": ["christian", "talk"],
+      "tags": ["manual", "bbn"],
+      "enabled": true,
+      "notes": {
+        "uk": "Англомовний сервіс BBN, доданий як стабільний ручний запис.",
+        "en": "English BBN service added as a stable manual record.",
+        "de": "Englischer BBN-Dienst als stabiler manueller Eintrag."
+      },
+      "endpoints": [
+        {
+          "id": "manual-bbn-radio-english-mp3-128",
+          "url": "https://ais-sa3.cdnstream1.com/2628_128.mp3",
+          "codec": "mp3",
+          "bitrateKbps": 128,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "Radiova curated catalog",
+            "path": "playlists/en.m3u"
+          }
+        },
+        {
+          "id": "manual-bbn-radio-english-radiomast-yul",
+          "url": "https://audio-edge-tw2kt.yul.o.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f",
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "Radiova curated catalog",
+            "path": "playlists/en.m3u"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-bbn-radio-german",
+      "name": "BBN Radio German",
+      "aliases": ["BBN German", "BBN German (Biblischer Hörfunk) Radio"],
+      "countryCode": "US",
+      "languageCodes": ["de"],
+      "genres": ["christian", "talk"],
+      "tags": ["manual", "bbn"],
+      "enabled": true,
+      "notes": {
+        "uk": "Німецькомовний сервіс BBN. Не належить до uk/en пакетів.",
+        "en": "German BBN service. It belongs to the German default package only.",
+        "de": "Deutschsprachiger BBN-Dienst für das deutsche Standardpaket."
+      },
+      "endpoints": [
+        {
+          "id": "manual-bbn-radio-german-hls-primary",
+          "url": "https://bbngerman-lh.akamaihd.net/i/BibleBroadcasting_Germanios@87762/index_48_a-p.m3u8?sd=10&rebase=on",
+          "codec": "hls",
+          "bitrateKbps": 48,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "allradio.net/German.m3u",
+            "path": "allradio.net/German.m3u"
+          }
+        },
+        {
+          "id": "manual-bbn-radio-german-aac",
+          "url": "http://stream2.bbnradio.org:8000/german.aac",
+          "codec": "aac",
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "allradio.net/German.m3u",
+            "path": "allradio.net/German.m3u"
+          }
+        }
+      ]
+    }
+  ]
+}

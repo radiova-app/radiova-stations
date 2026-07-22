@@ -2,29 +2,55 @@
   "schemaVersion": 1,
   "sources": [
     {
-      "sourceId": "m3u-radio-music-playlists",
-      "type": "github",
-      "enabled": true,
-      "priority": 1,
-      "owner": "junguler",
-      "repository": "m3u-radio-music-playlists",
-      "branch": "main",
-      "attribution": "junguler/m3u-radio-music-playlists — community M3U radio playlists",
-      "selection": {
-        "mode": "explicit",
-        "includeFiles": []
-      },
-      "maximumFiles": 5,
-      "maximumEntries": 100,
-      "maximumFileBytes": 5242880,
-      "maximumTotalBytes": 10485760,
-      "maximumDirectoryDepth": 3,
-      "importPaths": [],
-      "includePatterns": ["**/*.m3u"],
-      "excludePatterns": ["**/+checked+/**", "**/+merged+/**", "stuff/**"],
-      "timeoutMs": 30000,
-      "rateLimitPerSecond": 2,
-      "schemaVersion": "1.0"
-    }
-  ]
+    "sourceId": "m3u-radio-music-playlists",
+    "type": "github",
+    "enabled": true,
+    "priority": 1,
+    "owner": "junguler",
+    "repository": "m3u-radio-music-playlists",
+    "branch": "main",
+    "attribution": "junguler/m3u-radio-music-playlists — community M3U radio playlists",
+    "selection": {
+      "mode": "explicit",
+      "includeFiles": [
+        "deutsch.m3u",
+        "rock.m3u",
+        "pop.m3u",
+        "jazz.m3u",
+        "world.m3u",
+        "classical.m3u",
+        "blues.m3u",
+        "country.m3u",
+        "electronic.m3u",
+        "folk.m3u",
+        "alternative.m3u",
+        "ambient.m3u",
+        "chillout.m3u",
+        "dance.m3u",
+        "latin.m3u",
+        "soul.m3u",
+        "reggae.m3u",
+        "metal.m3u",
+        "indie.m3u",
+        "rnb.m3u"
+      ]
+    },
+    "maximumFiles": 20,
+    "maximumEntries": 500,
+    "maximumFileBytes": 5242880,
+    "maximumTotalBytes": 52428800,
+    "maximumDirectoryDepth": 1,
+    "importPaths": [],
+    "includePatterns": ["**/*.m3u"],
+    "excludePatterns": [
+      "**/+checked+/**",
+      "**/+merged+/**",
+      "**/extras/**",
+      "stuff/**",
+      "---everything-*"
+    ],
+    "timeoutMs": 60000,
+    "rateLimitPerSecond": 2,
+    "schemaVersion": "1.0"
+  } ]
 }

@@ -18,6 +18,7 @@ Curated station configuration, defaults, rules and catalog metadata for [Radiova
 - `defaults/` — language-specific default station presets (uk, en, de, global)
 - `collections/` — themed station collections (popular, music, news, etc.)
 - `overrides/` — manual station metadata corrections
+- `manual/` — persistent curated stations, endpoints, and required default membership
 - `rules/` — blocked stations/streams, include/exclude, duplicates, normalization
 - `search/` — search configuration (synonyms, transliteration, genre aliases)
 - `translations/` — localized strings for genres and collections (EN, UK, DE)
@@ -35,8 +36,10 @@ pnpm format     # format JSON/MD files
 
 ## Manual vs generated
 
-- **Manual**: everything in `config/`, `defaults/`, `collections/`, `overrides/`, `rules/`, `search/`, `translations/`, `schemas/`
+- **Manual**: everything in `config/`, `defaults/`, `collections/`, `overrides/`, `rules/`, `search/`, `translations/`, `schemas/`, `manual/`
 - **Generated**: `generated/` (manifests, indexes) — only small, stable artifacts are committed
+
+Manual catalog docs: [English](manual/README.en.md), [Українська](manual/README.uk.md), [Deutsch](manual/README.de.md).
 
 ## Remote import boundary
 

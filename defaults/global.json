@@ -3,7 +3,33 @@
   "locale": "global",
   "fallbackLocale": "en",
   "titleKey": "defaults.global.title",
-  "stationIds": [],
-  "collections": ["popular", "music", "news", "relax"],
+  "stationIds": [
+    "candidate-979258fe1bb6a885085b",
+    "candidate-1ee3bedc78cc78f87314",
+    "candidate-7316d34042c082857aed",
+    "candidate-14879b441fcf2e391c3a",
+    "candidate-9d75bf4ff19ee78c9121",
+    "candidate-100e292da8a6a3bf187a",
+    "candidate-8c7fbd7affb706f1cc5e",
+    "candidate-d346ee51ea77a4839706",
+    "candidate-f0f0830fe761f77c97c2",
+    "candidate-efe479fc4f8b251bce62",
+    "candidate-c3bc2084cc13a65a5ce8",
+    "candidate-b93a545bcf304eb54775",
+    "candidate-22f6bc4f21f10ccd1878",
+    "candidate-4428dd7705826fdef0e3",
+    "candidate-5c8aa11e5ff11578634f",
+    "candidate-254cd32db5b7abe1d646",
+    "candidate-8e6882708c73c848dace",
+    "candidate-153fde871199742d28b4",
+    "candidate-460f26e69d88c3b260cc",
+    "candidate-9f5e4ae541636795f957"
+  ],
+  "collections": [
+    "popular",
+    "music",
+    "news",
+    "relax"
+  ],
   "maximumVisibleStations": 20
 }

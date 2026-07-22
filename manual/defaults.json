@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "playlists": {
+    "uk": {
+      "requiredStationIds": [],
+      "preferredStationIds": [],
+      "maximumStations": 100
+    },
+    "en": {
+      "requiredStationIds": ["manual-bbn-radio-english"],
+      "preferredStationIds": [],
+      "maximumStations": 150
+    },
+    "de": {
+      "requiredStationIds": ["manual-bbn-radio-german"],
+      "preferredStationIds": [],
+      "maximumStations": 100
+    },
+    "global": {
+      "requiredStationIds": [],
+      "preferredStationIds": [],
+      "maximumStations": 100
+    }
+  }
+}

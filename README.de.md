@@ -1,5 +1,7 @@
 # radiova-stations
 
+Dokumentation der manuellen Stationsschicht: [manual/README.de.md](manual/README.de.md).
+
 [English](README.md) | [Українська](README.uk.md) | **Deutsch**
 
 Kuratierte Senderkonfiguration, Standardeinstellungen, Regeln und Katalogmetadaten für [Radiova](https://radiova.app).

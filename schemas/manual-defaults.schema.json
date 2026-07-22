@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://radiova.app/schemas/manual-defaults.schema.json",
+  "type": "object",
+  "required": ["schemaVersion", "playlists"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "playlists": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "uk": { "$ref": "#/$defs/playlist" },
+        "en": { "$ref": "#/$defs/playlist" },
+        "de": { "$ref": "#/$defs/playlist" },
+        "global": { "$ref": "#/$defs/playlist" }
+      }
+    }
+  },
+  "$defs": {
+    "playlist": {
+      "type": "object",
+      "required": ["requiredStationIds", "preferredStationIds", "maximumStations"],
+      "additionalProperties": false,
+      "properties": {
+        "requiredStationIds": { "type": "array", "items": { "type": "string" } },
+        "preferredStationIds": { "type": "array", "items": { "type": "string" } },
+        "maximumStations": { "type": "integer", "minimum": 1 }
+      }
+    }
+  }
+}
