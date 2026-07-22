@@ -1,0 +1,8 @@
+{
+  "id": "music",
+  "titleKey": "collections.music.title",
+  "descriptionKey": "collections.music.description",
+  "stationIds": [],
+  "maximumVisibleStations": 10,
+  "enabled": true
+}

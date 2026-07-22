@@ -1,0 +1,26 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://radiova.app/schemas/override.schema.json",
+  "title": "Station Override",
+  "description": "Manual overrides for station metadata",
+  "type": "object",
+  "required": ["id"],
+  "properties": {
+    "id": { "type": "string" },
+    "overrides": {
+      "type": "object",
+      "properties": {
+        "name": { "type": "string" },
+        "countryCode": { "type": "string" },
+        "languageCodes": { "type": "array", "items": { "type": "string" } },
+        "genreIds": { "type": "array", "items": { "type": "string" } },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "aliases": { "type": "array", "items": { "type": "string" } },
+        "featured": { "type": "boolean" },
+        "verified": { "type": "boolean" },
+        "priority": { "type": "integer" },
+        "enabled": { "type": "boolean" }
+      }
+    }
+  }
+}

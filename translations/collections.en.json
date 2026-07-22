@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "translations": {
+    "collections.popular.title": "Popular",
+    "collections.popular.description": "Most listened stations",
+    "collections.music.title": "Music",
+    "collections.music.description": "Music stations",
+    "collections.news.title": "News",
+    "collections.news.description": "News and talk stations",
+    "collections.relax.title": "Relax",
+    "collections.relax.description": "Relaxing and chill music",
+    "collections.work.title": "Work",
+    "collections.work.description": "Focus and productivity music",
+    "collections.driving.title": "Driving",
+    "collections.driving.description": "Music for the road",
+    "collections.kids.title": "Kids",
+    "collections.kids.description": "Family-friendly stations",
+    "defaults.global.title": "Recommended Stations",
+    "defaults.uk.title": "Ukrainian Stations",
+    "defaults.en.title": "English Stations",
+    "defaults.de.title": "German Stations",
+    "featured.global.title": "Featured Stations",
+    "featured.editors-choice.title": "Editor's Choice",
+    "recommendations.new-users.title": "For New Users",
+    "recommendations.language-presets.title": "Language Presets"
+  }
+}

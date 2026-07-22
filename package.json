@@ -1,0 +1,17 @@
+{
+  "name": "@radiova/stations-config",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Curated station configuration, defaults, rules and catalog metadata for Radiova",
+  "packageManager": "pnpm@11.15.1",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "vitest run",
+    "format": "prettier --write \"**/*.{json,md,yml}\"",
+    "format:check": "prettier --check \"**/*.{json,md,yml}\""
+  },
+  "devDependencies": {
+    "vitest": "^3.1.0",
+    "prettier": "^3.5.0"
+  }
+}

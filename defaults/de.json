@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "locale": "de",
+  "fallbackLocale": "en",
+  "titleKey": "defaults.de.title",
+  "stationIds": [],
+  "collections": ["popular", "music", "news", "driving"],
+  "maximumVisibleStations": 20
+}

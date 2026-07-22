@@ -1,0 +1,8 @@
+{
+  "id": "popular",
+  "titleKey": "collections.popular.title",
+  "descriptionKey": "collections.popular.description",
+  "stationIds": [],
+  "maximumVisibleStations": 10,
+  "enabled": true
+}

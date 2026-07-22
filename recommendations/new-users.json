@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "new-users",
+  "titleKey": "recommendations.new-users.title",
+  "stationIds": [],
+  "enabled": true
+}

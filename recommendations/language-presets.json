@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "language-presets",
+  "titleKey": "recommendations.language-presets.title",
+  "presets": {
+    "uk": { "stationIds": [], "collections": ["popular", "music", "news"] },
+    "en": {
+      "stationIds": [],
+      "collections": ["popular", "music", "news", "relax", "work"]
+    },
+    "de": {
+      "stationIds": [],
+      "collections": ["popular", "music", "news", "driving"]
+    }
+  },
+  "enabled": true
+}

@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+*.json linguist-language=JSON
+*.md linguist-language=Markdown
+*.ts linguist-language=TypeScript
+
+# Generated indicators
+generated/** linguist-generated=true
+reports/** linguist-generated=true

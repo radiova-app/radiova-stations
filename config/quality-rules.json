@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {
+      "field": "bitrate",
+      "weight": 0.3,
+      "description": "Higher bitrate preferred"
+    },
+    {
+      "field": "verified",
+      "weight": 0.25,
+      "description": "Verified stations score higher"
+    },
+    {
+      "field": "uptime",
+      "weight": 0.2,
+      "description": "Historical uptime percentage"
+    },
+    {
+      "field": "sourceReliability",
+      "weight": 0.15,
+      "description": "Trust level of source directory"
+    },
+    {
+      "field": "metadataCompleteness",
+      "weight": 0.1,
+      "description": "How many fields are populated"
+    }
+  ]
+}

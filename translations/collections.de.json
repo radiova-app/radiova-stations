@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "locale": "de",
+  "translations": {
+    "collections.popular.title": "Beliebt",
+    "collections.popular.description": "Meistgehörte Sender",
+    "collections.music.title": "Musik",
+    "collections.music.description": "Musiksender",
+    "collections.news.title": "Nachrichten",
+    "collections.news.description": "Nachrichten- und Gesprächssender",
+    "collections.relax.title": "Entspannung",
+    "collections.relax.description": "Entspannende Musik",
+    "collections.work.title": "Arbeit",
+    "collections.work.description": "Musik für Konzentration",
+    "collections.driving.title": "Fahren",
+    "collections.driving.description": "Musik für unterwegs",
+    "collections.kids.title": "Kinder",
+    "collections.kids.description": "Familienfreundliche Sender",
+    "defaults.global.title": "Empfohlene Sender",
+    "defaults.uk.title": "Ukrainische Sender",
+    "defaults.en.title": "Englische Sender",
+    "defaults.de.title": "Deutsche Sender",
+    "featured.global.title": "Vorgestellte Sender",
+    "featured.editors-choice.title": "Redaktionswahl",
+    "recommendations.new-users.title": "Für neue Benutzer",
+    "recommendations.language-presets.title": "Sprachvoreinstellungen"
+  }
+}

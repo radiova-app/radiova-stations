@@ -1,0 +1,77 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://radiova.app/schemas/rules.schema.json",
+  "title": "Import and Filtering Rules",
+  "description": "Rules for filtering, blocking, normalizing stations during import",
+  "type": "object",
+  "properties": {
+    "blockedStations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id"],
+        "properties": {
+          "id": { "type": "string" },
+          "reason": { "type": "string" },
+          "source": { "type": "string" }
+        }
+      }
+    },
+    "blockedStreams": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pattern"],
+        "properties": {
+          "pattern": { "type": "string" },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "include": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": { "type": "string" },
+          "pattern": { "type": "string" }
+        }
+      }
+    },
+    "exclude": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": { "type": "string" },
+          "pattern": { "type": "string" }
+        }
+      }
+    },
+    "duplicates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ids": {
+            "type": "array",
+            "items": { "type": "string" },
+            "minItems": 2
+          },
+          "preferredId": { "type": "string" }
+        }
+      }
+    },
+    "normalization": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": { "type": "string" },
+          "find": { "type": "string" },
+          "replace": { "type": "string" }
+        }
+      }
+    }
+  }
+}

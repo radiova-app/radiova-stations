@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "translations": {
+    "collections.popular.title": "Популярні",
+    "collections.popular.description": "Найпрослуховуваніші станції",
+    "collections.music.title": "Музика",
+    "collections.music.description": "Музичні станції",
+    "collections.news.title": "Новини",
+    "collections.news.description": "Новини та розмовні станції",
+    "collections.relax.title": "Релакс",
+    "collections.relax.description": "Розслаблююча музика",
+    "collections.work.title": "Робота",
+    "collections.work.description": "Музика для концентрації",
+    "collections.driving.title": "В дорогу",
+    "collections.driving.description": "Музика в дорогу",
+    "collections.kids.title": "Діти",
+    "collections.kids.description": "Сімейні станції",
+    "defaults.global.title": "Рекомендовані станції",
+    "defaults.uk.title": "Українські станції",
+    "defaults.en.title": "Англійські станції",
+    "defaults.de.title": "Німецькі станції",
+    "featured.global.title": "Вибір редакції",
+    "featured.editors-choice.title": "Рекомендуємо",
+    "recommendations.new-users.title": "Для нових користувачів",
+    "recommendations.language-presets.title": "Мовні пресети"
+  }
+}

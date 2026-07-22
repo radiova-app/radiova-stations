@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "locale": "uk",
+  "fallbackLocale": "en",
+  "titleKey": "defaults.uk.title",
+  "stationIds": [],
+  "collections": ["popular", "music", "news"],
+  "maximumVisibleStations": 20
+}

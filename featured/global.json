@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "id": "global-featured",
+  "titleKey": "featured.global.title",
+  "stationIds": [],
+  "enabled": true
+}

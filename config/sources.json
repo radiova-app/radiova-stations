@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "sourceId": "m3u-radio-music-playlists",
+      "type": "github",
+      "enabled": true,
+      "priority": 1,
+      "owner": "junguler",
+      "repository": "m3u-radio-music-playlists",
+      "branch": "main",
+      "attribution": "junguler/m3u-radio-music-playlists — community M3U radio playlists",
+      "importPaths": [],
+      "includePatterns": ["**/*.m3u"],
+      "excludePatterns": ["**/+checked+/**", "**/+merged+/**", "stuff/**"],
+      "timeoutMs": 30000,
+      "rateLimitPerSecond": 2,
+      "schemaVersion": "1.0"
+    }
+  ]
+}

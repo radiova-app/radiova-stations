@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "stopWords": [
+    "radio",
+    "live",
+    "stream",
+    "fm",
+    "music",
+    "online",
+    "the",
+    "a",
+    "an"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "work",
+  "titleKey": "collections.work.title",
+  "descriptionKey": "collections.work.description",
+  "stationIds": [],
+  "maximumVisibleStations": 10,
+  "enabled": true
+}

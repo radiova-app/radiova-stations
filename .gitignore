@@ -1,0 +1,25 @@
+node_modules/
+dist/
+.tmp/
+*.log
+
+# Generated artifacts — only specific small files should be committed
+generated/*
+!generated/README.md
+!generated/manifest.json
+
+# Reports are ephemeral
+reports/*
+!reports/README.md
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Secrets
+.env
+.env.local
+*.key
+*.pem

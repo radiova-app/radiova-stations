@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://radiova.app/schemas/default-preset.schema.json",
+  "title": "Default Preset",
+  "description": "Language-specific default stations preset for new users",
+  "type": "object",
+  "required": ["schemaVersion", "locale", "stationIds"],
+  "properties": {
+    "schemaVersion": { "type": "integer", "minimum": 1 },
+    "locale": { "type": "string", "minLength": 2 },
+    "fallbackLocale": { "type": "string" },
+    "titleKey": { "type": "string" },
+    "stationIds": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "collections": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "maximumVisibleStations": { "type": "integer", "minimum": 1 }
+  }
+}

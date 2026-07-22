@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "languages": [
+    {
+      "code": "uk",
+      "name": "Ukrainian",
+      "nativeName": "Українська",
+      "enabled": true
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "nativeName": "English",
+      "enabled": true
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "nativeName": "Deutsch",
+      "enabled": true
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "nativeName": "Polski",
+      "enabled": false
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "nativeName": "Français",
+      "enabled": false
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "nativeName": "Español",
+      "enabled": false
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "nativeName": "Italiano",
+      "enabled": false
+    }
+  ]
+}

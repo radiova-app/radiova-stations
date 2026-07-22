@@ -1,0 +1,8 @@
+{
+  "id": "driving",
+  "titleKey": "collections.driving.title",
+  "descriptionKey": "collections.driving.description",
+  "stationIds": [],
+  "maximumVisibleStations": 10,
+  "enabled": true
+}

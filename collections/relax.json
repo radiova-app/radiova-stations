@@ -1,0 +1,8 @@
+{
+  "id": "relax",
+  "titleKey": "collections.relax.title",
+  "descriptionKey": "collections.relax.description",
+  "stationIds": [],
+  "maximumVisibleStations": 10,
+  "enabled": true
+}

@@ -1,0 +1,8 @@
+{
+  "id": "kids",
+  "titleKey": "collections.kids.title",
+  "descriptionKey": "collections.kids.description",
+  "stationIds": [],
+  "maximumVisibleStations": 10,
+  "enabled": true
+}

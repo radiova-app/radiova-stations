@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "countries": [
+    { "code": "UA", "name": "Ukraine", "region": "europe" },
+    { "code": "DE", "name": "Germany", "region": "europe" },
+    { "code": "US", "name": "United States", "region": "north-america" },
+    { "code": "GB", "name": "United Kingdom", "region": "europe" },
+    { "code": "CA", "name": "Canada", "region": "north-america" },
+    { "code": "AU", "name": "Australia", "region": "oceania" },
+    { "code": "FR", "name": "France", "region": "europe" },
+    { "code": "PL", "name": "Poland", "region": "europe" }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "news",
+  "titleKey": "collections.news.title",
+  "descriptionKey": "collections.news.description",
+  "stationIds": [],
+  "maximumVisibleStations": 10,
+  "enabled": true
+}
