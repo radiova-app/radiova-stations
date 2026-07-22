@@ -38,6 +38,18 @@ pnpm format     # JSON/MD formatieren
 - **Manuell**: alles in `config/`, `defaults/`, `collections/`, `overrides/`, `rules/`, `search/`, `translations/`, `schemas/`
 - **Generiert**: `generated/` (Manifeste, Indizes) — nur kleine stabile Artefakte
 
+## Grenze des Remote-Imports
+
+Der private `stations`-Updater klont kein Upstream-Repository und schreibt nicht in dieses
+Repository. GitHub-Quellen verwenden standardmäßig eine explizite geprüfte Dateiliste; eine leere
+Liste lädt keine Remote-Playlist. Gewählte Verzeichnisse benötigen erlaubte Wurzeln, M3U-Filter
+sowie Grenzen für Tiefe, Dateien, Einträge und Bytes. `GITHUB_TOKEN` ist optional und erhöht nur
+das API-Rate-Limit.
+
+`stations interactive` bereitet einen lokalen Lauf vor, `stations update` ist für Cron/CI gedacht.
+Die Pfadsuche benötigt eine explizite Wurzel und listet nur M3U/M3U8. Private Artefakte müssen
+zuerst geprüft werden; Änderungen an Katalog oder Defaults erfolgen danach manuell hier.
+
 ## Locale-Fallback
 
 1. Exakte Sprache (`de-DE` → `de-DE`)

@@ -17,6 +17,46 @@
     "repository": { "type": "string" },
     "branch": { "type": "string" },
     "pinnedCommit": { "type": "string" },
+    "selection": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["mode", "includeFiles"],
+          "properties": {
+            "mode": { "const": "explicit" },
+            "includeFiles": { "type": "array", "items": { "type": "string" } }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["mode", "includeDirectories"],
+          "properties": {
+            "mode": { "const": "directories" },
+            "includeDirectories": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+            "includePatterns": { "type": "array", "items": { "type": "string" } },
+            "excludePatterns": { "type": "array", "items": { "type": "string" } }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["mode", "allowedRoots", "includePatterns"],
+          "properties": {
+            "mode": { "const": "patterns" },
+            "allowedRoots": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+            "includePatterns": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+            "excludePatterns": { "type": "array", "items": { "type": "string" } }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "maximumFiles": { "type": "integer", "minimum": 1 },
+    "maximumEntries": { "type": "integer", "minimum": 1 },
+    "maximumFileBytes": { "type": "integer", "minimum": 1 },
+    "maximumTotalBytes": { "type": "integer", "minimum": 1 },
+    "maximumDirectoryDepth": { "type": "integer", "minimum": 0 },
     "importPaths": {
       "type": "array",
       "items": { "type": "string" }

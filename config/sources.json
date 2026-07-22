@@ -10,6 +10,15 @@
       "repository": "m3u-radio-music-playlists",
       "branch": "main",
       "attribution": "junguler/m3u-radio-music-playlists — community M3U radio playlists",
+      "selection": {
+        "mode": "explicit",
+        "includeFiles": []
+      },
+      "maximumFiles": 5,
+      "maximumEntries": 100,
+      "maximumFileBytes": 5242880,
+      "maximumTotalBytes": 10485760,
+      "maximumDirectoryDepth": 3,
       "importPaths": [],
       "includePatterns": ["**/*.m3u"],
       "excludePatterns": ["**/+checked+/**", "**/+merged+/**", "stuff/**"],

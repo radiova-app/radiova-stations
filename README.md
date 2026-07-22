@@ -38,6 +38,17 @@ pnpm format     # format JSON/MD files
 - **Manual**: everything in `config/`, `defaults/`, `collections/`, `overrides/`, `rules/`, `search/`, `translations/`, `schemas/`
 - **Generated**: `generated/` (manifests, indexes) — only small, stable artifacts are committed
 
+## Remote import boundary
+
+The private `stations` updater never clones an upstream repository or writes this repository.
+GitHub sources default to an explicit, reviewed file allowlist; the empty allowlist means no
+remote playlist is downloaded. Selected directories require allowlisted roots, M3U filters, depth,
+file, entry, and byte limits. `GITHUB_TOKEN` is optional and only increases API rate limits.
+
+Use `stations interactive` to prepare a local run or `stations update` for cron/CI. Path discovery
+requires an explicit root and only lists M3U/M3U8 paths. Review private artifacts, then make a
+separate manual change here before publishing any catalog or defaults.
+
 ## Adding a default station
 
 1. Find the station in upstream source
