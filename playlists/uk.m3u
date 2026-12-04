@@ -1,201 +1,201 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="st-10-fm-103-2-ukraine-chernivtsi-uk-d481f484b7484056" radio-endpoint-id="ep-fe90d099ed6dcec8" radio-codec="mp3" group-title="uk",Радіо 10 FM 103.2 - Ukraine - Chernivtsi [MP3]
+#EXTINF:-1 tvg-id="st-10-fm-103-2-ukraine-chernivtsi-uk-d481f484b7484056" radio-endpoint-id="ep-fe90d099ed6dcec8" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо 10 FM 103.2 - Ukraine - Chernivtsi [MP3]
 https://stream.chv.ua:8443/acc.mp3
-#EXTINF:-1 tvg-id="st-107-3-ukraine-dnipro-uk-1b9c7a434e4a3f34" radio-endpoint-id="ep-c3c69cc3a4436dbc" group-title="uk",Інформатор 107.3 - Ukraine - Dnipro
+#EXTINF:-1 tvg-id="st-107-3-ukraine-dnipro-uk-1b9c7a434e4a3f34" radio-endpoint-id="ep-c3c69cc3a4436dbc" group-title="uk" tvg-country="UA" tvg-language="uk",Інформатор 107.3 - Ukraine - Dnipro
 https://main.inf.fm:8101/;
-#EXTINF:-1 tvg-id="st-brokenbeats-net-ukraine-odesa-uk-aab5fcd03ea31cb6" radio-endpoint-id="ep-2c7d998ef4841365" radio-codec="aac" group-title="uk",Brokenbeats.net - Ukraine - Odesa [AAC]
+#EXTINF:-1 tvg-id="st-brokenbeats-net-ukraine-odesa-uk-aab5fcd03ea31cb6" radio-endpoint-id="ep-2c7d998ef4841365" radio-codec="aac" group-title="uk" tvg-country="UA" tvg-language="uk",Brokenbeats.net - Ukraine - Odesa [AAC]
 https://brokenbeats.net/stream/aac
-#EXTINF:-1 tvg-id="st-business-radio-93-8-fm-ukraine-kyiv-uk-aa9117884a0300b4" radio-endpoint-id="ep-9755b3f2b3233933" radio-codec="mp3" group-title="uk",Business Radio 93.8 FM - Ukraine - Kyiv [MP3]
+#EXTINF:-1 tvg-id="st-business-radio-93-8-fm-ukraine-kyiv-uk-aa9117884a0300b4" radio-endpoint-id="ep-9755b3f2b3233933" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Business Radio 93.8 FM - Ukraine - Kyiv [MP3]
 https://cast.brg.ua/business_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-coma-fm-ukraine-kyiv-uk-4e19c4a9eda435e5" radio-endpoint-id="ep-e9d20f4c5cb9fa35" group-title="uk",Coma FM - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-coma-fm-ukraine-kyiv-uk-4e19c4a9eda435e5" radio-endpoint-id="ep-e9d20f4c5cb9fa35" group-title="uk" tvg-country="UA" tvg-language="uk",Coma FM - Ukraine - Kyiv
 https://stream.radio.co/s4360dbc20/listen
-#EXTINF:-1 tvg-id="st-dj-fm-96-8-ukraine-kyiv-uk-0e4282665961551e" radio-endpoint-id="ep-c550f1b595bec759" radio-codec="mp3" group-title="uk",DJ FM 96.8 - Ukraine - Kyiv [MP3]
+#EXTINF:-1 tvg-id="st-dj-fm-96-8-ukraine-kyiv-uk-0e4282665961551e" radio-endpoint-id="ep-c550f1b595bec759" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",DJ FM 96.8 - Ukraine - Kyiv [MP3]
 https://cast.brg.ua/djfm_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-djfm-dance-dance-beats-from-ukraine-uk-5c8f05cd76991e5b" radio-endpoint-id="ep-179c596a531e6941" radio-codec="mp3" group-title="uk",DJFM DANCE - Dance Beats from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-djfm-dance-dance-beats-from-ukraine-uk-5c8f05cd76991e5b" radio-endpoint-id="ep-179c596a531e6941" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",DJFM DANCE - Dance Beats from Ukraine [MP3]
 https://cast.brg.ua/djfmdance_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-eclectic-mix-from-ukraine-uk-d3d21684b2c17ba0" radio-endpoint-id="ep-c809abfb993cc6f4" radio-codec="mp3" group-title="uk",Бізнес Радіо - Eclectic Mix from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-eclectic-mix-from-ukraine-uk-d3d21684b2c17ba0" radio-endpoint-id="ep-c809abfb993cc6f4" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Бізнес Радіо - Eclectic Mix from Ukraine [MP3]
 https://cast.brg.ua/businessradio_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-fm-104-4-ukraine-kamianske-uk-4b624313c7d6df04" radio-endpoint-id="ep-10973f899bd22802" radio-codec="mp3" group-title="uk",Топ Радіо FM 104.4 - Ukraine - Kamianske [MP3]
+#EXTINF:-1 tvg-id="st-fm-104-4-ukraine-kamianske-uk-4b624313c7d6df04" radio-endpoint-id="ep-10973f899bd22802" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Топ Радіо FM 104.4 - Ukraine - Kamianske [MP3]
 https://stream.topradio.in.ua/topradio.mp3
-#EXTINF:-1 tvg-id="st-fm-87-5-ukraine-dnipro-uk-6859059ff110a169" radio-endpoint-id="ep-cbc27aa38c347cbd" radio-codec="mp3" group-title="uk",Днепр FM 87.5 Украинское радио - Ukraine - Dnipro [MP3]
+#EXTINF:-1 tvg-id="st-fm-87-5-ukraine-dnipro-uk-6859059ff110a169" radio-endpoint-id="ep-cbc27aa38c347cbd" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Днепр FM 87.5 Украинское радио - Ukraine - Dnipro [MP3]
 https://radio.ukr.radio/ur1-dp-mp3-m
-#EXTINF:-1 tvg-id="st-fm-97-6-ukraine-kyiv-uk-1260f86b94eb4332" radio-endpoint-id="ep-7102cf12956d0649" radio-codec="aac" group-title="uk",Радіо Культура FM 97.6 - Ukraine - Kyiv [AAC]
+#EXTINF:-1 tvg-id="st-fm-97-6-ukraine-kyiv-uk-1260f86b94eb4332" radio-endpoint-id="ep-7102cf12956d0649" radio-codec="aac" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Культура FM 97.6 - Ukraine - Kyiv [AAC]
 https://radio.ukr.radio/ur3-aacplus-l
-#EXTINF:-1 tvg-id="st-fm-pop-hits-from-ukraine-uk-04c4b5bf2ad70a41" radio-endpoint-id="ep-582ef12b3b5302a7" radio-codec="mp3" group-title="uk",Закарпаття FM - Pop Hits from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-fm-pop-hits-from-ukraine-uk-04c4b5bf2ad70a41" radio-endpoint-id="ep-582ef12b3b5302a7" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Закарпаття FM - Pop Hits from Ukraine [MP3]
 https://worldradio.online/proxy/?q=http://195.234.148.51:8000/stream.mp3
-#EXTINF:-1 tvg-id="st-fm-pop-hits-from-ukraine-uk-62c61357b8984a50" radio-endpoint-id="ep-10d64832fd2b5ae0" radio-codec="mp3" group-title="uk",Шлягер FM - Pop Hits from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-fm-pop-hits-from-ukraine-uk-62c61357b8984a50" radio-endpoint-id="ep-10d64832fd2b5ae0" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Шлягер FM - Pop Hits from Ukraine [MP3]
 https://cast.brg.ua/shanson_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-fm-pop-hits-from-ukraine-uk-eeb5b8e5dcd96ce2" radio-endpoint-id="ep-30bf627df03520ab" radio-codec="hls" group-title="uk",Максимум FM - Pop Hits from Ukraine [HLS]
+#EXTINF:-1 tvg-id="st-fm-pop-hits-from-ukraine-uk-eeb5b8e5dcd96ce2" radio-endpoint-id="ep-30bf627df03520ab" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Максимум FM - Pop Hits from Ukraine [HLS]
 https://streamvideo.luxnet.ua/maximum/smil:maximum.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="st-hit-fm-ukraine-128kb-s-uk-cc90cdd5b409a8c9" radio-endpoint-id="ep-e54cb46086657ecc" group-title="uk",Hit FM (UKraine) - 128kb/s
+#EXTINF:-1 tvg-id="st-hit-fm-ukraine-128kb-s-uk-cc90cdd5b409a8c9" radio-endpoint-id="ep-e54cb46086657ecc" group-title="uk" tvg-country="UA" tvg-language="uk",Hit FM (UKraine) - 128kb/s
 http://195.95.206.17/HitFM
-#EXTINF:-1 tvg-id="st-hit-fm-ukrainian-uk-2c284a3c0ac0d1e7" radio-endpoint-id="ep-527705eaecc0bb8d" group-title="uk",Hit FM Ukrainian
+#EXTINF:-1 tvg-id="st-hit-fm-ukrainian-uk-2c284a3c0ac0d1e7" radio-endpoint-id="ep-527705eaecc0bb8d" group-title="uk" tvg-country="UA" tvg-language="uk",Hit FM Ukrainian
 https://free.rcast.net/231708
-#EXTINF:-1 tvg-id="st-hromadske-radio-ukraine-kyiv-uk-a664c83856ca881c" radio-endpoint-id="ep-9dade7e7b570a838" group-title="uk",Hromadske Radio - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-hromadske-radio-ukraine-kyiv-uk-a664c83856ca881c" radio-endpoint-id="ep-9dade7e7b570a838" group-title="uk" tvg-country="UA" tvg-language="uk",Hromadske Radio - Ukraine - Kyiv
 https://hromadske.radio/radio_https_upstream
-#EXTINF:-1 tvg-id="st-kexxx-fm-kiev-yalta-republic-of-crimea-ua-uk-50e05dbba5ce9bc6" radio-endpoint-id="ep-7921e183326810ba" group-title="uk",KEXXX FM Kiev – Yalta – Republic of Crimea – UA
+#EXTINF:-1 tvg-id="st-kexxx-fm-kiev-yalta-republic-of-crimea-ua-uk-50e05dbba5ce9bc6" radio-endpoint-id="ep-7921e183326810ba" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX FM Kiev – Yalta – Republic of Crimea – UA
 http://listen6.myradio24.com:9000/5390
-#EXTINF:-1 tvg-id="st-kexxx-fm-ukraine-uk-c07c9950417ba1f6" radio-endpoint-id="ep-c5d357c66bdcfe4a" group-title="uk",KEXXX FM Ukraine
+#EXTINF:-1 tvg-id="st-kexxx-fm-ukraine-uk-c07c9950417ba1f6" radio-endpoint-id="ep-c5d357c66bdcfe4a" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX FM Ukraine
 http://listen6.myradio24.com:9000/4171
-#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-kharkiv-kharkivs-ka-oblast-u-40d59e6863a2af93" radio-endpoint-id="ep-930ace992bf8b668" group-title="uk",KEXXX.Rocks Ukraine – Kharkiv – Kharkivs’ka Oblast’ – UA
+#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-kharkiv-kharkivs-ka-oblast-u-40d59e6863a2af93" radio-endpoint-id="ep-930ace992bf8b668" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX.Rocks Ukraine – Kharkiv – Kharkivs’ka Oblast’ – UA
 https://listen6.myradio24.com/51020
-#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-kyiv-uk-8172dde043ddc12a" radio-endpoint-id="ep-34f4a9a12dd67103" group-title="uk",KEXXX.Rocks - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-kyiv-uk-8172dde043ddc12a" radio-endpoint-id="ep-34f4a9a12dd67103" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX.Rocks - Ukraine - Kyiv
 https://listen6.myradio24.com/82192
-#EXTINF:-1 tvg-id="st-kiev-kyiv-city-ua-uk-2b2c08d5515e33de" radio-endpoint-id="ep-267defe443151780" group-title="uk",Радио Респект – Kiev – Kyiv City – UA
+#EXTINF:-1 tvg-id="st-kiev-kyiv-city-ua-uk-2b2c08d5515e33de" radio-endpoint-id="ep-267defe443151780" group-title="uk" tvg-country="UA" tvg-language="uk",Радио Респект – Kiev – Kyiv City – UA
 https://listen6.myradio24.com/95451
-#EXTINF:-1 tvg-id="st-kiev-kyiv-city-ua-uk-8309cacf99da105e" radio-endpoint-id="ep-ebf4c3f546bd4ae3" group-title="uk",Взрослое Радио.Шансон – Kiev – Kyiv City – UA
+#EXTINF:-1 tvg-id="st-kiev-kyiv-city-ua-uk-8309cacf99da105e" radio-endpoint-id="ep-ebf4c3f546bd4ae3" group-title="uk" tvg-country="UA" tvg-language="uk",Взрослое Радио.Шансон – Kiev – Kyiv City – UA
 https://listen6.myradio24.com/alex542888
-#EXTINF:-1 tvg-id="st-kiss-fm-ukraine-hd-uk-4b0bc48d316910d9" radio-endpoint-id="ep-6102a7d059f81dc3" group-title="uk",Kiss FM Ukraine HD
+#EXTINF:-1 tvg-id="st-kiss-fm-ukraine-hd-uk-4b0bc48d316910d9" radio-endpoint-id="ep-6102a7d059f81dc3" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Ukraine HD
 https://online.kissfm.ua/KissFM_Ukr_HD
-#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-19141fe10b7e00d6" radio-codec="mp3" group-title="uk",Kiss FM Ukrainian [MP3]
+#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-19141fe10b7e00d6" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Ukrainian [MP3]
 https://768260.radio.tvstitch.com/radio.mp3?station=kiss_fm_ukr&source=aHR0cDovL29ubGluZS5raXNzZm0udWEvS2lzc0ZNX1Vrcg%3D%3D
-#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-faa1def1fa732078" group-title="uk",Kiss FM Ukrainian
+#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-faa1def1fa732078" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Ukrainian
 https://online.kissfm.ua/KissFM_Ukr
-#EXTINF:-1 tvg-id="st-lounge-fm-ukraine-kyiv-uk-6dd678bfde6d34ec" radio-endpoint-id="ep-39ee5575e3e0ff6e" group-title="uk",Lounge FM - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-lounge-fm-ukraine-kyiv-uk-6dd678bfde6d34ec" radio-endpoint-id="ep-39ee5575e3e0ff6e" group-title="uk" tvg-country="UA" tvg-language="uk",Lounge FM - Ukraine - Kyiv
 https://cast.mediaonline.net.ua/loungefm320
-#EXTINF:-1 tvg-id="st-lux-fm-p-lviv-104-7-fm-lviv-l-vivs-ka-oblast-ua--5267b069ff2b61f9" radio-endpoint-id="ep-62db1366beff5345" radio-codec="hls" group-title="uk",Lux FM (Pадіо Люкс) Lviv – 104.7 FM – Lviv – L’vivs’ka Oblast’ – UA [HLS]
+#EXTINF:-1 tvg-id="st-lux-fm-p-lviv-104-7-fm-lviv-l-vivs-ka-oblast-ua--5267b069ff2b61f9" radio-endpoint-id="ep-62db1366beff5345" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Lux FM (Pадіо Люкс) Lviv – 104.7 FM – Lviv – L’vivs’ka Oblast’ – UA [HLS]
 https://streamvideo.luxnet.ua/luxlviv/luxlviv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766" radio-endpoint-id="ep-38a027b503cbb63c" group-title="uk",Lux FM - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766" radio-endpoint-id="ep-38a027b503cbb63c" group-title="uk" tvg-country="UA" tvg-language="uk",Lux FM - Ukraine - Kyiv
 https://lux.radio.tvstitch.com/kyiv/lux_adv_sd
-#EXTINF:-1 tvg-id="st-made-in-ukraine-uk-f70576e9b7bd5ea3" radio-endpoint-id="ep-a49eb4464c9dcc8f" radio-codec="hls" group-title="uk",Радіо Київстар Made in Ukraine [HLS]
+#EXTINF:-1 tvg-id="st-made-in-ukraine-uk-f70576e9b7bd5ea3" radio-endpoint-id="ep-a49eb4464c9dcc8f" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Київстар Made in Ukraine [HLS]
 https://radio.kyivstar.ua/stream/ukraine/master.m3u8
-#EXTINF:-1 tvg-id="st-magic-radio-eclectic-mix-from-ukraine-uk-4f72bef132746e44" radio-endpoint-id="ep-41e13b26b6d20546" radio-codec="mp3" group-title="uk",Magic Radio - Eclectic Mix from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-magic-radio-eclectic-mix-from-ukraine-uk-4f72bef132746e44" radio-endpoint-id="ep-41e13b26b6d20546" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Magic Radio - Eclectic Mix from Ukraine [MP3]
 https://cast.brg.ua/magic_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-maximum-kiev-kyiv-city-ua-uk-9a60fb8890631563" radio-endpoint-id="ep-c8045d9b134c61a2" radio-codec="hls" group-title="uk",Maximum | МАКСИМУМ – Kiev – Kyiv City – UA [HLS]
+#EXTINF:-1 tvg-id="st-maximum-kiev-kyiv-city-ua-uk-9a60fb8890631563" radio-endpoint-id="ep-c8045d9b134c61a2" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Maximum | МАКСИМУМ – Kiev – Kyiv City – UA [HLS]
 https://765211.live.tvstitch.com/stream.m3u8?&m=aHR0cHM6Ly9zdHJlYW12aWRlby5sdXhuZXQudWEvbWF4aW11bV9hZHYvbWFzdGVyLm0zdTg=&u=&channel=maximum
-#EXTINF:-1 tvg-id="st-megapolis-fm-105-2-ukraine-kryvyi-rih-uk-f6ec8db297693978" radio-endpoint-id="ep-e5eb775be7a18c21" radio-codec="mp3" group-title="uk",Megapolis FM 105.2 - Ukraine - Kryvyi Rih [MP3]
+#EXTINF:-1 tvg-id="st-megapolis-fm-105-2-ukraine-kryvyi-rih-uk-f6ec8db297693978" radio-endpoint-id="ep-e5eb775be7a18c21" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Megapolis FM 105.2 - Ukraine - Kryvyi Rih [MP3]
 https://cast.megapolis.fm/listen/kryvyi_rih/radio.mp3
-#EXTINF:-1 tvg-id="st-mfm-ukraine-uk-73142fe3f365c460" radio-endpoint-id="ep-c7b292fa6e555e0d" radio-codec="mp3" group-title="uk",MFM - Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-mfm-ukraine-uk-73142fe3f365c460" radio-endpoint-id="ep-c7b292fa6e555e0d" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",MFM - Ukraine [MP3]
 https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
-#EXTINF:-1 tvg-id="st-misto-fm-beats-dance-beats-from-ukraine-uk-155d3544251fb699" radio-endpoint-id="ep-c8731f34d12a4535" radio-codec="mp3" group-title="uk",Misto FM Beats - Dance Beats from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-misto-fm-beats-dance-beats-from-ukraine-uk-155d3544251fb699" radio-endpoint-id="ep-c8731f34d12a4535" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Misto FM Beats - Dance Beats from Ukraine [MP3]
 https://stream.mistofm.com/listen/misto_fm_beats/radio.mp3
-#EXTINF:-1 tvg-id="st-misto-fm-deep-dance-beats-from-ukraine-uk-5d87e798fd7a07df" radio-endpoint-id="ep-c45275817284ae90" radio-codec="mp3" group-title="uk",Misto FM Deep - Dance Beats from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-misto-fm-deep-dance-beats-from-ukraine-uk-5d87e798fd7a07df" radio-endpoint-id="ep-c45275817284ae90" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Misto FM Deep - Dance Beats from Ukraine [MP3]
 https://stream.mistofm.com/listen/misto_fm_deep/radio.mp3
-#EXTINF:-1 tvg-id="st-misto-fm-juda-dance-beats-from-ukraine-uk-6adced2b32fe4d73" radio-endpoint-id="ep-57eb7e4180301f91" radio-codec="mp3" group-title="uk",Misto FM Juda - Dance Beats from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-misto-fm-juda-dance-beats-from-ukraine-uk-6adced2b32fe4d73" radio-endpoint-id="ep-57eb7e4180301f91" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Misto FM Juda - Dance Beats from Ukraine [MP3]
 https://stream.mistofm.com/listen/misto_fm_juda/radio.mp3
-#EXTINF:-1 tvg-id="st-nrj-ukraine-uk-34b57141cc8cae43" radio-endpoint-id="ep-542466476015e2c5" group-title="uk",NRJ Ukraine
+#EXTINF:-1 tvg-id="st-nrj-ukraine-uk-34b57141cc8cae43" radio-endpoint-id="ep-542466476015e2c5" group-title="uk" tvg-country="UA" tvg-language="uk",NRJ Ukraine
 https://cast.mediaonline.net.ua/nrj320
-#EXTINF:-1 tvg-id="st-orra-meu-kiev-kyiv-city-ua-uk-b309be7d3d63f103" radio-endpoint-id="ep-4e92d719036b3976" group-title="uk",Orra Meu – Kiev – Kyiv City – UA
+#EXTINF:-1 tvg-id="st-orra-meu-kiev-kyiv-city-ua-uk-b309be7d3d63f103" radio-endpoint-id="ep-4e92d719036b3976" group-title="uk" tvg-country="UA" tvg-language="uk",Orra Meu – Kiev – Kyiv City – UA
 https://servidor27-1.brlogic.com:7570/live
-#EXTINF:-1 tvg-id="st-pop-hits-from-ukraine-uk-c1444aff198fe2bb" radio-endpoint-id="ep-171c9a9489e93282" radio-codec="hls" group-title="uk",Люкс ФМ - Pop Hits from Ukraine [HLS]
+#EXTINF:-1 tvg-id="st-pop-hits-from-ukraine-uk-c1444aff198fe2bb" radio-endpoint-id="ep-171c9a9489e93282" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Люкс ФМ - Pop Hits from Ukraine [HLS]
 https://streamvideo.luxnet.ua/lux/smil:lux.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="st-powerfm-pop-hits-from-ukraine-uk-2ae6c909e8271074" radio-endpoint-id="ep-ae6656af78208a2e" radio-codec="mp3" group-title="uk",PowerFM - Pop Hits from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-powerfm-pop-hits-from-ukraine-uk-2ae6c909e8271074" radio-endpoint-id="ep-ae6656af78208a2e" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",PowerFM - Pop Hits from Ukraine [MP3]
 https://cast.brg.ua/powerfm_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-promin-fm-ukraine-kyiv-uk-9182f631c4442436" radio-endpoint-id="ep-4689f97333a190ad" radio-codec="mp3" group-title="uk",Promin FM - Ukraine - Kyiv [MP3]
+#EXTINF:-1 tvg-id="st-promin-fm-ukraine-kyiv-uk-9182f631c4442436" radio-endpoint-id="ep-4689f97333a190ad" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Promin FM - Ukraine - Kyiv [MP3]
 https://radio.ukr.radio/ur2-mp3
-#EXTINF:-1 tvg-id="st-ptrk-radio-ukraine-pavlohrad-uk-e409f6d65ace50ea" radio-endpoint-id="ep-f653478571aa0ac3" group-title="uk",PTRK Radio - Ukraine - Pavlohrad
+#EXTINF:-1 tvg-id="st-ptrk-radio-ukraine-pavlohrad-uk-e409f6d65ace50ea" radio-endpoint-id="ep-f653478571aa0ac3" group-title="uk" tvg-country="UA" tvg-language="uk",PTRK Radio - Ukraine - Pavlohrad
 https://radio.ptrk.tv/PTRK
-#EXTINF:-1 tvg-id="st-puls-fm-ukraine-uk-f1340ee1f3b5a2ef" radio-endpoint-id="ep-9673a6a1365c8ffc" group-title="uk",Puls FM Ukraine
+#EXTINF:-1 tvg-id="st-puls-fm-ukraine-uk-f1340ee1f3b5a2ef" radio-endpoint-id="ep-9673a6a1365c8ffc" group-title="uk" tvg-country="UA" tvg-language="uk",Puls FM Ukraine
 http://stream.pulsfm.se:8908/stream/1/
-#EXTINF:-1 tvg-id="st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988" radio-endpoint-id="ep-dccdaa5a61e3aa57" group-title="uk",Radio Background – Kiev – Kyiv City – UA
+#EXTINF:-1 tvg-id="st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988" radio-endpoint-id="ep-dccdaa5a61e3aa57" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Background – Kiev – Kyiv City – UA
 https://listen1.myradio24.com/84802
-#EXTINF:-1 tvg-id="st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988" radio-endpoint-id="ep-10f494ad0addcc61" group-title="uk",Radio Background – Kiev – Kyiv City – UA
+#EXTINF:-1 tvg-id="st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988" radio-endpoint-id="ep-10f494ad0addcc61" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Background – Kiev – Kyiv City – UA
 https://listen4.myradio24.com/84802
-#EXTINF:-1 tvg-id="st-radio-cern-u-i-ukraine-chernivtsi-uk-5d1eb9571cfb0339" radio-endpoint-id="ep-93601704dd85aa94" group-title="uk",Radio Cernăuți - Ukraine - Chernivtsi
+#EXTINF:-1 tvg-id="st-radio-cern-u-i-ukraine-chernivtsi-uk-5d1eb9571cfb0339" radio-endpoint-id="ep-93601704dd85aa94" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Cernăuți - Ukraine - Chernivtsi
 https://c4.radioboss.fm:18260/stream
-#EXTINF:-1 tvg-id="st-radio-dubstep-ukraine-uk-23b760183ed0b36f" radio-endpoint-id="ep-1f86eadaa965a543" group-title="uk",RADIO DUBSTEP Ukraine
+#EXTINF:-1 tvg-id="st-radio-dubstep-ukraine-uk-23b760183ed0b36f" radio-endpoint-id="ep-1f86eadaa965a543" group-title="uk" tvg-country="UA" tvg-language="uk",RADIO DUBSTEP Ukraine
 https://online.radiorecord.com.ua/dub
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-34ebb41078aa30cb" group-title="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-34ebb41078aa30cb" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
 https://7rays.stream.laut.fm/7rays?ref=radiode&t302=2026-06-09_11-30-40&uuid=4401ab7c-f56d-4834-ae94-aa446b810ff0
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-689ff820f4875990" radio-codec="aac" group-title="uk",Radio Free Ukraine [AAC]
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-689ff820f4875990" radio-codec="aac" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [AAC]
 https://node-03.zeno.fm/rc7uyhp339duv.aac
-#EXTINF:-1 tvg-id="st-radio-gold-ukraine-uk-fdc5199c3df5717d" radio-endpoint-id="ep-e9848166a103c7ce" group-title="uk",Radio Gold Ukraine
+#EXTINF:-1 tvg-id="st-radio-gold-ukraine-uk-fdc5199c3df5717d" radio-endpoint-id="ep-e9848166a103c7ce" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Gold Ukraine
 https://online.radioplayer.ua/RadioGold
-#EXTINF:-1 tvg-id="st-radio-kyiv-98-fm-ukraine-kyiv-uk-397817b6302c1e01" radio-endpoint-id="ep-04394bd2ef3f818b" group-title="uk",Radio Kyiv - 98 FM - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-radio-kyiv-98-fm-ukraine-kyiv-uk-397817b6302c1e01" radio-endpoint-id="ep-04394bd2ef3f818b" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Kyiv - 98 FM - Ukraine - Kyiv
 https://cdn.vsnw.net:8943/kyiv_fm_128k
-#EXTINF:-1 tvg-id="st-radio-lux-fm-ukraine-uk-f220b8ff1953f3da" radio-endpoint-id="ep-9b251639d2ff23a7" group-title="uk",Radio Lux FM Ukraine
+#EXTINF:-1 tvg-id="st-radio-lux-fm-ukraine-uk-f220b8ff1953f3da" radio-endpoint-id="ep-9b251639d2ff23a7" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Lux FM Ukraine
 http://lux.radio.tvstitch.com/kyiv/lux_adv_hd
-#EXTINF:-1 tvg-id="st-radio-maria-ukraine-uk-e26e6997f707d3bb" radio-endpoint-id="ep-d7593d85a31b44df" group-title="uk",Radio Maria Ukraine
+#EXTINF:-1 tvg-id="st-radio-maria-ukraine-uk-e26e6997f707d3bb" radio-endpoint-id="ep-d7593d85a31b44df" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Maria Ukraine
 http://dreamsiteradiocp.com:8022/stream
-#EXTINF:-1 tvg-id="st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be" radio-endpoint-id="ep-6eb3a524df21e218" group-title="uk",Radio Maximum - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be" radio-endpoint-id="ep-6eb3a524df21e218" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Maximum - Ukraine - Kyiv
 https://lux.radio.tvstitch.com/kyiv/max_adv_sd
-#EXTINF:-1 tvg-id="st-radio-melody-ukraine-uk-cc2414ff254eef08" radio-endpoint-id="ep-1c51ea66ae5b364f" group-title="uk",Radio Melody Ukraine
+#EXTINF:-1 tvg-id="st-radio-melody-ukraine-uk-cc2414ff254eef08" radio-endpoint-id="ep-1c51ea66ae5b364f" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Melody Ukraine
 http://178.32.146.187:6126/
-#EXTINF:-1 tvg-id="st-radio-more-ukraine-uk-a8163cfa0c957491" radio-endpoint-id="ep-9f75e167d26f4620" group-title="uk",Radio More Ukraine
+#EXTINF:-1 tvg-id="st-radio-more-ukraine-uk-a8163cfa0c957491" radio-endpoint-id="ep-9f75e167d26f4620" group-title="uk" tvg-country="UA" tvg-language="uk",Radio More Ukraine
 http://s9.yesstreaming.net:7080/stream
-#EXTINF:-1 tvg-id="st-radio-nezalezhnist-106-7-106-7-fm-lviv-l-vivs-ka-8e5e0506ee9371d2" radio-endpoint-id="ep-c8dd9eb052ae02bc" group-title="uk",Radio Nezalezhnist 106.7 | Радіо Незалежність – 106.7 FM – Lviv – L’vivs’ka Oblast’ – UA
+#EXTINF:-1 tvg-id="st-radio-nezalezhnist-106-7-106-7-fm-lviv-l-vivs-ka-8e5e0506ee9371d2" radio-endpoint-id="ep-c8dd9eb052ae02bc" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Nezalezhnist 106.7 | Радіо Незалежність – 106.7 FM – Lviv – L’vivs’ka Oblast’ – UA
 http://rad.radio-n.com:8000/
-#EXTINF:-1 tvg-id="st-radio-nostalgie-99-0-99-0-fm-kiev-kyiv-city-ua-u-fcb1c8c5ab553444" radio-endpoint-id="ep-2cc4b834ce5f0dcb" radio-codec="hls" group-title="uk",Радио Ностальжи (Radio Nostalgie) 99.0 – 99.0 FM – Kiev – Kyiv City – UA [HLS]
+#EXTINF:-1 tvg-id="st-radio-nostalgie-99-0-99-0-fm-kiev-kyiv-city-ua-u-fcb1c8c5ab553444" radio-endpoint-id="ep-2cc4b834ce5f0dcb" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Радио Ностальжи (Radio Nostalgie) 99.0 – 99.0 FM – Kiev – Kyiv City – UA [HLS]
 https://765211.live.tvstitch.com/stream.m3u8?&m=aHR0cHM6Ly9zdHJlYW12aWRlby5sdXhuZXQudWEvbm9zdGFsZ2llX2Fkdi9tYXN0ZXIubTN1OA==&u=&channel=nostalgie
-#EXTINF:-1 tvg-id="st-radio-nostalgie-99-0-99-0-fm-kiev-kyiv-city-ua-u-fcb1c8c5ab553444" radio-endpoint-id="ep-27b4822a236167da" radio-codec="hls" group-title="uk",Радио Ностальжи (Radio Nostalgie) 99.0 – 99.0 FM – Kiev – Kyiv City – UA [HLS]
+#EXTINF:-1 tvg-id="st-radio-nostalgie-99-0-99-0-fm-kiev-kyiv-city-ua-u-fcb1c8c5ab553444" radio-endpoint-id="ep-27b4822a236167da" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Радио Ностальжи (Radio Nostalgie) 99.0 – 99.0 FM – Kiev – Kyiv City – UA [HLS]
 https://streamvideol1.luxnet.ua/nostalgi/nostalgi.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="st-radio-palais-royal-ukraine-odesa-uk-ed1bdb15b8c5bbfc" radio-endpoint-id="ep-bcbba1f04fd09484" group-title="uk",Radio Palais Royal - Ukraine - Odesa
+#EXTINF:-1 tvg-id="st-radio-palais-royal-ukraine-odesa-uk-ed1bdb15b8c5bbfc" radio-endpoint-id="ep-bcbba1f04fd09484" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Palais Royal - Ukraine - Odesa
 https://globalic.stream:1150/stream
-#EXTINF:-1 tvg-id="st-radio-provinciya-ukraine-derazhnya-uk-e92bc5f025271b2a" radio-endpoint-id="ep-b06cffb3ec1099b5" group-title="uk",Radio Provinciya - Ukraine - Derazhnya
+#EXTINF:-1 tvg-id="st-radio-provinciya-ukraine-derazhnya-uk-e92bc5f025271b2a" radio-endpoint-id="ep-b06cffb3ec1099b5" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Provinciya - Ukraine - Derazhnya
 https://provinciya.stream.laut.fm/provinciya
-#EXTINF:-1 tvg-id="st-radio-pyatnitsa-ukraine-kyiv-uk-e7b728928d8dc8aa" radio-endpoint-id="ep-13621c6bdca31d1b" group-title="uk",Radio Pyatnitsa - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-radio-pyatnitsa-ukraine-kyiv-uk-e7b728928d8dc8aa" radio-endpoint-id="ep-13621c6bdca31d1b" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Pyatnitsa - Ukraine - Kyiv
 https://cast.mediaonline.net.ua/radiopyatnica320
-#EXTINF:-1 tvg-id="st-radio-relax-ukraine-uk-5d272875bbdc1db1" radio-endpoint-id="ep-e2a93a0507423fe8" group-title="uk",Radio Relax Ukraine
+#EXTINF:-1 tvg-id="st-radio-relax-ukraine-uk-5d272875bbdc1db1" radio-endpoint-id="ep-e2a93a0507423fe8" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Relax Ukraine
 http://icecast.vgtrk.cdnvideo.ru/mayakfm
-#EXTINF:-1 tvg-id="st-radio-respect-ukraine-kyiv-uk-a636f4c039ea4ada" radio-endpoint-id="ep-838332e34ffebe12" group-title="uk",Radio Respect - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-radio-respect-ukraine-kyiv-uk-a636f4c039ea4ada" radio-endpoint-id="ep-838332e34ffebe12" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Respect - Ukraine - Kyiv
 https://listen6.myradio24.com/95451_128
-#EXTINF:-1 tvg-id="st-radio-roks-ukrainian-uk-68bb7af5c53c6837" radio-endpoint-id="ep-2b3c70ad1306a85a" group-title="uk",Radio ROKS Ukrainian
+#EXTINF:-1 tvg-id="st-radio-roks-ukrainian-uk-68bb7af5c53c6837" radio-endpoint-id="ep-2b3c70ad1306a85a" group-title="uk" tvg-country="UA" tvg-language="uk",Radio ROKS Ukrainian
 http://online.radioroks.ua/RadioROKS_Ukr_HD
-#EXTINF:-1 tvg-id="st-radio-roks-ukrainian-uk-68bb7af5c53c6837" radio-endpoint-id="ep-2fb02f12448cc8e9" group-title="uk",Radio ROKS Ukrainian
+#EXTINF:-1 tvg-id="st-radio-roks-ukrainian-uk-68bb7af5c53c6837" radio-endpoint-id="ep-2fb02f12448cc8e9" group-title="uk" tvg-country="UA" tvg-language="uk",Radio ROKS Ukrainian
 https://free.rcast.net/231930
-#EXTINF:-1 tvg-id="st-radio-sfera-music-eclectic-mix-from-ukraine-uk-eda6de4f8d68c79b" radio-endpoint-id="ep-b5df38ad74944108" group-title="uk",Radio Sfera Music - Eclectic Mix from Ukraine
+#EXTINF:-1 tvg-id="st-radio-sfera-music-eclectic-mix-from-ukraine-uk-eda6de4f8d68c79b" radio-endpoint-id="ep-b5df38ad74944108" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Sfera Music - Eclectic Mix from Ukraine
 https://radio.radioshansonplus.com:8005/radio
-#EXTINF:-1 tvg-id="st-radio-syaivo-ukraine-kolomyya-uk-46390ced1646d333" radio-endpoint-id="ep-c0b831da1fc20f69" radio-codec="mp3" group-title="uk",Radio Syaivo - Ukraine - Kolomyya [MP3]
+#EXTINF:-1 tvg-id="st-radio-syaivo-ukraine-kolomyya-uk-46390ced1646d333" radio-endpoint-id="ep-c0b831da1fc20f69" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Syaivo - Ukraine - Kolomyya [MP3]
 https://stream.ntktv.ua/syaivo.mp3
-#EXTINF:-1 tvg-id="st-radio-ukraine-first-channel-uk-54d5bbed210efa02" radio-endpoint-id="ep-e6d55427ab19a071" radio-codec="mp3" group-title="uk",Radio Ukraine - First channel [MP3]
+#EXTINF:-1 tvg-id="st-radio-ukraine-first-channel-uk-54d5bbed210efa02" radio-endpoint-id="ep-e6d55427ab19a071" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukraine - First channel [MP3]
 http://91.218.213.49:8000/ur1-mp3
-#EXTINF:-1 tvg-id="st-radio-ukraine-international-radio-uk-9916f50b03657e6a" radio-endpoint-id="ep-475e13e5f66cfb54" radio-codec="mp3" group-title="uk",Radio Ukraine International radio [MP3]
+#EXTINF:-1 tvg-id="st-radio-ukraine-international-radio-uk-9916f50b03657e6a" radio-endpoint-id="ep-475e13e5f66cfb54" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukraine International radio [MP3]
 http://radio.nrcu.gov.ua:8000/ur4-mp3-m
-#EXTINF:-1 tvg-id="st-radio-ukraine-second-channel-uk-f6845c8ef56f0562" radio-endpoint-id="ep-9da9b908862cb29a" radio-codec="mp3" group-title="uk",Radio Ukraine - Second channel [MP3]
+#EXTINF:-1 tvg-id="st-radio-ukraine-second-channel-uk-f6845c8ef56f0562" radio-endpoint-id="ep-9da9b908862cb29a" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukraine - Second channel [MP3]
 http://91.218.213.49:8000/ur2-mp3
-#EXTINF:-1 tvg-id="st-radio-ukraine-third-channel-uk-9c34fa59769772a8" radio-endpoint-id="ep-3f4655bad7a05b3d" radio-codec="mp3" group-title="uk",Radio Ukraine - Third channel [MP3]
+#EXTINF:-1 tvg-id="st-radio-ukraine-third-channel-uk-9c34fa59769772a8" radio-endpoint-id="ep-3f4655bad7a05b3d" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukraine - Third channel [MP3]
 http://91.218.213.49:8000/ur3-mp3
-#EXTINF:-1 tvg-id="st-radio-ukrainian-song-uk-44c7da328396ce8a" radio-endpoint-id="ep-31c89ea1ed1565e1" group-title="uk",Radio Ukrainian Song
+#EXTINF:-1 tvg-id="st-radio-ukrainian-song-uk-44c7da328396ce8a" radio-endpoint-id="ep-31c89ea1ed1565e1" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukrainian Song
 https://listen6.myradio24.com/50904
-#EXTINF:-1 tvg-id="st-radio-ukrainian-top-40-uk-e594ed55746ed5d8" radio-endpoint-id="ep-f1cf8d34d7eacf8e" radio-codec="aac" group-title="uk",Radio Прищепкін – Ukrainian Top 40 у прямому ефірі [AAC]
+#EXTINF:-1 tvg-id="st-radio-ukrainian-top-40-uk-e594ed55746ed5d8" radio-endpoint-id="ep-f1cf8d34d7eacf8e" radio-codec="aac" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Прищепкін – Ukrainian Top 40 у прямому ефірі [AAC]
 http://radio.ukraudio.com:8000/channel4.aac
-#EXTINF:-1 tvg-id="st-radio-vezha-fm-107-ukraine-ivano-frankivsk-uk-1061ee344467cb0c" radio-endpoint-id="ep-9d585a96ac30fecc" group-title="uk",Radio Vezha FM 107 - Ukraine - Ivano-Frankivsk
+#EXTINF:-1 tvg-id="st-radio-vezha-fm-107-ukraine-ivano-frankivsk-uk-1061ee344467cb0c" radio-endpoint-id="ep-9d585a96ac30fecc" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Vezha FM 107 - Ukraine - Ivano-Frankivsk
 https://listen6.myradio24.com/69829
-#EXTINF:-1 tvg-id="st-radio-wanda-fm-ukraine-ukraine-chernivtsi-uk-f9e7ee571de1b7f2" radio-endpoint-id="ep-9817142ac79820e9" radio-codec="mp3" group-title="uk",Radio Wanda FM Ukraine - Ukraine - Chernivtsi [MP3]
+#EXTINF:-1 tvg-id="st-radio-wanda-fm-ukraine-ukraine-chernivtsi-uk-f9e7ee571de1b7f2" radio-endpoint-id="ep-9817142ac79820e9" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Wanda FM Ukraine - Ukraine - Chernivtsi [MP3]
 https://icecast.xtvmedia.pp.ua/radiowandafm_hq.mp3
-#EXTINF:-1 tvg-id="st-radioex-ukraine-kyiv-uk-fa620d2e1cbc33fc" radio-endpoint-id="ep-3b9198b9b05b8be9" group-title="uk",Radioex - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-radioex-ukraine-kyiv-uk-fa620d2e1cbc33fc" radio-endpoint-id="ep-3b9198b9b05b8be9" group-title="uk" tvg-country="UA" tvg-language="uk",Radioex - Ukraine - Kyiv
 https://globalic.stream:1535/stream
-#EXTINF:-1 tvg-id="st-record-fm-ukraine-berdychiv-uk-fc26feb319336748" radio-endpoint-id="ep-ae9c96253b084350" group-title="uk",Record FM - Ukraine - Berdychiv
+#EXTINF:-1 tvg-id="st-record-fm-ukraine-berdychiv-uk-fc26feb319336748" radio-endpoint-id="ep-ae9c96253b084350" group-title="uk" tvg-country="UA" tvg-language="uk",Record FM - Ukraine - Berdychiv
 https://nrf1.newradio.it:10058/stream
-#EXTINF:-1 tvg-id="st-relife-0-ukraine-information-local-news-music-po-b7526882cdb65a57" radio-endpoint-id="ep-6cac619a48b95eb0" radio-codec="mp3" group-title="uk",ReLIFE (Решетилівка) - 0 - Ukraine - information - local news - music - pop [MP3]
+#EXTINF:-1 tvg-id="st-relife-0-ukraine-information-local-news-music-po-b7526882cdb65a57" radio-endpoint-id="ep-6cac619a48b95eb0" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",ReLIFE (Решетилівка) - 0 - Ukraine - information - local news - music - pop [MP3]
 https://rfiukraine.ice.infomaniak.ch/rfiukraine-96.mp3
-#EXTINF:-1 tvg-id="st-rui-radio-ukraine-international-kiev-kyiv-city-u-62cdd87742c3142e" radio-endpoint-id="ep-0564ef465c9ad553" radio-codec="mp3" group-title="uk",Радіо Україна – Всесвітня служба (RUI – Radio Ukraine International) – Kiev – Kyiv City – UA [MP3]
+#EXTINF:-1 tvg-id="st-rui-radio-ukraine-international-kiev-kyiv-city-u-62cdd87742c3142e" radio-endpoint-id="ep-0564ef465c9ad553" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Україна – Всесвітня служба (RUI – Radio Ukraine International) – Kiev – Kyiv City – UA [MP3]
 http://91.218.213.49:8000/ur4-mp3
-#EXTINF:-1 tvg-id="st-sun-fm-gold-kiev-kyiv-city-ua-uk-4943ab71561d1225" radio-endpoint-id="ep-8ed5bf0ec7d02096" group-title="uk",SUN FM Gold – Kiev – Kyiv City – UA
+#EXTINF:-1 tvg-id="st-sun-fm-gold-kiev-kyiv-city-ua-uk-4943ab71561d1225" radio-endpoint-id="ep-8ed5bf0ec7d02096" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM Gold – Kiev – Kyiv City – UA
 https://stream.sunfmua.com:8000/gold
-#EXTINF:-1 tvg-id="st-sun-fm-rock-kiev-kyiv-city-ua-uk-e792a691cc4e2b00" radio-endpoint-id="ep-edc207262928cd7d" group-title="uk",SUN FM Rock – Kiev – Kyiv City – UA
+#EXTINF:-1 tvg-id="st-sun-fm-rock-kiev-kyiv-city-ua-uk-e792a691cc4e2b00" radio-endpoint-id="ep-edc207262928cd7d" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM Rock – Kiev – Kyiv City – UA
 https://stream.sunfmua.com:8000/rock
-#EXTINF:-1 tvg-id="st-sun-fm-ukraine-uk-30e1455c9bde657e" radio-endpoint-id="ep-8c0109469185c003" group-title="uk",SUN FM UKRAINE
+#EXTINF:-1 tvg-id="st-sun-fm-ukraine-uk-30e1455c9bde657e" radio-endpoint-id="ep-8c0109469185c003" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM UKRAINE
 https://ec5.yesstreaming.net:2225/stream
-#EXTINF:-1 tvg-id="st-sunfm-ukraine-uk-d30de2bb06e5e41e" radio-endpoint-id="ep-113e18b9238f6c47" group-title="uk",SunFM Ukraine
+#EXTINF:-1 tvg-id="st-sunfm-ukraine-uk-d30de2bb06e5e41e" radio-endpoint-id="ep-113e18b9238f6c47" group-title="uk" tvg-country="UA" tvg-language="uk",SunFM Ukraine
 https://stream.sunfmua.com:8000/sunfm
-#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-5131d8d23b390e64" group-title="uk",Top Radio FROM UKRAINE TO SPAIN
+#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-5131d8d23b390e64" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN
 http://topradio.stream.laut.fm/topradio?t302=2026-06-10_01-29-38&uuid=8ab03899-846d-41d2-b1da-57a5b3b3289f
-#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-f3d537c38bf7f2bd" group-title="uk",Top Radio FROM UKRAINE TO SPAIN
+#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-f3d537c38bf7f2bd" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN
 https://laut.fm/topradio
-#EXTINF:-1 tvg-id="st-trans-world-radio-ukraine-192-ukraine-uk-9bd0d19150cf2a20" radio-endpoint-id="ep-40f403ad2bb010b9" group-title="uk",Trans World Radio Ukraine - 192 - Ukraine -
+#EXTINF:-1 tvg-id="st-trans-world-radio-ukraine-192-ukraine-uk-9bd0d19150cf2a20" radio-endpoint-id="ep-40f403ad2bb010b9" group-title="uk" tvg-country="UA" tvg-language="uk",Trans World Radio Ukraine - 192 - Ukraine -
 https://eclipse-radio.eclipse-streaming.co.za/public/transworldradioukraine/playlist.pls
-#EXTINF:-1 tvg-id="st-true-black-metal-radio-ukraine-kharkiv-uk-b6a08d7a096286c8" radio-endpoint-id="ep-618194971f6700be" group-title="uk",True Black Metal Radio - Ukraine - Kharkiv
+#EXTINF:-1 tvg-id="st-true-black-metal-radio-ukraine-kharkiv-uk-b6a08d7a096286c8" radio-endpoint-id="ep-618194971f6700be" group-title="uk" tvg-country="UA" tvg-language="uk",True Black Metal Radio - Ukraine - Kharkiv
 https://trueblackmetalradio.com:666/radio
-#EXTINF:-1 tvg-id="st-tunemofm-dance-beats-from-ukraine-uk-f3f969bd0f8ca99d" radio-endpoint-id="ep-f5822f5902ce07c3" group-title="uk",TunemoFM - Dance Beats from Ukraine
+#EXTINF:-1 tvg-id="st-tunemofm-dance-beats-from-ukraine-uk-f3f969bd0f8ca99d" radio-endpoint-id="ep-f5822f5902ce07c3" group-title="uk" tvg-country="UA" tvg-language="uk",TunemoFM - Dance Beats from Ukraine
 https://listen1.myradio24.com/tunemofm
-#EXTINF:-1 tvg-id="st-ua-radio-ukraine-international-ur4-uk-2d0612246322f309" radio-endpoint-id="ep-b9de4a9789c24abc" radio-codec="mp3" group-title="uk",UA: Radio Ukraine International – UR4 [MP3]
+#EXTINF:-1 tvg-id="st-ua-radio-ukraine-international-ur4-uk-2d0612246322f309" radio-endpoint-id="ep-b9de4a9789c24abc" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",UA: Radio Ukraine International – UR4 [MP3]
 http://radio.nrcu.gov.ua:8000/ur4-mp3
-#EXTINF:-1 tvg-id="st-ua-talk-radio-from-ukraine-uk-ae768777faa9f53e" radio-endpoint-id="ep-29905dced547bfae" radio-codec="mp3" group-title="uk",UA: Українське радіо - Talk Radio from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-ua-talk-radio-from-ukraine-uk-ae768777faa9f53e" radio-endpoint-id="ep-29905dced547bfae" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",UA: Українське радіо - Talk Radio from Ukraine [MP3]
 https://worldradio.online/proxy/?q=http://radio.nrcu.gov.ua:8000/ur1-mp3-m
-#EXTINF:-1 tvg-id="st-ukraine-kharkiv-uk-d84526fbdb632e2e" radio-endpoint-id="ep-007130d772853f3f" group-title="uk",Радіо Накипіло - Ukraine - Kharkiv
+#EXTINF:-1 tvg-id="st-ukraine-kharkiv-uk-d84526fbdb632e2e" radio-endpoint-id="ep-007130d772853f3f" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Накипіло - Ukraine - Kharkiv
 https://radiostream.nakypilo.ua/full
-#EXTINF:-1 tvg-id="st-ukraine-kyiv-uk-eb20a43a3a846583" radio-endpoint-id="ep-cff0220c6fb42b85" group-title="uk",Радіо Ісландія - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-ukraine-kyiv-uk-eb20a43a3a846583" radio-endpoint-id="ep-cff0220c6fb42b85" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Ісландія - Ukraine - Kyiv
 https://s3.radio.co/sa3e464c40/listen
-#EXTINF:-1 tvg-id="st-ukraine-vinnytsia-uk-9627bf214620e5d0" radio-endpoint-id="ep-75fe628a440a35d9" radio-codec="mp3" group-title="uk",Українське радіо - Ukraine - Vinnytsia [MP3]
+#EXTINF:-1 tvg-id="st-ukraine-vinnytsia-uk-9627bf214620e5d0" radio-endpoint-id="ep-75fe628a440a35d9" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо - Ukraine - Vinnytsia [MP3]
 https://radio.ukr.radio/ur1-vn-mp3
-#EXTINF:-1 tvg-id="st-ukrainian-radio-ltava-uk-b48feb1174a3c4db" radio-endpoint-id="ep-6d25331156999950" radio-codec="aac" group-title="uk",Ukrainian radio Ltava [AAC]
+#EXTINF:-1 tvg-id="st-ukrainian-radio-ltava-uk-b48feb1174a3c4db" radio-endpoint-id="ep-6d25331156999950" radio-codec="aac" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian radio Ltava [AAC]
 http://radio.nrcu.gov.ua:8000/ur1-pl-aacplus
-#EXTINF:-1 tvg-id="st-ukrainian-radio-ltava-uk-b48feb1174a3c4db" radio-endpoint-id="ep-a759f9e97d7ddc65" radio-codec="mp3" group-title="uk",Ukrainian radio Ltava [MP3]
+#EXTINF:-1 tvg-id="st-ukrainian-radio-ltava-uk-b48feb1174a3c4db" radio-endpoint-id="ep-a759f9e97d7ddc65" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian radio Ltava [MP3]
 http://radio.nrcu.gov.ua:8000/ur1-pl-mp3
-#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-78f63ae235d50268" group-title="uk",Ukrainian Radio
+#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-78f63ae235d50268" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian Radio
 https://free.rcast.net/254949
-#EXTINF:-1 tvg-id="st-zahidfm-ukraine-mukacheve-uk-c8b61fed2c0ecf98" radio-endpoint-id="ep-1b4a307489132166" group-title="uk",ZahidFM+ - Ukraine - Mukacheve
+#EXTINF:-1 tvg-id="st-zahidfm-ukraine-mukacheve-uk-c8b61fed2c0ecf98" radio-endpoint-id="ep-1b4a307489132166" group-title="uk" tvg-country="UA" tvg-language="uk",ZahidFM+ - Ukraine - Mukacheve
 https://radio.zfm.com.ua:8443/zfm
-#EXTINF:-1 tvg-id="st-zakar-pattya-101-9-fm-101-9-fm-kharkiv-kharkivs--92c83b7816c2779d" radio-endpoint-id="ep-e90892348efae27c" radio-codec="mp3" group-title="uk",Zakar Pattya 101.9 FM – 101.9 FM – Kharkiv – Kharkivs’ka Oblast’ – UA [MP3]
+#EXTINF:-1 tvg-id="st-zakar-pattya-101-9-fm-101-9-fm-kharkiv-kharkivs--92c83b7816c2779d" radio-endpoint-id="ep-e90892348efae27c" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Zakar Pattya 101.9 FM – 101.9 FM – Kharkiv – Kharkivs’ka Oblast’ – UA [MP3]
 http://195.234.148.51:8000/stream.mp3?18

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "radiova-stations",
-  "generatedAt": "2026-07-22T15:49:22.196Z",
+  "generatedAt": "2026-12-04T04:49:45.245Z",
   "sources": [
     {
       "sourceId": "m3u-radio-music-playlists",
@@ -38,40 +38,40 @@
         "path": "playlists/all.m3u",
         "stationCount": 293,
         "endpointCount": 335,
-        "sha256": "316945d98f903d3f752a79da3ca45de3bae5e68a5d3e79fe4f067b897841ec4a",
-        "generatedAt": "2026-07-22T15:49:22.196Z",
+        "sha256": "c071ea86ba5ed3e12b2f1d4ad767a99776110003fa4984007761007861ad9c67",
+        "generatedAt": "2026-12-04T04:49:45.245Z",
         "source": "manual+automatic"
       },
       {
         "path": "playlists/de.m3u",
         "stationCount": 42,
         "endpointCount": 42,
-        "sha256": "0df2f467e21e151896fc848e4726178479dcbc259753c53647f16d8b0118ca74",
-        "generatedAt": "2026-07-22T15:49:22.196Z",
+        "sha256": "307931fe0727e79a328072d7684b491042ad7e3212beacddc6297277dd494fa5",
+        "generatedAt": "2026-12-04T04:49:45.245Z",
         "source": "manual+automatic"
       },
       {
         "path": "playlists/en.m3u",
         "stationCount": 111,
         "endpointCount": 146,
-        "sha256": "7e5be6943fd512f802ef27ec075b93fc0e9faed51b2182b0b8313b96c7578316",
-        "generatedAt": "2026-07-22T15:49:22.196Z",
+        "sha256": "e9c435c45bc353c99fa749d3ceedb838bca608c224ae27355963e4d4b8d913d3",
+        "generatedAt": "2026-12-04T04:49:45.245Z",
         "source": "manual+automatic"
       },
       {
         "path": "playlists/global.m3u",
         "stationCount": 48,
         "endpointCount": 48,
-        "sha256": "4c5194c5323ce7a10dae5c490fb981f61abfa93038a480964ddca4f78827a9ef",
-        "generatedAt": "2026-07-22T15:49:22.196Z",
+        "sha256": "1a85bb50edce1384285e871c400bb56efabce4377063ce2e90ebf235edb46652",
+        "generatedAt": "2026-12-04T04:49:45.245Z",
         "source": "manual+automatic"
       },
       {
         "path": "playlists/uk.m3u",
         "stationCount": 93,
         "endpointCount": 100,
-        "sha256": "328ecdcbf3976731cbb0ed7af9241194bb3734212906162cbad6e4da30ebd1d1",
-        "generatedAt": "2026-07-22T15:49:22.196Z",
+        "sha256": "a3f3685611b68a7214ff4cb54f6bc346d9ad04c87be67398b3d05c094e20cab8",
+        "generatedAt": "2026-12-04T04:49:45.245Z",
         "source": "manual+automatic"
       }
     ]
