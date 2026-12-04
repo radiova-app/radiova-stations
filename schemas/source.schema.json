@@ -33,9 +33,19 @@
           "required": ["mode", "includeDirectories"],
           "properties": {
             "mode": { "const": "directories" },
-            "includeDirectories": { "type": "array", "minItems": 1, "items": { "type": "string" } },
-            "includePatterns": { "type": "array", "items": { "type": "string" } },
-            "excludePatterns": { "type": "array", "items": { "type": "string" } }
+            "includeDirectories": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "type": "string" }
+            },
+            "includePatterns": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "excludePatterns": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
           },
           "additionalProperties": false
         },
@@ -44,9 +54,20 @@
           "required": ["mode", "allowedRoots", "includePatterns"],
           "properties": {
             "mode": { "const": "patterns" },
-            "allowedRoots": { "type": "array", "minItems": 1, "items": { "type": "string" } },
-            "includePatterns": { "type": "array", "minItems": 1, "items": { "type": "string" } },
-            "excludePatterns": { "type": "array", "items": { "type": "string" } }
+            "allowedRoots": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "type": "string" }
+            },
+            "includePatterns": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "type": "string" }
+            },
+            "excludePatterns": {
+              "type": "array",
+              "items": { "type": "string" }
+            }
           },
           "additionalProperties": false
         }

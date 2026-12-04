@@ -85,6 +85,7 @@ m3u-radio-music-playlists
 - Normalization rules
 - Manual overrides
 - Default presets and collections
+
 # Private import flow
 
 Run `stations interactive` for a TTY-assisted local run or `stations update` for Docker, cron, and CI. Both use the same private update service and do not write this repository. The updater stores ETag/SHA state privately, validates only eligible streams, and emits review artifacts. A maintainer reviews those artifacts and makes any catalog or default changes here manually.

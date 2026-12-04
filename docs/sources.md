@@ -35,6 +35,7 @@ Key settings:
 
 The upstream repository is NOT loaded by client applications at runtime.
 Import is performed by build pipelines, scheduled jobs, or backend services.
+
 # Remote source selection
 
 The private updater never clones upstream repositories. GitHub imports use explicit reviewed files by default; an empty explicit allowlist intentionally imports nothing. Directory or pattern selection is allowed only beneath configured roots and is bounded by depth, file, entry, and byte limits. `GITHUB_TOKEN` is optional and is not stored in this repository.

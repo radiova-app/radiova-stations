@@ -54,6 +54,7 @@ pnpm format     # formatting
 - Corrupted cache must not break the app
 - Catalog updates must not delete user favorites
 - Favorites are stored by stable station ID
+
 # Remote updater maintenance
 
 Use bounded sample runs before a full validation. A token can reduce GitHub API rate-limit pressure but must be supplied only as `GITHUB_TOKEN`. Docker runs are one-shot and should be scheduled by the operator. Do not commit caches, fetched M3U files, stream health results, or credentials. Review artifacts before publishing a separate manual change.

@@ -20,11 +20,21 @@
   "$defs": {
     "playlist": {
       "type": "object",
-      "required": ["requiredStationIds", "preferredStationIds", "maximumStations"],
+      "required": [
+        "requiredStationIds",
+        "preferredStationIds",
+        "maximumStations"
+      ],
       "additionalProperties": false,
       "properties": {
-        "requiredStationIds": { "type": "array", "items": { "type": "string" } },
-        "preferredStationIds": { "type": "array", "items": { "type": "string" } },
+        "requiredStationIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "preferredStationIds": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
         "maximumStations": { "type": "integer", "minimum": 1 }
       }
     }
