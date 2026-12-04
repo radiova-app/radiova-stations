@@ -69,3 +69,301 @@ https://rs16.stream24.net/horeb.aac
 https://cast.magicstreams.gr:9111/stream/1/
 #EXTINF:-1 tvg-id="manual-bbn-radio-german" radio-endpoint-id="manual-bbn-radio-german-aac" radio-codec="aac" group-title="de" tvg-country="US" tvg-language="de" radiova-category="talk" radiova-tags="christian;bbn",BBN Radio German [AAC]
 http://stream2.bbnradio.org:8000/german.aac
+#EXTINF:-1 tvg-id="st-0-100-80er-90er-laut-fm-de-683bc19a08f9c2ae" radio-endpoint-id="ep-1167c6a9cd2c42fd" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",0-100 80er/90er - laut.fm [MP3 128]
+https://0-100-80er-90er.stream.laut.fm/0-100-80er-90er
+#EXTINF:-1 tvg-id="st-0nlineradio-2010er-de-c6800a428b7300b2" radio-endpoint-id="ep-f811de17b1099e8f" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio 2010er [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-2010er?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1OTUwJmQ9YWJiMmY1OTc2ZDU0OTllMDRlNWI
+#EXTINF:-1 tvg-id="st-0nlineradio-50s-de-31c85ce789929ff7" radio-endpoint-id="ep-47464b75cda1d2a8" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio 50s [MP3 192]
+https://0nlineradio.stream39.radiohost.de/0r-50s?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzMTU1JmQ9Nzg3MGM1Y2NjNTljYjljY2RmYTY
+#EXTINF:-1 tvg-id="st-0nlineradio-60s-de-7e100ad564cbc216" radio-endpoint-id="ep-1e22a16cc5f407f0" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio 60s [MP3 192]
+https://0nlineradio.stream39.radiohost.de/0r-60s?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNDExJmQ9MjFmNzYxNjQ5ODI0ODYwNzBkMmY
+#EXTINF:-1 tvg-id="st-0nlineradio-70s-de-adee3b9162af788d" radio-endpoint-id="ep-db7d1df684205280" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio 70s [MP3 192]
+https://0nlineradio.stream42.radiohost.de/0r-70s?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNDU1JmQ9MmM2NTdlYjJhYWEyN2I0OTAxYTE
+#EXTINF:-1 tvg-id="st-0nlineradio-80s-de-ae7f786f7d1eac80" radio-endpoint-id="ep-f887d471fa486a7f" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio 80s [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-80s?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNzQwJmQ9M2I2ZTBmNzAzNmJhOWU1MTBiMzY
+#EXTINF:-1 tvg-id="st-0nlineradio-80s-rock-de-591ae79ee9dd4ce0" radio-endpoint-id="ep-8bd9783f302ce562" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio 80s ROCK [MP3 192]
+https://0nlineradio.stream42.radiohost.de/0r-80s-rock?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyNDkzJmQ9YWFjYTJhYmNlMzNmYWM5NDRhZWY
+#EXTINF:-1 tvg-id="st-0nlineradio-90s-de-429004316eb0e157" radio-endpoint-id="ep-c74390737481bcb0" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio 90s [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-90s?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNzI3JmQ9YWQ5N2IwZDgyZTExM2FhYjc2OTU
+#EXTINF:-1 tvg-id="st-0nlineradio-american-christmas-de-e2fd16f667fff7bd" radio-endpoint-id="ep-8cc637b77f9a2efb" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio AMERICAN CHRISTMAS [MP3 192]
+https://0nlineradio.stream42.radiohost.de/0r-us-christmas?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2MzY1JmQ9OTk1MDEwZjhkNGZhNzZmYWQ5NDg
+#EXTINF:-1 tvg-id="st-0nlineradio-bach-de-eee649c08e9a300f" radio-endpoint-id="ep-2b96bc5d0cd63a0c" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio BACH [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-bach?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5NzkwJmQ9YWYxNDA0MzQ1NjQzZDhkNDJmYWI
+#EXTINF:-1 tvg-id="st-0nlineradio-beethoven-de-143700269cccad48" radio-endpoint-id="ep-86059a744a2472c1" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio BEETHOVEN [MP3 192]
+https://0nlineradio.stream39.radiohost.de/0r-beethoven?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTUwJmQ9YTM2NWM0YzExODMwN2Y0MTc1Y2Q
+#EXTINF:-1 tvg-id="st-0nlineradio-brazil-de-f8fb13812b761df9" radio-endpoint-id="ep-d9dc8a05afb4e146" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio BRAZIL [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-brazil?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2MjIxJmQ9NWJkN2MyNjIxYTZhMmUwZmVlNTI
+#EXTINF:-1 tvg-id="st-0nlineradio-classic-rock-de-f8699b91bc48854d" radio-endpoint-id="ep-38763a78453b897b" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio CLASSIC ROCK [MP3 192]
+https://0nlineradio.stream39.radiohost.de/0r-classic-rock?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1NDg5JmQ9NjRkNWU5NGQ3NGIxYmI3YzMzYzE
+#EXTINF:-1 tvg-id="st-0nlineradio-country-de-711a6ca356e27588" radio-endpoint-id="ep-01f44adc005c0232" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio COUNTRY [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-country?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyMTUzJmQ9ODU3YjhmOWQ3NTg2M2UwNWEwMDk
+#EXTINF:-1 tvg-id="st-0nlineradio-deutschrock-de-d231e139363ce7a3" radio-endpoint-id="ep-43af6b33af3d1a72" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio DEUTSCHROCK [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-deutschrock?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2MDQ3JmQ9Nzc0ZDZiMTM3MmJmOGM5M2I1MDE
+#EXTINF:-1 tvg-id="st-0nlineradio-greatest-hits-de-a3bf289789d637a3" radio-endpoint-id="ep-c01b4d0ee2fd1341" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio GREATEST HITS [MP3 192]
+https://0nlineradio.stream42.radiohost.de/0r-greatest-hits?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzOTQyJmQ9MzdiYzU1ZjFhNzNkYzFjOWViZWM
+#EXTINF:-1 tvg-id="st-0nlineradio-h-ndel-de-10691cb261c22e3e" radio-endpoint-id="ep-3db04e4f554f7488" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio HÄNDEL [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-haendel?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyNTA1JmQ9NTM1YTA0MTZiNzk3MWE5MzQ1N2I
+#EXTINF:-1 tvg-id="st-0nlineradio-house-de-bdc022bf94c45be8" radio-endpoint-id="ep-d6ad9b0323535523" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio HOUSE [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTUwJmQ9ZDQyNDg2NzlmZTZmY2MxYzk2ZDI
+#EXTINF:-1 tvg-id="st-0nlineradio-karneval-de-01bb360d6dfa93fc" radio-endpoint-id="ep-8c561fac81219d09" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio KARNEVAL [MP3 192]
+https://0nlineradio.stream42.radiohost.de/0r-karneval?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2MzY1JmQ9MTM4NDIyMTQ2ZTU2NTExYzhkMjc
+#EXTINF:-1 tvg-id="st-0nlineradio-latin-de-184ae604206b3033" radio-endpoint-id="ep-d86afe1d81082cb1" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio LATIN [MP3 192]
+https://0nlineradio.stream42.radiohost.de/0r-latin?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2MzYzJmQ9NTBlZTg0MzRkNzVjZmRlNjRlYmM
+#EXTINF:-1 tvg-id="st-0nlineradio-metal-de-0c7ae5283c05252e" radio-endpoint-id="ep-ada68568e84ee2f4" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio METAL [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-metal?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNjk5JmQ9NTk3NjBiMmI5OWU3OWRkNzljNTg
+#EXTINF:-1 tvg-id="st-0nlineradio-mozart-de-5de72b0ede6b645e" radio-endpoint-id="ep-08968828eb18a874" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio MOZART [MP3 192]
+https://0nlineradio.stream39.radiohost.de/0r-mozart?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyODU5JmQ9M2RiYTEwZDBmNWQ4N2VjYmRiMDc
+#EXTINF:-1 tvg-id="st-0nlineradio-neue-deutsche-welle-de-a6d59d56c3be5d25" radio-endpoint-id="ep-6e1095464c204d06" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio NEUE DEUTSCHE WELLE [MP3 192]
+https://0nlineradio.stream42.radiohost.de/0r-neuedeutschewelle?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0OTY5JmQ9ODQwYWJhOTNjMTdiNDIxNTAzYWU
+#EXTINF:-1 tvg-id="st-0nlineradio-party-de-33a3821e2bd20d33" radio-endpoint-id="ep-7598ce0b4e665950" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio PARTY [MP3 192]
+https://0nlineradio.stream39.radiohost.de/0r-party?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2MTYyJmQ9NTljNDIzMDUzOWNhZWJjMTZmZmE
+#EXTINF:-1 tvg-id="st-0nlineradio-remix-de-045bd290823123b2" radio-endpoint-id="ep-cc0ae77a76340cf8" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio REMIX [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-remix?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU3MDI1JmQ9ODhhMTE3YWRkY2MxYjljY2QyMTM
+#EXTINF:-1 tvg-id="st-0nlineradio-schlager-evergreens-de-2af7f7cabe1a7c32" radio-endpoint-id="ep-1a04c265746bf314" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio SCHLAGER EVERGREENS [MP3 192]
+https://0nlineradio.stream42.radiohost.de/0r-schlager-evergreens?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MTU2JmQ9N2U0MGYwMDQ4Njc4MWIyODMwZWE
+#EXTINF:-1 tvg-id="st-0nlineradio-schlager-oldies-de-ef3ef79b9574779a" radio-endpoint-id="ep-5406679f4ab47533" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio SCHLAGER OLDIES [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-schlager-oldies?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzE1JmQ9ZTYxOTZjMWYyOWZhZjM2OWRkMzM
+#EXTINF:-1 tvg-id="st-0nlineradio-schubert-de-4cb35313071086a6" radio-endpoint-id="ep-854449544a1d6a42" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio SCHUBERT [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-schubert?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzEyJmQ9ZjEzZmZiZmQ3MTIwNTRiNTg1Y2E
+#EXTINF:-1 tvg-id="st-0nlineradio-soft-rock-de-4ae02c863f0c2e86" radio-endpoint-id="ep-2f1cbbb3abaef7b1" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio SOFT ROCK [MP3 192]
+https://0nlineradio.stream39.radiohost.de/0r-soft-rock?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjUzNTM5JmQ9OTc3MjViYjdjODYyMzY2MDQxMjI
+#EXTINF:-1 tvg-id="st-0nlineradio-urban-de-3da9885bfbcdb7ef" radio-endpoint-id="ep-432a334a452917ff" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio URBAN [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-urban?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2NTQ2JmQ9MWYyZDljMGJhZjg2NDlmODZkNWE
+#EXTINF:-1 tvg-id="st-0nlineradio-vivaldi-de-b4fb12df0e651957" radio-endpoint-id="ep-d2c544bf9f5226fc" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio VIVALDI [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-vivaldi?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyMTU2JmQ9MTA3NGZhODkyODQ0NWJkNTNiMzM
+#EXTINF:-1 tvg-id="st-0nlineradio-volksmusik-de-58dd70f88bc9b7fd" radio-endpoint-id="ep-8fb6ce06147cd657" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",0nlineradio VOLKSMUSIK [MP3 192]
+https://0nlineradio.stream13.radiohost.de/0r-volksmusik?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2MDYwJmQ9M2JjNzAwYjgwODY2Mzc4NzA0ZWY
+#EXTINF:-1 tvg-id="st-1-4-1-progressive-de-91c2e8dcd4aa3845" radio-endpoint-id="ep-3508ca386cd49fa0" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1 4 1 Progressive [MP3 128]
+https://1-4-1-progressive.stream.laut.fm/1-4-1-progressive?pl=m3u&t302=2026-01-15_00-43-03&uuid=1984e815-1a3c-4e0a-aef2-40b8415a73e3
+#EXTINF:-1 tvg-id="st-1-fm-a-list-80s-de-f7e468d33a94fea6" radio-endpoint-id="ep-8d8780108556ee5b" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - A List 80s [MP3 256]
+https://strm112.1.fm/back280s_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-absolute-pop-latino-radio-de-f279d9ec3a8b3285" radio-endpoint-id="ep-f67419bde52f36c7" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Absolute Pop Latino Radio [MP3 256]
+https://strm112.1.fm/latino_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-absolute-top-40-radio-de-4517e0c8e19d2768" radio-endpoint-id="ep-a437707f93cb62ee" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Absolute TOP 40 Radio [MP3 256]
+https://strm112.1.fm/top40_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-absolute-trance-euro-radio-de-1c955da0872d6757" radio-endpoint-id="ep-bf6e0c8cda02463e" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Absolute Trance (Euro) Radio [MP3 256]
+https://strm112.1.fm/trance_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-alternative-rock-x-hits-radio-de-5fdaa75b5cbe325d" radio-endpoint-id="ep-e26a28cc54fc45fb" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Alternative Rock X Hits Radio [MP3 256]
+https://strm112.1.fm/x_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-ambient-psychill-de-c526d3e9ca01e5f4" radio-endpoint-id="ep-d8d98313b330ed1a" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Ambient Psychill [MP3 256]
+https://strm112.1.fm/ambientpsy_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-america-s-best-ballads-radio-de-3d2c9a8dc01e9d1f" radio-endpoint-id="ep-0e2714f61c2af348" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - America's Best Ballads Radio [MP3 256]
+https://strm112.1.fm/onelive_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-bay-smooth-jazz-radio-de-c4c28b2b4fb9178e" radio-endpoint-id="ep-aa7f1c7ecff667b4" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Bay Smooth Jazz Radio [MP3 256]
+https://strm112.1.fm/smoothjazz_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-blues-radio-de-98962ea9818c16ca" radio-endpoint-id="ep-ae07e087cc7567f9" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Blues Radio [MP3 256]
+https://strm112.1.fm/blues_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-bom-psytrance-radio-de-4e6fbc5c69ed5376" radio-endpoint-id="ep-6dd4208515cc87f8" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - BOM Psytrance Radio [MP3 256]
+https://strm112.1.fm/psytrance_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-bombay-beats-india-radio-de-b91f5c4cad33a250" radio-endpoint-id="ep-8eedb8333322ed3c" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Bombay Beats India Radio [MP3 256]
+https://strm112.1.fm/bombaybeats_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-bossa-nova-hits-de-79e79f19a12891d9" radio-endpoint-id="ep-5adf31aa3836121e" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Bossa Nova Hits [MP3 256]
+https://strm112.1.fm/bossanova_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-cafe-radio-de-cb8288b1d5fa409e" radio-endpoint-id="ep-711598629293e88a" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Cafe Radio [MP3 256]
+https://strm112.1.fm/caferadio_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-classic-rock-de-d7a10057eddba1e6" radio-endpoint-id="ep-63117395380c131b" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.fm classic rock [MP3 256]
+https://strm112.1.fm/crock_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-country-one-radio-de-0006a027e7e39091" radio-endpoint-id="ep-09772198ac829b96" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Country One Radio [MP3 256]
+https://strm112.1.fm/country_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-dance-one-radio-de-769f2fad4c1bd1d3" radio-endpoint-id="ep-8431b2fe8ac3ee57" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Dance One Radio [MP3 256]
+https://strm112.1.fm/dance_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-deep-techno-deep-house-de-3d34d86f5922fc19" radio-endpoint-id="ep-e9463e78aaef2af7" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Deep Techno & Deep House [MP3 256]
+https://strm112.1.fm/deeptech_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-disco-ball-70-s-80-s-radio-de-4e12190ecf2e02af" radio-endpoint-id="ep-8100577843a85c96" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Disco Ball 70's-80's Radio [MP3 256]
+https://strm112.1.fm/disco_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-gorilla-fm-radio-de-91aaad44c52001ee" radio-endpoint-id="ep-41ab10fb3a95c820" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Gorilla FM Radio [MP3 256]
+https://strm112.1.fm/gorillafm_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-high-voltage-radio-de-fed5c2330552441e" radio-endpoint-id="ep-235c957b2de5b4ac" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - High Voltage Radio [MP3 256]
+https://strm112.1.fm/highvoltage_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-ibiza-chill-tropical-de-98ca39ad552cb345" radio-endpoint-id="ep-7990f2ce7718eb81" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Ibiza Chill Tropical [MP3 256]
+https://strm112.1.fm/ibizachill_mobile_mp3?aw_0_req.gdpr=true
+#EXTINF:-1 tvg-id="st-1-fm-love-classics-radio-de-5e93f8ad5a1886a9" radio-endpoint-id="ep-deea79bda6309683" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Love Classics Radio [MP3 256]
+https://strm112.1.fm/loveclassics_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-movie-soundtrack-de-0c9b837467516176" radio-endpoint-id="ep-ff8e2e5969ac82ad" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Movie Soundtrack [MP3 256]
+https://strm112.1.fm/moviesoundtracks_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-otto-s-baroque-music-radio-de-466a62aeb74beb64" radio-endpoint-id="ep-6086a48f87e49fa4" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Otto's Baroque Music Radio [MP3 256]
+https://strm112.1.fm/baroque_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-otto-s-opera-house-music-radio-de-24c555f716b96b9e" radio-endpoint-id="ep-d52958f28f2155f1" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Otto's Opera House Music Radio [MP3 256]
+https://strm112.1.fm/opera_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-reggaetrade-radio-de-21f4a495cf469c93" radio-endpoint-id="ep-e5fb7d831884e1f6" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - ReggaeTrade Radio [MP3 256]
+https://strm112.1.fm/reggae_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-rock-classics-radio-de-3367714db77d791f" radio-endpoint-id="ep-3f1667ed21e51394" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM - Rock Classics Radio [MP3 256]
+https://strm112.1.fm/rockclassics_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-fm-top-40-ballads-radio-de-83d64927c8a5ba26" radio-endpoint-id="ep-1026281c4fe80aad" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",1.FM Top 40 Ballads Radio [MP3 256]
+https://strm112.1.fm/top40ballads_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-slowradio-de-35562590336119b4" radio-endpoint-id="ep-fbc3d36fb76cc4c8" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1_slowradio [MP3 128]
+https://1slowradio.stream.laut.fm/1_slowradio?uuid=fe6e44e2-1c6b-bafc-3f8e-51927485a4ba&t302=2026-10-17_21-20-56
+#EXTINF:-1 tvg-id="st-1-splash-70s-de-3e23dbbb754f434c" radio-endpoint-id="ep-c78b921ea147c96f" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",#1 Splash 70s [MP3 128]
+https://c4.auracast.net/radio/8040/radio.mp3
+#EXTINF:-1 tvg-id="st-100-5-das-hitradio-alemannia-livestream-de-73cf473e6625e4ad" radio-endpoint-id="ep-53680263f7655fe9" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",100\,5 DAS HITRADIO Alemannia-Livestream [MP3 128]
+https://dashitradio.stream05.radiohost.de/alemannia_128?upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1NjIxJmQ9NWM0NWFlYWUwM2NjNjU1ODU1NjI
+#EXTINF:-1 tvg-id="st-1000-70er-laut-fm-de-24282a1277c36fbe" radio-endpoint-id="ep-108496b668e0629f" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 70er - laut.fm [MP3 128]
+https://100070er.stream.laut.fm/100070er
+#EXTINF:-1 tvg-id="st-1000-80er-laut-fm-de-bd6df6507a3b8963" radio-endpoint-id="ep-5f20c058566cb5b0" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 80er - laut.fm [MP3 128]
+https://100080er.stream.laut.fm/100080er
+#EXTINF:-1 tvg-id="st-1000-90er-laut-fm-de-0b194f6731d6bc03" radio-endpoint-id="ep-849587353fd01b8f" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 90er - laut.fm [MP3 128]
+https://100090er.stream.laut.fm/100090er
+#EXTINF:-1 tvg-id="st-1000-country-hits-de-c713e3779ecd291d" radio-endpoint-id="ep-69e69cc8694f37b0" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Country Hits [MP3 128]
+https://1000countryhits.stream.laut.fm/1000countryhits?t302=2026-01-15_02-30-50&uuid=aec044c3-6982-4ec7-9eee-e7098477cbcd
+#EXTINF:-1 tvg-id="st-1000-discohits-de-e6be694f346a8987" radio-endpoint-id="ep-d70bf38a11d42d88" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Discohits [MP3 128]
+https://1000discohits.stream.laut.fm/1000discohits?uuid=04a91240-e976-e66b-3c14-160edbed89a1&t302=2026-10-17_18-40-13
+#EXTINF:-1 tvg-id="st-1000-electronic-dance-music-de-9f8e276f173812e6" radio-endpoint-id="ep-59239365091849bb" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",1000-ELECTRONIC-DANCE-MUSIC [MP3 128]
+https://1000-electronic-dance-music.stream.laut.fm/1000-electronic-dance-music?pl=m3u&t302=2026-01-15_07-00-37&uuid=723aa614-de54-4e48-af9b-a44bd7f9884b
+#EXTINF:-1 tvg-id="st-1000-electronic-dance-music-de-c4c0edce26a4cbd3" radio-endpoint-id="ep-e644b856b48f7eb0" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",1000 ELECTRONIC DANCE MUSIC [MP3 128]
+https://1000-electronic-dance-music.stream.laut.fm/1000-electronic-dance-music?uuid=dd1017a2-f7ac-169d-be15-d5013f3a15b9&t302=2026-10-17_18-04-47
+#EXTINF:-1 tvg-id="st-1000-goldschlager-de-33aa83e8aab98bb1" radio-endpoint-id="ep-72866ee0659bc89b" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Goldschlager [MP3 128]
+https://1000goldschlager.stream.laut.fm/1000goldschlager
+#EXTINF:-1 tvg-id="st-1000-hiphop-de-5befa5ae4786284a" radio-endpoint-id="ep-1a216e7ae5271bc9" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Hiphop [MP3 128]
+https://1000hiphop.stream.laut.fm/1000hiphop?uuid=046ebbe6-e500-89a6-6f0e-14eb87431346&t302=2026-10-17_20-30-58
+#EXTINF:-1 tvg-id="st-1000-hits-60s-de-b2c422aedf19bbb1" radio-endpoint-id="ep-3847e4481a71f7d4" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Hits 60s [MP3 128]
+https://c4.auracast.net:8020/stream
+#EXTINF:-1 tvg-id="st-1000-hits-love-de-a45661b5a15a7c06" radio-endpoint-id="ep-8e853d0e544719ed" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 HITS Love [MP3 128]
+https://c2.auracast.net:8097/stream
+#EXTINF:-1 tvg-id="st-1000-oldies-laut-fm-de-74413b1b217d1741" radio-endpoint-id="ep-0f96b93107898c08" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Oldies - laut.fm [MP3 128]
+https://1000oldies.stream.laut.fm/1000oldies
+#EXTINF:-1 tvg-id="st-1000-radiohits-de-ffe197a96f3074a4" radio-endpoint-id="ep-a5c09c1a27da0d45" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Radiohits [MP3 128]
+https://1000radiohits.stream.laut.fm/1000radiohits
+#EXTINF:-1 tvg-id="st-1000-techno-de-e9f4a21cad1bfefc" radio-endpoint-id="ep-54dec03c0eff1d7a" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Techno [MP3 128]
+https://1000techno.stream.laut.fm/1000techno?pl=m3u&t302=2026-01-15_05-44-54&uuid=6755f28b-3f75-4762-916c-484df706ef7d
+#EXTINF:-1 tvg-id="st-1000-weihnachten-de-ae8039e4e20043b2" radio-endpoint-id="ep-358a9e6255368aec" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Weihnachten [MP3 128]
+https://1000weihnachten.stream.laut.fm/1000weihnachten?uuid=55e8804e-1218-ea95-ec56-233387bd7304&t302=2026-10-17_21-11-24
+#EXTINF:-1 tvg-id="st-100rock-de-8e122c06ed7c25dc" radio-endpoint-id="ep-554bf9c83c77b630" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",100Rock [MP3 128]
+https://100rock.stream.laut.fm/100rock?t302=2026-01-15_03-51-55&uuid=134e1a02-ca9a-431c-89af-e79afbbebe9b
+#EXTINF:-1 tvg-id="st-101fm-90s-de-ace73a9bc06b2e9c" radio-endpoint-id="ep-2a624caff11b5ea2" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",101FM - 90s [MP3 128]
+https://0-2490erpoprock.stream.laut.fm/0-24_90er_pop_rock?uuid=1bc26a30-6505-d3bd-af6e-a6fd46776ea3&t302=2026-10-17_20-47-28
+#EXTINF:-1 tvg-id="st-101fm-charts-de-d57bf0a701c1ca7e" radio-endpoint-id="ep-5bedb1917a52a60f" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",101FM - Charts [MP3 128]
+https://0-24chartspoprock.stream.laut.fm/0-24_charts_pop_rock?t302=2026-01-15_02-55-46&uuid=225dd29d-c96b-4cab-9b6c-57c9ce505459
+#EXTINF:-1 tvg-id="st-101fm-oldies-de-c0fa64e206119737" radio-endpoint-id="ep-befd6774fda23ade" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",101FM - Oldies [MP3 128]
+https://0-24oldiespoprock.stream.laut.fm/0-24_oldies_pop_rock?t302=2018-02-08_09-30-33&uuid=3ac88db9-1764-4e5a-a776-f42c2a4ffe7a
+#EXTINF:-1 tvg-id="st-101fm-schlager-de-1fa1c64adec5c26a" radio-endpoint-id="ep-a7ec603b0b307574" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",101FM - Schlager [MP3 128]
+https://0-24schlagervolksmusik.stream.laut.fm/0-24_schlager_volksmusik
+#EXTINF:-1 tvg-id="st-12punks-fm-by-rautemusik-rm-fm-de-20c426a41cd1c5d7" radio-endpoint-id="ep-2fb09c0b030e7335" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__12PUNKS.FM__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream25.radiohost.de/12punks?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzOTczJmQ9M2JjZjA0OTBkMmE2MjNlMzQ3ODU
+#EXTINF:-1 tvg-id="st-1live-chillout-de-0b569a7f638207b8" radio-endpoint-id="ep-4a7e738f5d0c8c69" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE Chillout [MP3 128]
+https://f121.rndfnk.com/ard/wdr/1live/chillout/mp3/128/stream.mp3?cid=01GRBW9YMFF3AKBC3JQ513E69J&sid=3Kpsd2TzD6d7uiMzvpZaQ5VxNLh&token=CCBfRzwAoX5UmWD56Bcn64XXO7iJE5YA5zfLyBvUd8s&tvf=VsX_pQJ83xhmMTIxLnJuZGZuay5jb20
+#EXTINF:-1 tvg-id="st-1live-de-bea19131459d1c93" radio-endpoint-id="ep-70ce5199f2a7ca3b" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE [MP3 128]
+https://d131.rndfnk.com/ard/wdr/1live/live/mp3/128/stream.mp3?cid=01FBRZTS1K1TCD4KA2YZ1ND8X3&sid=3KpStNSIv2WsqBz4GCW4IJuFWEm&token=0m2eq_N3BiDXbzT7DCIeobU4SO3gVOtewOI1ou8INbE&tvf=-vwAE3Zw3xhkMTMxLnJuZGZuay5jb20
+#EXTINF:-1 tvg-id="st-1live-diggi-https-de-3bb61a19efb5c3e7" radio-endpoint-id="ep-dc3c355c29525dd4" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE DIGGI -- (https) [MP3 128]
+https://d111.rndfnk.com/ard/wdr/1live/diggi/mp3/128/stream.mp3?cid=01FBS02KK2TSYGZSY19X8ZJ3RK&sid=3KpoQLrEk7Dnt6NXnG4yfOi5qr5&token=MqMjbBg6h9exeDsfpfD_FVHmk3084DCPtHJkD9ntDBM&tvf=v4innR963xhkMTExLnJuZGZuay5jb20
+#EXTINF:-1 tvg-id="st-1live-fiehe-de-762cc8212829483b" radio-endpoint-id="ep-fd86479c20be9887" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE Fiehe [MP3 128]
+https://f131.rndfnk.com/ard/wdr/1live/chillout/mp3/128/stream.mp3?cid=01GRBW9YMFF3AKBC3JQ513E69J&sid=3KprNnO5DkO1RoNxIiAi1rUQSkM&token=veu9jPDRfHYvlLIsRq3sbJF6Ze5csFf9wtlHm08Z_zM&tvf=4QrOdHN73xhmMTMxLnJuZGZuay5jb20
+#EXTINF:-1 tvg-id="st-1live-rnb-hip-hop-de-0333fc85eb095d2c" radio-endpoint-id="ep-c174008c46917e65" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE RnB & Hip Hop [MP3 128]
+https://f121.rndfnk.com/ard/wdr/1live/hiphoprnb/mp3/128/stream.mp3?cid=01GRBVXQTV71K0738S0E6965EM&sid=3Kprc2kqLL1UefLPN4W4GfocJOP&token=O3P7-6ishLEiQvWiO68waiML6CtypvTb7ChPAhdQquA&tvf=_0kn7o173xhmMTIxLnJuZGZuay5jb20
+#EXTINF:-1 tvg-id="st-50s60s-radio-de-c19c36a24aba8951" radio-endpoint-id="ep-31a3b3576c54c7cf" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",50s60s Radio [MP3 128]
+https://50s60s-radio.stream.laut.fm/50s60s-radio?uuid=73de8cad-880e-fed1-e61c-d3cbe0434450&t302=2026-10-17_20-36-50
+#EXTINF:-1 tvg-id="st-54-funk-soul-dance-laut-fm-de-f6fa4d807aee03b7" radio-endpoint-id="ep-55b7c0858bc45828" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",54 Funk Soul Dance (laut.fm) [MP3 128]
+https://54-funk-soul-dance.stream.laut.fm/54-funk-soul-dance?pl=pls&t302=2026-01-14_23-25-29&uuid=6dcf3c5c-1bbd-4089-bd25-d42fca2399b6
+#EXTINF:-1 tvg-id="st-70-s-80-s-90-s-riw-vintage-channel-de-915a2cf344da0866" radio-endpoint-id="ep-93ee13a032efa374" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",70's 80's 90's Riw Vintage Channel [MP3 128]
+https://70s-80s-90s-riw-vintage-channel.stream.laut.fm/70s-80s-90s-riw-vintage-channel?uuid=2992e8ee-e8c5-123e-f980-d8323c2a964c&t302=2026-10-17_21-07-46
+#EXTINF:-1 tvg-id="st-80s-by-rautemusik-rm-fm-de-882654b8a8dd9e33" radio-endpoint-id="ep-8f6e5e85eac66b22" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__80S__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream48.radiohost.de/rm-80s_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0NTY4JmQ9Y2E1ZmM5MjAyN2E5NDU1YTM4NWM
+#EXTINF:-1 tvg-id="st-80s-forever-we-keep-the-80s-alive-de-70673d437248d035" radio-endpoint-id="ep-19d46c82b4453515" radio-codec="mp3" radio-bitrate="256" group-title="de" tvg-language="de",80s Forever - We Keep The 80s Alive [MP3 256]
+https://premium.shoutcastsolutions.com/radio/8050/256.mp3
+#EXTINF:-1 tvg-id="st-80s-mix-radio-de-be8775a670b6db9e" radio-endpoint-id="ep-8dde13b806a1b971" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",80s Mix Radio [MP3 128]
+https://80s-mix-radio.stream.laut.fm/80s-mix-radio
+#EXTINF:-1 tvg-id="st-90s-by-rautemusik-rm-fm-de-92b9e43a4a46b78c" radio-endpoint-id="ep-6b022905e44e26bd" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__90S__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream38.radiohost.de/90s?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5NzgzJmQ9YThlNjg0MWY0YmQ3MGI2Y2I0ZDI
+#EXTINF:-1 tvg-id="st-abdulbasit-abdulsamad-de-e1e32f4e79df8705" radio-endpoint-id="ep-1fb10856001647bc" radio-codec="mp3" radio-bitrate="64" group-title="de" tvg-language="de",. Abdulbasit Abdulsamad [MP3 64]
+https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
+#EXTINF:-1 tvg-id="st-aktuelle-hits-24h-non-stop-music-dance-dj-mix-ra-e75de8602bf3672b" radio-endpoint-id="ep-447244afcbf0c3ff" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",# Aktuelle HITS - 24H NON-STOP MUSIC - DANCE & DJ MIX RADIO @ TikTok Hits\, Ibiza House\, Sunset Lounge\, Melodic Music\, EDM\, Deep House\, Dance Music\, Techno & Hypertechno\, Rave Charts\, Top 40 Charts\, Latin\, Reggaeton Music\, Moombahton\, Urban Hits\, HipHop\, Party & Clubbing Radio\, Trending Chartmusic\, R&B\, Urban\, Mixtape - & LIVE DJ SET [MP3 192]
+https://rautemusik.stream43.radiohost.de/breakz?ref=radiobrowser-akthits&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5MDI1JmQ9ZTg1MThiNGQxZjZjM2NkMjI0Yzk
+#EXTINF:-1 tvg-id="st-bass-by-rautemusik-rm-fm-de-06984a441d49ccdc" radio-endpoint-id="ep-2d0bc663ec0ba282" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__BASS__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream37.radiohost.de/rm-bass_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzY3JmQ9N2EwOGI3NjU5OTM3MWQzY2Q5YzU
+#EXTINF:-1 tvg-id="st-best-of-schlager-by-rautemusik-rm-fm-de-fc614475b0b8aa9d" radio-endpoint-id="ep-a6723dfe29043f89" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__BEST OF SCHLAGER__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream38.radiohost.de/rm-best-of-schlager_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5Nzk2JmQ9NjI3NGRjODE0NmQyYTg5YzAxMzY
+#EXTINF:-1 tvg-id="st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9" radio-endpoint-id="ep-27b7b06ab5e70287" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__BIGCITYBEATS.FM__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/charthits?upd-meta&upd-scheme=https&ref=radiobrowser&amsparams=radiobrowser&_art=dD0xNzkyMjYzNDIxJmQ9OWM0OTIwMzNkZDcyZTg4MzU1ZmU
+#EXTINF:-1 tvg-id="st-breakz-fm-by-rm-fm-rautemusik-de-58e9597e4dfc2735" radio-endpoint-id="ep-d95a0dea5fd423c7" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__BREAKZ.FM__ by rm.fm (rautemusik) [MP3 192]
+https://rautemusik.stream48.radiohost.de/breakz?ref=radiobrowserinfo&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyMTY3JmQ9OGQ3NzBkOWEyYmJjZjJmYWFkZTU
+#EXTINF:-1 tvg-id="st-charthits-fm-by-rautemusik-rm-fm-de-f4feec0d1375184e" radio-endpoint-id="ep-be0b03b94e1101a8" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__CHARTHITS.FM__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream38.radiohost.de/charthits?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYxNzYxJmQ9YTdkY2QxZDlmYzFlYjQxYjI0YTI
+#EXTINF:-1 tvg-id="st-charts-3-einfach-dein-lieblingsradio-3-best-of-r-78541e0efa1a9dc6" radio-endpoint-id="ep-363cac973798d17f" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",- CHARTS <3 EINFACH....DEIN LIEBLINGSRADIO <3\, BEST OF REMIXES\, CLUB\, DANCE\, HANDSUP\, MASHUP\, REMIX\, DJ / DEEJAY\, LIVE\, TANZMUSIK\, GROOVE\, EDM\, HARD\, RAVE\, DEEP HOUSE\, CHILLOUT\, TOP 100\, TOP 40\, REMIX RADIO\, MIX\, LOUNGE\, SUNSET\, AFRO HOUSE\, HARDSTYLE\, EDM\, BLACK\, RNB\, HIP HOP\, MIX\, DEEP\, SLOW\, SLEEP\, GERMAN DEEJAY RADIO\, MIXED DJ SET\, FESTIVAL\, MAINSTREAM\, DE\, US\, EN RADIO [MP3 192]
+https://rautemusik.stream43.radiohost.de/breakz?ref=radiobrowser-LOVE&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2MDczJmQ9Y2IyMDE0MTA2M2ZmZjZmYmQ4NTU
+#EXTINF:-1 tvg-id="st-christmas-chor-by-rautemusik-rm-fm-de-7ea2e4a156e8c7f1" radio-endpoint-id="ep-a4f5d573637a60fe" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__CHRISTMAS CHOR__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/rm-christmas-chor_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0Mzc0JmQ9OTZmYjMwOWFkNzJhMDg2N2IzZTg
+#EXTINF:-1 tvg-id="st-christmas-schlager-by-rautemusik-rm-fm-de-34fac0d75ca0e2d1" radio-endpoint-id="ep-f8b14c594c28f3de" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__CHRISTMAS SCHLAGER__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream25.radiohost.de/rm-christmas-schlager_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNjk4JmQ9YjEzNGM3YWYwOWNhYmRkODQwNWU
+#EXTINF:-1 tvg-id="st-club-by-rautemusik-rm-fm-de-dbbc05596ee530c0" radio-endpoint-id="ep-f759781218a61245" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__CLUB__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream17.radiohost.de/club?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU4MTI0JmQ9NDE3ZWExNTM5NWFlZGYzNDdhYjk
+#EXTINF:-1 tvg-id="st-club-radio-dein-dj-home-dj-remix-charts-electron-8b4568e484096f26" radio-endpoint-id="ep-bd23641daf724ead" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",#CLUB RADIO - DEIN DJ @ HOME - - DJ Remix & Charts\, \, Electronic Music\, EDM\, House\, Deep House\, Techno\, Melodic House & Techno\, Top40\, Latin\, Reggaeton\, Urban\, HipHop\, Club & Party Radio [MP3 192]
+https://rautemusik.stream43.radiohost.de/breakz?ref=rb-deindj&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzQxJmQ9MWIxNjdiZTlkZWU0YmQ3NDQzYzA
+#EXTINF:-1 tvg-id="st-deutsche-hits-by-rautemusik-rm-fm-de-9821ab86effbc696" radio-endpoint-id="ep-714ef68725fdf239" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__DEUTSCHE HITS__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream37.radiohost.de/rm-deutsche-hits_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzE0JmQ9ZGNkMDliZDBhZjJiZWFiOWMzM2Q
+#EXTINF:-1 tvg-id="st-deutschrap-by-rautemusik-rm-fm-de-4d7c4828b090d982" radio-endpoint-id="ep-80b42f9254ae42e6" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__DEUTSCHRAP__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream48.radiohost.de/deutschrap?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzMTQ1JmQ9NjRlYjQ3MGQ2NzkyOTBhMTZmMGU
+#EXTINF:-1 tvg-id="st-deutschrap-charts-by-rautemusik-rm-fm-de-ddc6a3f1d2c38f32" radio-endpoint-id="ep-ba4a01e60d328ec5" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__DEUTSCHRAP CHARTS__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream48.radiohost.de/rm-deutschrap-charts_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5NzkwJmQ9YzU4YTAzYmE3YjkxMzNlMTcxZDU
+#EXTINF:-1 tvg-id="st-deutschrap-classic-by-rautemusik-rm-fm-de-6c696964e0f5a018" radio-endpoint-id="ep-6eb31b4c6c35af05" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__DEUTSCHRAP CLASSIC__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream48.radiohost.de/rm-deutschrap-classic_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyNTEyJmQ9YmQ2NDMyOTZkYzRkMmI4YmEwNDg
+#EXTINF:-1 tvg-id="st-dj-club-charts-club-classics-festival-hits-remix-5aee2006596d589e" radio-endpoint-id="ep-58ec529c7fdec0a7" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",- DJ & CLUB CHARTS ---> Club Classics\, Festival-Hits\, Remixes\, Single Charts\, Mashups\, DJ Sets\, Club Edits\, Dancefloor\, Underground\, Nightlife\, Party Anthems\, Ibiza\, Miami\, Clubbing\, Festival\, Remix\, Mashup\, DJ\, EDM\, RAVE\, Dance\, Urban\, Latin\, Beachclub\, Lounge [MP3 192]
+https://rautemusik.stream38.radiohost.de/breakz?ref=rb-djclubcharts&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyODI1JmQ9YTNkNDU3ZjNkMDBiMTZhYTdjN2E
+#EXTINF:-1 tvg-id="st-goldies-by-rautemusik-rm-fm-de-bef553b5e922f5ef" radio-endpoint-id="ep-88f278e31d919c57" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__GOLDIES__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream17.radiohost.de/goldies?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzcwJmQ9ODk1ZTg5NmE4Nzc3OWE5MDUzYWM
+#EXTINF:-1 tvg-id="st-happy-by-rautemusik-rm-fm-de-cb8de790fe0de916" radio-endpoint-id="ep-eb25c95d709c83a2" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__HAPPY__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream37.radiohost.de/happy?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzIyJmQ9NTYyNmMzODFhMzIyYWQ2N2JhZjA
+#EXTINF:-1 tvg-id="st-harder-by-rautemusik-rm-fm-de-eb8154999eba3ca6" radio-endpoint-id="ep-6c6943cebc7ff3dd" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__HARDER__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream48.radiohost.de/harder?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzOTU0JmQ9N2E4MmIxMDk5ZWU5MmIwZGIyMmY
+#EXTINF:-1 tvg-id="st-house-by-rautemusik-rm-fm-de-29315ac942861d0b" radio-endpoint-id="ep-fd729c3232b412b6" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__HOUSE__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream17.radiohost.de/house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzY4JmQ9ZWU0OTE2ZGI3ZmFjOWE5NzU0YTQ
+#EXTINF:-1 tvg-id="st-karneval-by-rautemusik-rm-fm-de-6a8cc0a7ba5ddc64" radio-endpoint-id="ep-3ca84a3c03bd2486" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__KARNEVAL__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/rm-karneval_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1NjEwJmQ9YThiZDk0YmM3OTU4ZDI4OTUzNmQ
+#EXTINF:-1 tvg-id="st-klassik-by-rautemusik-rm-fm-de-53b9c70d3a5515fa" radio-endpoint-id="ep-b9be9ea5ce485d56" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__KLASSIK__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream37.radiohost.de/klassik?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzI2JmQ9ZmNmNzhjNDYwNGQzMzg1MDQxZWM
+#EXTINF:-1 tvg-id="st-laut-fm-prog-rock-station-de-40a83ca7904f1a27" radio-endpoint-id="ep-02ef520836d89b69" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",[laut.fm] Prog Rock Station [MP3 128]
+https://prog-rock-station.stream.laut.fm/prog-rock-station?uuid=6f81e72f-04b4-2931-2bb7-6013758c730d&t302=2026-10-17_21-32-40
+#EXTINF:-1 tvg-id="st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef" radio-endpoint-id="ep-0b0ee407daa6aaf4" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__LOUNGE__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream17.radiohost.de/lounge?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzU0JmQ9NTE4MjUzZjk3MTUzY2EwOWQzYjI
+#EXTINF:-1 tvg-id="st-lovehits-by-rautemusik-rm-fm-de-8b65ffb9e71127d1" radio-endpoint-id="ep-2d023de56e7ac720" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__LOVEHITS__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/lovehits?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1ODQ0JmQ9ZTM3MGJkN2I5YjgxNTg2YTg5MWI
+#EXTINF:-1 tvg-id="st-main-by-rautemusik-rm-fm-de-3835896bbcad74ce" radio-endpoint-id="ep-cc13d30b1c8cf8c7" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__MAIN__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/main?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2NDMyJmQ9OGMwYTNjMmUyMTViMDJkZDFkNTE
+#EXTINF:-1 tvg-id="st-mainstage-charts-your-festival-radio-edm-techno--eb13fb9082005d68" radio-endpoint-id="ep-3164e9528773325f" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",# Mainstage Charts - Your FESTIVAL Radio @ EDM - TECHNO - DJ MIXTAPES - RAVE - LATIN - REGGAETON - MOOMBAHTON - RnB - DJ Charts - HIPHOP - ELECTRO - DEEP HOUSE - DANCE - LOUNGE - CHILLOUT - SUMMER - IBIZA HOUSE - WEDDING - BACH - SOULFUL - BEACH - CLUB - GERMANY DJ RADIO - PARTY - BREAKZ - POOL - POP - URBAN - HOT NEW MUSIC [MP3 192]
+https://rautemusik.stream17.radiohost.de/breakz?ref=radiobrowser-mainstage&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzMTQ5JmQ9YjY2Y2E2ZTNkNTJlYzc2MjU5ODQ
+#EXTINF:-1 tvg-id="st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e" radio-endpoint-id="ep-dc1a9ca005eed5ad" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",- NEUERSCHEINUNGEN - Radio Charts - DJ Charts - Club Charts - Top 100 - Top 40 Club - Pop\, Hip-Hop\, Dance\, EDM\, House\, Techno\, R&B\, Trap\, Reggaeton\, Afrobeat\, Indie-Pop\, Tropical House\, Future Bass\, Electro Swing\, Synthwave\, Deep House\, Progressive House\, Vocal House\, DJ Sets\, Remix\, Mashup\, Dancefloor\, Festival-Hits\, Club-Hits\, Nightlife\, Underground. [MP3 192]
+https://rautemusik.stream25.radiohost.de/breakz?ref=rb-neuerscheinungen&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0NTgyJmQ9YjVjMGY1NmZjMWI2NmFkOTY5OTQ
+#EXTINF:-1 tvg-id="st-oriental-by-rautemusik-rm-fm-de-89204b37cc58bf7d" radio-endpoint-id="ep-640c381f114dd2b9" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__ORIENTAL__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/oriental?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyMTU3JmQ9YzQ2MmMwMzdiYWFiYjk3YWNlMzM
+#EXTINF:-1 tvg-id="st-partyhits-dein-musikmix-aus-ballermann-apres-ski-d0a441a399e3ff9a" radio-endpoint-id="ep-93945540d304abb4" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",# PartyHits - Dein Musikmix aus Ballermann\, Apres Ski\, Wiesn\, Karneval\, Silvesterparty\, TOP 100 Party\, Malle\, Nonstop\, DJ LIVE\, Abriss\, Feier\, Bass\, Feiermusik\, Partymusik\, Apres ski Party\, Fussball Hits [MP3 192]
+https://rautemusik.stream48.radiohost.de/partyhits?ref=radio-browser-ph2&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYxMzUwJmQ9ZDljZDc3MDMzMWYxMGYwOGFhNjc
+#EXTINF:-1 tvg-id="st-remix-mashup-radio-de-f0c2416e21ad0ef1" radio-endpoint-id="ep-b92f201cedae3d28" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",!REMIX! MASHUP RADIO [MP3 192]
+https://rautemusik.stream48.radiohost.de/breakz?ref=radiobrowser27&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2Mzg5JmQ9NmI4OWFiOTUyNmRlYzZmYmQ1ODQ
+#EXTINF:-1 tvg-id="st-remix-partybreaks-your-house-edm-hiphop-rnb-tech-b3fc4caa14a4c5b5" radio-endpoint-id="ep-78b8272cf238b105" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",# REMIX & PARTYBREAKS - Your House - EDM - HipHop - RnB - Techno - TechHouse - Top 40 Charts - Latin - DJ Mixtape RADIO [MP3 192]
+https://rautemusik.stream25.radiohost.de/breakz?ref=radiobrowser-remix-partybreaks-radio&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5NzgzJmQ9NzM5MzMzOWNkNTNjYjFkNGIxOWE
+#EXTINF:-1 tvg-id="st-rock-by-rautemusik-rm-fm-de-8a6ae1d031b2c3f0" radio-endpoint-id="ep-6497cfedd192f77a" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__ROCK__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream25.radiohost.de/rock?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTY3JmQ9OTMyYTRlOTI3MTc3NDBiZGY4OGQ
+#EXTINF:-1 tvg-id="st-salsa-by-rautemusik-rm-fm-de-cc8347eabb5baad0" radio-endpoint-id="ep-7a37cfb71f97172e" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__SALSA__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream48.radiohost.de/salsa?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNDI1JmQ9NWYxYzZmYjcxMDM5ZGU5Y2I5MjQ
+#EXTINF:-1 tvg-id="st-schlager-oldies-by-rautemusik-rm-fm-de-8cff64bfb6bcac05" radio-endpoint-id="ep-0c1f9f8758c3c3f5" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__SCHLAGER OLDIES__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream25.radiohost.de/rm-schlager-oldies_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzU2JmQ9ZTBhZjE1MmU3ZDJiZjE0NTM0YmE
+#EXTINF:-1 tvg-id="st-schlagerradio-fm-by-rautemusik-rm-fm-de-bee5c9b4a453112e" radio-endpoint-id="ep-751fc343a59b1594" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__SCHLAGERRADIO.FM__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/schlager?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNzI0JmQ9NzFmZmM2ZjVmNjJiOGM5N2RmOWY
+#EXTINF:-1 tvg-id="st-solopiano-by-rautemusik-rm-fm-de-7734581f09e817b8" radio-endpoint-id="ep-069bbf04bf37cb02" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__SOLOPIANO__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/solopiano?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTU1JmQ9OTYwMzJhMjUxNzdhMzI3Y2NlMmY
+#EXTINF:-1 tvg-id="st-study-by-rautemusik-rm-fm-de-2dc670f4466c205b" radio-endpoint-id="ep-992e3ae74557edad" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__STUDY__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream25.radiohost.de/study?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNzA1JmQ9NGU5NjAwMDg2Mjc4NWEyZjQ0ZWE
+#EXTINF:-1 tvg-id="st-techhouse-by-rautemusik-rm-fm-de-873db94f7b051fd1" radio-endpoint-id="ep-4395657d547a7626" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__TECHHOUSE__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream48.radiohost.de/techhouse?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyODM3JmQ9OGExM2E5OWFlMDMxYTc0MTFhZWI
+#EXTINF:-1 tvg-id="st-techno-by-rautemusik-fm-de-b79bcf52bd9553bb" radio-endpoint-id="ep-1908d08826acde76" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__TECHNO__ by rautemusik.fm [MP3 192]
+https://rautemusik.stream43.radiohost.de/rautemusik-techno_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTYyJmQ9Njc3OTEyNzJmOWMxOTlmZjkyYmI
+#EXTINF:-1 tvg-id="st-the-christmas-channel-by-rautemusik-rm-fm-de-71cc38523c467010" radio-endpoint-id="ep-f16701aef19912d3" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__THE CHRISTMAS CHANNEL__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream37.radiohost.de/christmas?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYxNzY3JmQ9YjQ0MWExYzdlZGNiZTdiNmI2N2E
+#EXTINF:-1 tvg-id="st-top-100-dj-charts-dj-remix-charts-radio-tiktok-c-53a9285fc6c9034a" radio-endpoint-id="ep-f689180f4d50200d" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts\, Electronic Music\, EDM\, House\, Deep House\, Dance Music\, Techno & Hypertechno\, Top40\, Latin Charts\, Reggaeton\, Urban\, HipHop\, Club & Party Radio - & LIVE DJ SETS [MP3 192]
+https://rautemusik.stream48.radiohost.de/breakz?ref=radiobrowser-top100-djcharts&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU3MDIzJmQ9YzUwNGRkMTE3MDI2MzkwOWQ0MDY
+#EXTINF:-1 tvg-id="st-top-100-dj-charts-remix-radio-tiktok-promo-chart-bec69c47b42b8746" radio-endpoint-id="ep-2c912c53329bd904" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",#TOP 100 - DJ CHARTS & REMIX RADIO @ TikTok PROMO Charts\, Electronic Music\, EDM\, House\, Deep House\, Dance Music\, Techno & Hypertechno\, Top40\, Latin Charts\, Reggaeton\, Urban\, Moombahton\, Reggaeton\, HipHop\, Funk\, Club & Party Radio - & SUMMER TUNES - 2024 / 2025 [MP3 192]
+https://rautemusik.stream37.radiohost.de/breakz?ref=top100radio-browser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYxMzU2JmQ9MjNjODNmNTY1MjE2NmYyNTg2ZTg
+#EXTINF:-1 tvg-id="st-top-100-partybreakz-dj-mixe-partyremixe-remix-ra-63e98e7f7f56512b" radio-endpoint-id="ep-ae5f4230279b5d30" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",# TOP 100 - PartyBreakZ @ DJ Mixe\, Partyremixe\, Remix Radio\, Remix Charts\, DJ Remix\, Mashup\, Remix Hits\, Deejay Remix Radio\, Partymix\, Dance Music\, Techno & Hypertechno\, Top40\, Latin Charts\, Reggaeton\, Urban\, HipHop\, Club & Party Radio - & LIVE DJ SETS [MP3 192]
+https://rautemusik.stream17.radiohost.de/breakz?ref=radiobrowser-partybreakz&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0NTc4JmQ9NTk3N2ZmNmM1YjJlMWU0ZDNhNTc
+#EXTINF:-1 tvg-id="st-top-200-dj-charts-just-music-dj-remix-charts-rad-770c6e9cd19a09e9" radio-endpoint-id="ep-5ed881ace027ec03" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",#TOP 200 DJ CHARTS - JUST MUSIC - DJ REMIX & CHARTS RADIO @ TikTok Charts\, Electronic Music\, EDM\, House\, Deep House\, Dance Music\, Techno & Hypertechno\, Top40\, Latin Charts\, Reggaeton\, Urban\, HipHop\, Club & Party Radio - & LIVE DJ SETS @ Festival Melodic House\, Melodic Techno. Best 100 Lounge\, Mixed Radio Station @ PartyHits / Schlager Remix Top 50 [MP3 192]
+https://rautemusik.stream48.radiohost.de/breakz?ref=DJCHARTSRB&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYxNzYzJmQ9MjA4Yjc0MjZlNTYyY2M0MTNhOTI
+#EXTINF:-1 tvg-id="st-top40-by-rautemusik-rm-fm-de-0fc6519f4b423409" radio-endpoint-id="ep-3978cdfea03b3de8" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__TOP40__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/top40?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzMTM5JmQ9NjNhNzBjZTE4MTkyNjdmOWMxZWM
+#EXTINF:-1 tvg-id="st-trance-by-rautemusik-rm-fm-de-6effe1e7377d19e2" radio-endpoint-id="ep-51c97844e2df0b34" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__TRANCE__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/trance?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjUzNTM5JmQ9ZWVmYjE0ZGY5N2U1MTBlOTJiNTA
+#EXTINF:-1 tvg-id="st-trap-by-rautemusik-rm-fm-de-7399ddf214f59cfe" radio-endpoint-id="ep-3415cae6f1fbead7" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__TRAP__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream38.radiohost.de/trap?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5ODAxJmQ9ZTM5ZjIxMjdjMjJlZWI3YTk4Zjg
+#EXTINF:-1 tvg-id="st-volksmusik-fm-by-rautemusik-rm-fm-de-6249ca1fdc83a39f" radio-endpoint-id="ep-03caeb5d62b67b2c" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__VOLKSMUSIK.FM__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream43.radiohost.de/volksmusik?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MTU0JmQ9NjgwYzVjY2MyOGQ1NDIxNTliZWY
+#EXTINF:-1 tvg-id="st-wackenradio-by-rautemusik-rm-fm-de-01188d1efc7f3e6e" radio-endpoint-id="ep-91c4b02b30f8da51" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__WACKENRADIO__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream48.radiohost.de/metal_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyNDk4JmQ9ZjU5NjQzNjFlZTQzMDFlNjI5YmM
+#EXTINF:-1 tvg-id="st-workout-by-rautemusik-rm-fm-de-49f3cfe81d23cdec" radio-endpoint-id="ep-92f597ba39c55e28" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__WORKOUT__ by rautemusik (rm.fm) [MP3 192]
+https://rautemusik.stream25.radiohost.de/workout?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNjk2JmQ9MTcwN2NmOWMyYjEzMThjZTYxYzM

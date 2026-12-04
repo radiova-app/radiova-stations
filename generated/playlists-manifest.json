@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:44:22.885Z",
+  "generatedAt": "2026-12-04T21:44:48.517Z",
   "source": "manual+automatic",
   "playlists": [
     {
       "path": "playlists/all.m3u",
-      "stationCount": 272,
-      "endpointCount": 310,
-      "sha256": "c31a68c6c3ea4bba6d02393859ea33a6689f577e3b257b24bf22c99618123764",
-      "generatedAt": "2026-12-04T18:44:22.885Z",
+      "stationCount": 666,
+      "endpointCount": 764,
+      "sha256": "c088077c0f0c476531b50bce858c27fba99c389dc19a21a5115d9ca87c9bd021",
+      "generatedAt": "2026-12-04T21:44:48.517Z",
       "source": "manual+automatic"
     },
     {
       "path": "playlists/de.m3u",
-      "stationCount": 35,
-      "endpointCount": 35,
-      "sha256": "dfcab832a1abeb8d5bfaea3f658bfab17f9f2a0e1d354fe7ac06ac152061de39",
-      "generatedAt": "2026-12-04T18:44:22.885Z",
+      "stationCount": 184,
+      "endpointCount": 184,
+      "sha256": "06359ff627aad0a74ab8cc1633fa5dfb876c1f80366fb939b274dca35e2be18b",
+      "generatedAt": "2026-12-04T21:44:48.517Z",
       "source": "manual+automatic"
     },
     {
       "path": "playlists/en.m3u",
-      "stationCount": 108,
-      "endpointCount": 129,
-      "sha256": "e551a778db317ecc804dd8d7f629acf384cce35208ceac1df803267d898f40f3",
-      "generatedAt": "2026-12-04T18:44:22.885Z",
+      "stationCount": 267,
+      "endpointCount": 295,
+      "sha256": "da78a79eb5e5c741db7268c61da42ef5f7a72b8287ac788b53cb0f8b1a1b6847",
+      "generatedAt": "2026-12-04T21:44:48.517Z",
       "source": "manual+automatic"
     },
     {
@@ -32,15 +32,15 @@
       "stationCount": 47,
       "endpointCount": 47,
       "sha256": "c9da77f1b0a0a2405e8cde3ef8d5ed0d13d17b4d3ee0f3dbf01eda98039f524b",
-      "generatedAt": "2026-12-04T18:44:22.885Z",
+      "generatedAt": "2026-12-04T21:44:48.517Z",
       "source": "manual+automatic"
     },
     {
       "path": "playlists/uk.m3u",
-      "stationCount": 83,
-      "endpointCount": 100,
-      "sha256": "85c6e16eb3b2d38ff79f822bb89887d3182934b4a1120d38dd0a2e592c7b3249",
-      "generatedAt": "2026-12-04T18:44:22.885Z",
+      "stationCount": 172,
+      "endpointCount": 243,
+      "sha256": "2bda9b780b70af578dbbabab028e41a87e344a18c0370db99f45b3e8cf16438b",
+      "generatedAt": "2026-12-04T21:44:48.517Z",
       "source": "manual+automatic"
     }
   ]
