@@ -4,17 +4,17 @@
     "uk": {
       "requiredStationIds": [],
       "preferredStationIds": [],
-      "maximumStations": 100
+      "maximumStations": 250
     },
     "en": {
       "requiredStationIds": ["manual-bbn-radio-english"],
       "preferredStationIds": [],
-      "maximumStations": 150
+      "maximumStations": 300
     },
     "de": {
       "requiredStationIds": ["manual-bbn-radio-german"],
       "preferredStationIds": [],
-      "maximumStations": 100
+      "maximumStations": 150
     },
     "global": {
       "requiredStationIds": [],
