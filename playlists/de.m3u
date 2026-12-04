@@ -1,34 +1,26 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="candidate-00b7bd9df364ae54c4fe" tvg-logo="http://radio.pervii.com/logo/1403609467.png" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,radio B2 Deutschland - 128 kbit/s
-http://radiob2--di--nacs-ais-lgc--01--cdn.cast.addradio.de/radiob2/national/mp3/high/stream.mp3?redacted
+https://radiob2--di--nacs-ais-lgc--01--cdn.cast.addradio.de/radiob2/national/mp3/high/stream.mp3?redacted
 #EXTINF:-1 tvg-id="candidate-0f867b6446c7c67f2acd" tvg-logo="http://radio.pervii.com/logo/22021.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,Hirschmilch Psytrance - 128 kbit/s
-http://hirschmilch.de:7000/psytrance.mp3
+https://hirschmilch.de:7000/psytrance.mp3
 #EXTINF:-1 tvg-id="candidate-1c4487238390681f44fb" tvg-logo="http://radio.pervii.com/logo/22021.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,Hirschmilch Progressive - 128 kbit/s
-http://hirschmilch.de:7000/stream/2/
+https://hirschmilch.de:7000/stream/2/
 #EXTINF:-1 tvg-id="candidate-1fa80a23ee5c0db305a0" tvg-logo="http://radio.pervii.com/logo/122176.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,DOGAN 21 FM 103.0 - 128 kbit/s
 http://yayin1.yayindakiler.com:3024/stream/1/
-#EXTINF:-1 tvg-id="candidate-219331938098f3109d0a" tvg-logo="http://radio.pervii.com/logo/12472.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,MDR SPUTNIK - 128 kbit/s
-http://f111.rndfnk.com/ard/mdr/284330/0/mp3/128/stream.mp3?redacted
-#EXTINF:-1 tvg-id="candidate-249d8ee835d17355f05c" tvg-logo="http://radio.pervii.com/im/6/1537511536.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,SR2 - 128 kbit/s
-http://f141.rndfnk.com/ard/sr/sr2/mp3/128/stream.mp3?redacted
 #EXTINF:-1 tvg-id="candidate-25128c1d57fcf42da55c" tvg-logo="http://radio.pervii.com/logo/1403636185.png" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,RadioSuperoldie HIGH - 192 kbit/s
 http://87.118.87.46:8888/stream/1/
 #EXTINF:-1 tvg-id="candidate-2d634d18f4678e077029" tvg-logo="http://radio.pervii.com/logo/1403554005.png" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,Playmystic - 128 kbit/s
-http://playmystic.stream.laut.fm/playmystic?redacted
+https://playmystic.stream.laut.fm/playmystic?redacted
 #EXTINF:-1 tvg-id="candidate-2fce16648d2d7dcce858" tvg-logo="http://radio.pervii.com/logo/20006.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,I Love Deutschrap Beste by ilovemusic.de - 128 kbit/s
 https://ilm.stream35.radiohost.de/ilm_ilovedeutschrapbeste_mp3-192?redacted
-#EXTINF:-1 tvg-id="candidate-3189e2153ee7f3ab163f" tvg-logo="http://radio.pervii.com/logo/92665.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,SR3 Oldiewelt - 128 kbit/s
-https://d131.rndfnk.com/ard/sr/sr3c2/mp3/128/stream.mp3?redacted
 #EXTINF:-1 tvg-id="candidate-32fe1668cde1a502838f" tvg-logo="http://radio.pervii.com/im/3/1593372813.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,Radio Derventa 2 - 128 kbit/s
 https://stream.radiodijaspora.com/radio/8010/radio.mp3
 #EXTINF:-1 tvg-id="candidate-3e5d4240078caed58dca" tvg-logo="http://radio.pervii.com/logo/22021.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,Hirschmilch Prog-House - 128 kbit/s
-http://hirschmilch.de:7000/stream/10/
+https://hirschmilch.de:7000/stream/10/
 #EXTINF:-1 tvg-id="candidate-42dd6159e4345031ce38" tvg-logo="http://radio.pervii.com/logo/1403554005.png" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,Radio Shadowplay - 128 kbit/s
-http://radio-shadowplay.stream.laut.fm/radio-shadowplay?redacted
+https://radio-shadowplay.stream.laut.fm/radio-shadowplay?redacted
 #EXTINF:-1 tvg-id="candidate-46f74001af25b93642df" tvg-logo="http://radio.pervii.com/logo/22021.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,Hirschmilch Chillout - 128 kbit/s
-http://hirschmilch.de:7000/stream/4/
-#EXTINF:-1 tvg-id="candidate-4df5684f26efcb87b5a3" tvg-logo="http://radio.pervii.com/im/6/1552299586.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,SR3 - 128 kbit/s
-http://f131.rndfnk.com/ard/sr/sr3/mp3/128/stream.mp3?redacted
+https://hirschmilch.de:7000/stream/4/
 #EXTINF:-1 tvg-id="candidate-606de794bce443aa478f" tvg-logo="http://radio.pervii.com/logo/20006.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,I Love Hip Hop by ilovemusic.de - 128 kbit/s
 https://ilm.stream35.radiohost.de/ilm_ilovehiphop_mp3-192?redacted
 #EXTINF:-1 tvg-id="candidate-68e4e4ba7dedf512b893" tvg-logo="http://radio.pervii.com/im/9/1549786309.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,RadioHBR - 128 kbit/s
@@ -37,49 +29,43 @@ http://rs29.stream24.net/stream.mp3
 http://79.98.108.170:8332/stream/1/
 #EXTINF:-1 tvg-id="candidate-752302d0c66836b696c7" tvg-logo="http://radio.pervii.com/im/2/1549471292.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,RADIO MACKICA - NARODNA - 128 kbit/s
 http://cast2.name.ba:8153/stream/1/
-#EXTINF:-1 tvg-id="candidate-7aebfc484e750161c0c8" tvg-logo="http://radio.pervii.com/im/9/1537589799.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,WDR 2 Bergisches Land aktuell\, Westdeutscher Rundfunk Koeln - 128 kbit/s
-http://f131.rndfnk.com/ard/wdr/wdr2/bergischesland/mp3/128/stream.mp3?redacted
 #EXTINF:-1 tvg-id="candidate-837d1c347dfa6f1039c0" tvg-logo="http://radio.pervii.com/im/3/1561032143.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,LATINO FM - 160 kbit/s
 http://stream.latinofm.de/latinofm.mp3
 #EXTINF:-1 tvg-id="candidate-871753c6bbbfb3901519" tvg-logo="http://radio.pervii.com/logo/20006.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,I Love Mashup by ilovemusic.de - 128 kbit/s
 https://ilm.stream35.radiohost.de/ilm_ilovemashup_mp3-192?redacted
 #EXTINF:-1 tvg-id="candidate-879a5a12637f322c15e3" tvg-logo="http://radio.pervii.com/im/8/1549421878.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,Power Radio - 128 kbit/s
 http://stream.power-radio.de:8020/stream
-#EXTINF:-1 tvg-id="candidate-a55f2ff90de821b6b52d" tvg-logo="http://radio.pervii.com/im/3/1550032443.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,Ballermann Radio - 128 kbit/s
-http://tunein.bmr-radio.de/
 #EXTINF:-1 tvg-id="candidate-a888fea1fcdd61714bde" tvg-logo="http://radio.pervii.com/logo/1403641281.png" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,Das Radio der von Neil Young Getöteten - 128 kbit/s
 http://streamplus3.leonex.de:11216/stream/1/
 #EXTINF:-1 tvg-id="candidate-adb952b677d30fe85992" tvg-logo="http://radio.pervii.com/logo/1403514501.png" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,Radio Charivari Rosenheim - 128 kbit/s
-http://s17.myradiostream.com:10938/stream/1/
+https://s17.myradiostream.com:10938/stream/1/
 #EXTINF:-1 tvg-id="candidate-b1bc66818ac00f1e7cae" tvg-logo="http://radio.pervii.com/logo/20006.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,I Love Music &amp; Chill by ilovemusic.de - 128 kbit/s
 https://ilm.stream35.radiohost.de/ilm_ilovemusicandchill_mp3-192?redacted
 #EXTINF:-1 tvg-id="candidate-bf47278d708998fe4835" tvg-logo="http://radio.pervii.com/im/6/1555010146.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,J-Pop Powerplay - 128 kbit/s
 https://kathy.torontocast.com:3560/stream/1/
 #EXTINF:-1 tvg-id="candidate-c0ef004cae4bdb6dd00d" tvg-logo="http://radio.pervii.com/logo/9895.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,Antenne AC mp3 - 128 kbit/s
-http://antenneac--di--nacs-ais-lgc--02--cdn.cast.addradio.de/antenneac/live/mp3/high?redacted
+https://antenneac--di--nacs-ais-lgc--02--cdn.cast.addradio.de/antenneac/live/mp3/high?redacted
 #EXTINF:-1 tvg-id="candidate-c4dcf94dee872041c6ee" tvg-logo="http://radio.pervii.com/logo/20006.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,I Love Hits History by ilovemusic.de - 128 kbit/s
 https://ilm.stream35.radiohost.de/ilm_ilovehitshistory_mp3-192?redacted
 #EXTINF:-1 tvg-id="candidate-c90534942c46a8db1253" tvg-logo="http://radio.pervii.com/logo/1302921396.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,ANTENNE BAYERN Weihnachtshits - 128 kbit/s
-http://s2-webradio.webradio.de/weihnachts-hits
+https://s2-webradio.webradio.de/weihnachts-hits
 #EXTINF:-1 tvg-id="candidate-cde44cea31c1bcff56aa" tvg-logo="http://radio.pervii.com/logo/20006.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,I Love Radio - 128 kbit/s
 https://ilm.stream35.radiohost.de/ilm_iloveradio_mp3-192?redacted
 #EXTINF:-1 tvg-id="candidate-d85522ca9ca92fcd4ac6" tvg-logo="http://radio.pervii.com/im/1/1587441181.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,Ultradark-Radio - 128 kbit/s
 https://ultradarkradio.stream.laut.fm/ultradarkradio?redacted
 #EXTINF:-1 tvg-id="candidate-e02cfcf7bc73507599be" tvg-logo="http://radio.pervii.com/logo/1403760188.png" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,Electro Swing Radio - 192 kbit/s
-http://streamer.radio.co/s2c3cc784b/listen
+https://streamer.radio.co/s2c3cc784b/listen
 #EXTINF:-1 tvg-id="candidate-e246806180e972d7a589" tvg-logo="http://radio.pervii.com/logo/1403406678.png" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,ORF Radio Niederoesterreich - 128 kbit/s
 https://orf-live.ors-shoutcast.at/noe-q1a
 #EXTINF:-1 tvg-id="candidate-e3ed3a50aa7086287f90" tvg-logo="http://radio.pervii.com/logo/22021.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,Hirschmilch Electronic - 128 kbit/s
-http://hirschmilch.de:7000/stream/6/
-#EXTINF:-1 tvg-id="candidate-edd2fefa1fbdfa25aaeb" tvg-logo="http://radio.pervii.com/im/8/1549785858.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,Radio Galaxy Rosenheim - 128 kbit/s
-http://176.31.120.166:13366/stream/1/
+https://hirschmilch.de:7000/stream/6/
 #EXTINF:-1 tvg-id="candidate-f1120c629b89ef133bfe" tvg-logo="http://radio.pervii.com/im/1/1549783871.jpg" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,DWG Radio - 128 kbit/s
 https://server23644.streamplus.de/stream/1/
 #EXTINF:-1 tvg-id="candidate-f29cc8e8dab7bc47a770" tvg-logo="http://radio.pervii.com/logo/1403554005.png" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,Rock The Blues - 128 kbit/s
-http://rock-the-blues.stream.laut.fm/rock-the-blues?redacted
+https://rock-the-blues.stream.laut.fm/rock-the-blues?redacted
 #EXTINF:-1 tvg-id="candidate-f58c6459d35141e6630a" tvg-logo="http://radio.pervii.com/im/8/1537584598.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,radio horeb - 48 kbit/s
-http://rs16.stream24.net/horeb.aac
+https://rs16.stream24.net/horeb.aac
 #EXTINF:-1 tvg-id="candidate-ff3cccb9275ef57f5067" tvg-logo="http://radio.pervii.com/im/8/1572542908.jpg" group-title="DEUTSCH Radio" radiova-tags="deutsch" ,Psyndora Psytrance - 128 kbit/s
-http://cast.magicstreams.gr:9111/stream/1/
+https://cast.magicstreams.gr:9111/stream/1/
 #EXTINF:-1 tvg-id="manual-bbn-radio-german" radio-endpoint-id="manual-bbn-radio-german-aac" radio-codec="aac" group-title="de" tvg-country="US" tvg-language="de" radiova-category="talk" radiova-tags="christian;bbn",BBN Radio German [AAC]
 http://stream2.bbnradio.org:8000/german.aac
