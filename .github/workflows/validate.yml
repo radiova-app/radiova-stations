@@ -1,10 +1,9 @@
 name: validate
 
+# Manual only (owner decision 2026-12-05): GitHub must not check anything on push, pull request or a
+# schedule. The checks are run locally (`pnpm verify:local`); this workflow runs only when started by hand.
 on:
-  pull_request:
-    branches: [main, master]
-  push:
-    branches: [main, master]
+  workflow_dispatch:
 
 jobs:
   validate:
