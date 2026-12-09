@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "stations": 637,
+  "languages": [
+    {
+      "id": "en",
+      "count": 238
+    },
+    {
+      "id": "uk",
+      "count": 169
+    },
+    {
+      "id": "de",
+      "count": 149
+    }
+  ],
+  "countries": [
+    {
+      "id": "UA",
+      "count": 167
+    },
+    {
+      "id": "DE",
+      "count": 138
+    },
+    {
+      "id": "AU",
+      "count": 88
+    },
+    {
+      "id": "GB",
+      "count": 44
+    },
+    {
+      "id": "CA",
+      "count": 32
+    },
+    {
+      "id": "US",
+      "count": 12
+    },
+    {
+      "id": "PL",
+      "count": 1
+    }
+  ],
+  "genres": [
+    {
+      "id": "jazz",
+      "count": 47
+    },
+    {
+      "id": "talk",
+      "count": 2
+    }
+  ],
+  "tags": [
+    {
+      "id": "jazz",
+      "count": 47
+    },
+    {
+      "id": "deutsch",
+      "count": 34
+    },
+    {
+      "id": "bbn",
+      "count": 2
+    },
+    {
+      "id": "christian",
+      "count": 2
+    }
+  ],
+  "codecs": [
+    {
+      "id": "mp3",
+      "count": 341
+    },
+    {
+      "id": "aac",
+      "count": 81
+    },
+    {
+      "id": "hls",
+      "count": 11
+    }
+  ]
+}

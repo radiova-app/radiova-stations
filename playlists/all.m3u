@@ -329,9 +329,9 @@ https://100090er.stream.laut.fm/100090er
 https://1000countryhits.stream.laut.fm/1000countryhits?t302=2026-01-15_02-30-50&uuid=aec044c3-6982-4ec7-9eee-e7098477cbcd
 #EXTINF:-1 tvg-id="st-1000-discohits-de-e6be694f346a8987" radio-endpoint-id="ep-d70bf38a11d42d88" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Discohits [MP3 128]
 https://1000discohits.stream.laut.fm/1000discohits?uuid=04a91240-e976-e66b-3c14-160edbed89a1&t302=2026-10-17_18-40-13
-#EXTINF:-1 tvg-id="st-1000-electronic-dance-music-de-9f8e276f173812e6" radio-endpoint-id="ep-59239365091849bb" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",1000-ELECTRONIC-DANCE-MUSIC [MP3 128]
+#EXTINF:-1 tvg-id="st-1000-electronic-dance-music-de-9f8e276f173812e6" radio-endpoint-id="ep-59239365091849bb" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de" radiova-group="st-1000-electronic-dance-music-de-9f8e276f173812e6" radiova-name="1000-ELECTRONIC-DANCE-MUSIC",1000-ELECTRONIC-DANCE-MUSIC [MP3 128]
 https://1000-electronic-dance-music.stream.laut.fm/1000-electronic-dance-music?pl=m3u&t302=2026-01-15_07-00-37&uuid=723aa614-de54-4e48-af9b-a44bd7f9884b
-#EXTINF:-1 tvg-id="st-1000-electronic-dance-music-de-c4c0edce26a4cbd3" radio-endpoint-id="ep-e644b856b48f7eb0" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",1000 ELECTRONIC DANCE MUSIC [MP3 128]
+#EXTINF:-1 tvg-id="st-1000-electronic-dance-music-de-c4c0edce26a4cbd3" radio-endpoint-id="ep-e644b856b48f7eb0" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de" radiova-group="st-1000-electronic-dance-music-de-9f8e276f173812e6" radiova-name="1000-ELECTRONIC-DANCE-MUSIC",1000 ELECTRONIC DANCE MUSIC [MP3 128]
 https://1000-electronic-dance-music.stream.laut.fm/1000-electronic-dance-music?uuid=dd1017a2-f7ac-169d-be15-d5013f3a15b9&t302=2026-10-17_18-04-47
 #EXTINF:-1 tvg-id="st-1000-goldschlager-de-33aa83e8aab98bb1" radio-endpoint-id="ep-72866ee0659bc89b" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Goldschlager [MP3 128]
 https://1000goldschlager.stream.laut.fm/1000goldschlager
@@ -357,9 +357,9 @@ https://ais-sa1.streamon.fm/7932_96k.aac
 https://stream3.themediasite.co.uk:8312/stream?_=580911
 #EXTINF:-1 tvg-id="st-101-9-rock-en-32204d119ee0ae5f" radio-endpoint-id="ep-358fe9a34f03b16d" radio-codec="aac" radio-bitrate="198" group-title="en" tvg-country="CA" tvg-language="en",101.9 ROCK [AAC 198]
 https://rogers-hls.leanstream.co/rogers/nor1019.stream/icy?environment=tunein&args=tunein_01
-#EXTINF:-1 tvg-id="st-101-fm-logan-101-1-fm-aac-en-88612159c5025064" radio-endpoint-id="ep-502de89742e7731e" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",101 FM - Logan - 101.1 FM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-101-fm-logan-101-1-fm-aac-en-88612159c5025064" radio-endpoint-id="ep-502de89742e7731e" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-101-fm-logan-101-1-fm-aac-en-88612159c5025064" radiova-name="101 FM - Logan - 101.1 FM",101 FM - Logan - 101.1 FM (AAC+) [AAC 128]
 https://23093.live.streamtheworld.com/4CBLAAC.aac
-#EXTINF:-1 tvg-id="st-101-fm-logan-101-1-fm-mp3-en-2e9b4df37aa0cae5" radio-endpoint-id="ep-2e8bd13d851500fe" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",101 FM - Logan - 101.1 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-101-fm-logan-101-1-fm-mp3-en-2e9b4df37aa0cae5" radio-endpoint-id="ep-2e8bd13d851500fe" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-101-fm-logan-101-1-fm-aac-en-88612159c5025064" radiova-name="101 FM - Logan - 101.1 FM",101 FM - Logan - 101.1 FM (MP3) [MP3 128]
 https://23093.live.streamtheworld.com/4CBL.mp3
 #EXTINF:-1 tvg-id="st-101fm-90s-de-ace73a9bc06b2e9c" radio-endpoint-id="ep-2a624caff11b5ea2" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",101FM - 90s [MP3 128]
 https://0-2490erpoprock.stream.laut.fm/0-24_90er_pop_rock?uuid=1bc26a30-6505-d3bd-af6e-a6fd46776ea3&t302=2026-10-17_20-47-28
@@ -397,9 +397,9 @@ https://f131.rndfnk.com/ard/wdr/1live/chillout/mp3/128/stream.mp3?cid=01GRBW9YMF
 https://f121.rndfnk.com/ard/wdr/1live/hiphoprnb/mp3/128/stream.mp3?cid=01GRBVXQTV71K0738S0E6965EM&sid=3Kprc2kqLL1UefLPN4W4GfocJOP&token=O3P7-6ishLEiQvWiO68waiML6CtypvTb7ChPAhdQquA&tvf=_0kn7o173xhmMTIxLnJuZGZuay5jb20
 #EXTINF:-1 tvg-id="st-1mix-radio-trance-en-b8d1336320d73410" radio-endpoint-id="ep-46aba8c57695fb43" radio-codec="mp3" radio-bitrate="192" group-title="en" tvg-country="GB" tvg-language="en",1Mix Radio Trance [MP3 192]
 https://fr2.1mix.co.uk:8000/192
-#EXTINF:-1 tvg-id="st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57" radio-endpoint-id="ep-1ecba82d25c1c28b" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2 Triple B - Bellingen - 107.3 FM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57" radio-endpoint-id="ep-1ecba82d25c1c28b" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57" radiova-name="2 Triple B - Bellingen - 107.3 FM",2 Triple B - Bellingen - 107.3 FM (AAC+) [AAC 128]
 https://23153.live.streamtheworld.com/2BBBAAC.aac
-#EXTINF:-1 tvg-id="st-2-triple-b-bellingen-107-3-fm-mp3-en-527dc0f26735ca40" radio-endpoint-id="ep-adfbed353a9b99f1" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2 Triple B - Bellingen - 107.3 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2-triple-b-bellingen-107-3-fm-mp3-en-527dc0f26735ca40" radio-endpoint-id="ep-adfbed353a9b99f1" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57" radiova-name="2 Triple B - Bellingen - 107.3 FM",2 Triple B - Bellingen - 107.3 FM (MP3) [MP3 128]
 https://23193.live.streamtheworld.com/2BBB.mp3
 #EXTINF:-1 tvg-id="st-20ft-radio-ukraine-kyiv-uk-711da3dc01ec1684" radio-endpoint-id="ep-d921ecd58c2cae1d" group-title="uk" tvg-country="UA" tvg-language="uk",С4 (Blysk) FM
 https://20ft-radio.radiocult.fm/stream
@@ -425,75 +425,75 @@ https://24293.live.streamtheworld.com/SAM02AAC109_SC
 https://28793.live.streamtheworld.com/2BBBAAC.aac
 #EXTINF:-1 tvg-id="st-2bob-radio-104-7fm-en-7d53c430fed79704" radio-endpoint-id="ep-58365687654749c3" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2BOB Radio 104.7FM [MP3 128]
 https://14533.live.streamtheworld.com/2BOB.mp3
-#EXTINF:-1 tvg-id="st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1" radio-endpoint-id="ep-b39d12678dd8c239" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2BOB Radio - Taree - 104.7 FM (AAC) [AAC 128]
+#EXTINF:-1 tvg-id="st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1" radio-endpoint-id="ep-b39d12678dd8c239" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1" radiova-name="2BOB Radio - Taree - 104.7 FM",2BOB Radio - Taree - 104.7 FM (AAC) [AAC 128]
 https://23203.live.streamtheworld.com/2BOBAAC.aac
-#EXTINF:-1 tvg-id="st-2bob-radio-taree-104-7-fm-mp3-en-d10f542dcd2fefad" radio-endpoint-id="ep-56033106426cdaeb" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2BOB Radio - Taree - 104.7 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2bob-radio-taree-104-7-fm-mp3-en-d10f542dcd2fefad" radio-endpoint-id="ep-56033106426cdaeb" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1" radiova-name="2BOB Radio - Taree - 104.7 FM",2BOB Radio - Taree - 104.7 FM (MP3) [MP3 128]
 https://23093.live.streamtheworld.com/2BOB.mp3
 #EXTINF:-1 tvg-id="st-2brw-braidwood-fm-en-de59726866f5f9a4" radio-endpoint-id="ep-89eeef1cd5c7b1a7" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2BRW Braidwood FM [AAC 128]
 https://audio-edge-5bkfj.fra.h.radiomast.io/ba864be6-11d1-4e13-aa74-f8e8781f64f6
 #EXTINF:-1 tvg-id="st-2bs-bathurst-95-1-fm-mp3-en-1de06ae61f530c9d" radio-endpoint-id="ep-efee411829781529" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2BS - Bathurst - 95.1 FM (MP3) [MP3 128]
 https://usa20.fastcast4u.com/stream
-#EXTINF:-1 tvg-id="st-2ca-canberra-1053-am-aac-en-4490b6a4ae1447f8" radio-endpoint-id="ep-7b42e0c3734f5017" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",2CA - Canberra - 1053 AM (AAC) [AAC 64]
+#EXTINF:-1 tvg-id="st-2ca-canberra-1053-am-aac-en-4490b6a4ae1447f8" radio-endpoint-id="ep-7b42e0c3734f5017" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2ca-canberra-1053-am-aac-en-4490b6a4ae1447f8" radiova-name="2CA - Canberra - 1053 AM",2CA - Canberra - 1053 AM (AAC) [AAC 64]
 https://19273.live.streamtheworld.com/2CAAAC.aac
-#EXTINF:-1 tvg-id="st-2ca-canberra-1053-am-mp3-en-767d32d9b91d5a61" radio-endpoint-id="ep-2c9576947affd48c" radio-codec="mp3" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",2CA - Canberra - 1053 AM (MP3) [MP3 64]
+#EXTINF:-1 tvg-id="st-2ca-canberra-1053-am-mp3-en-767d32d9b91d5a61" radio-endpoint-id="ep-2c9576947affd48c" radio-codec="mp3" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2ca-canberra-1053-am-aac-en-4490b6a4ae1447f8" radiova-name="2CA - Canberra - 1053 AM",2CA - Canberra - 1053 AM (MP3) [MP3 64]
 https://19273.live.streamtheworld.com/2CA.mp3
-#EXTINF:-1 tvg-id="st-2cbd-fm-glen-innes-105-9-fm-aac-en-2be02e7907883c87" radio-endpoint-id="ep-ef9591b5b7b51261" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2CBD FM - Glen Innes - 105.9 FM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-2cbd-fm-glen-innes-105-9-fm-aac-en-2be02e7907883c87" radio-endpoint-id="ep-ef9591b5b7b51261" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2cbd-fm-glen-innes-105-9-fm-aac-en-2be02e7907883c87" radiova-name="2CBD FM - Glen Innes - 105.9 FM",2CBD FM - Glen Innes - 105.9 FM (AAC+) [AAC 128]
 https://23093.live.streamtheworld.com/2CBDAAC.aac
-#EXTINF:-1 tvg-id="st-2cbd-fm-glen-innes-105-9-fm-mp3-en-3cd0ed66ec0adb37" radio-endpoint-id="ep-019ae2eda2568fca" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2CBD FM - Glen Innes - 105.9 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2cbd-fm-glen-innes-105-9-fm-mp3-en-3cd0ed66ec0adb37" radio-endpoint-id="ep-019ae2eda2568fca" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2cbd-fm-glen-innes-105-9-fm-aac-en-2be02e7907883c87" radiova-name="2CBD FM - Glen Innes - 105.9 FM",2CBD FM - Glen Innes - 105.9 FM (MP3) [MP3 128]
 https://28863.live.streamtheworld.com/2CBD.mp3
 #EXTINF:-1 tvg-id="st-2cc-1206-am-en-764f56c95e64c3ed" radio-endpoint-id="ep-745c760dad95aea1" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",2CC - 1206 AM [AAC 64]
 https://18443.live.streamtheworld.com/2CCAAC.aac
 #EXTINF:-1 tvg-id="st-2cc-talking-canberra-en-341a46bd6ebbdb7f" radio-endpoint-id="ep-13c4bd7b88cc154f" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",2CC Talking Canberra [AAC 64]
 https://18363.live.streamtheworld.com/2CCAAC.aac
-#EXTINF:-1 tvg-id="st-2chr-cessnock-96-5-fm-aac-en-94b159701c829e3c" radio-endpoint-id="ep-059648478b88bab7" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2CHR - Cessnock - 96.5 FM (AAC) [AAC 128]
+#EXTINF:-1 tvg-id="st-2chr-cessnock-96-5-fm-aac-en-94b159701c829e3c" radio-endpoint-id="ep-059648478b88bab7" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2chr-cessnock-96-5-fm-aac-en-94b159701c829e3c" radiova-name="2CHR - Cessnock - 96.5 FM",2CHR - Cessnock - 96.5 FM (AAC) [AAC 128]
 https://23203.live.streamtheworld.com/2CHRAAC.aac
-#EXTINF:-1 tvg-id="st-2chr-cessnock-96-5-fm-mp3-en-1ab568bec3a8812d" radio-endpoint-id="ep-b997d324cab6605f" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2CHR - Cessnock - 96.5 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2chr-cessnock-96-5-fm-mp3-en-1ab568bec3a8812d" radio-endpoint-id="ep-b997d324cab6605f" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2chr-cessnock-96-5-fm-aac-en-94b159701c829e3c" radiova-name="2CHR - Cessnock - 96.5 FM",2CHR - Cessnock - 96.5 FM (MP3) [MP3 128]
 https://23193.live.streamtheworld.com/2CHR.mp3
-#EXTINF:-1 tvg-id="st-2dry-fm-broken-hill-107-7-fm-aac-en-124bb2ee1d88d19e" radio-endpoint-id="ep-0b65aa8e9b200312" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2DRY FM - Broken Hill - 107.7 FM (AAC) [AAC 128]
+#EXTINF:-1 tvg-id="st-2dry-fm-broken-hill-107-7-fm-aac-en-124bb2ee1d88d19e" radio-endpoint-id="ep-0b65aa8e9b200312" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2dry-fm-broken-hill-107-7-fm-aac-en-124bb2ee1d88d19e" radiova-name="2DRY FM - Broken Hill - 107.7 FM",2DRY FM - Broken Hill - 107.7 FM (AAC) [AAC 128]
 https://23203.live.streamtheworld.com/2DRYAAC.aac
-#EXTINF:-1 tvg-id="st-2dry-fm-broken-hill-107-7-fm-mp3-en-18978385fcbfd479" radio-endpoint-id="ep-ec8b2f19d4d45f40" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2DRY FM - Broken Hill - 107.7 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2dry-fm-broken-hill-107-7-fm-mp3-en-18978385fcbfd479" radio-endpoint-id="ep-ec8b2f19d4d45f40" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2dry-fm-broken-hill-107-7-fm-aac-en-124bb2ee1d88d19e" radiova-name="2DRY FM - Broken Hill - 107.7 FM",2DRY FM - Broken Hill - 107.7 FM (MP3) [MP3 128]
 https://23193.live.streamtheworld.com/2DRY.mp3
-#EXTINF:-1 tvg-id="st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-aac-en-c6e225e61143a687" radio-endpoint-id="ep-fb17582a23f2ccbc" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",2EC - Bega / Batemans Bay - 94.5 FM / 105.9 FM (AAC+) [AAC 64]
+#EXTINF:-1 tvg-id="st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-aac-en-c6e225e61143a687" radio-endpoint-id="ep-fb17582a23f2ccbc" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-aac-en-c6e225e61143a687" radiova-name="2EC - Bega / Batemans Bay - 94.5 FM / 105.9 FM",2EC - Bega / Batemans Bay - 94.5 FM / 105.9 FM (AAC+) [AAC 64]
 https://19273.live.streamtheworld.com/BEG_2ECAAC.aac
-#EXTINF:-1 tvg-id="st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-mp3-en-3354cbee642783d9" radio-endpoint-id="ep-1cee7688a424412d" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2EC - Bega / Batemans Bay - 94.5 FM / 105.9 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-mp3-en-3354cbee642783d9" radio-endpoint-id="ep-1cee7688a424412d" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-aac-en-c6e225e61143a687" radiova-name="2EC - Bega / Batemans Bay - 94.5 FM / 105.9 FM",2EC - Bega / Batemans Bay - 94.5 FM / 105.9 FM (MP3) [MP3 128]
 https://16643.live.streamtheworld.com/BEG_2EC.mp3
 #EXTINF:-1 tvg-id="st-2gb-sydney-en-8861560ca53d8569" radio-endpoint-id="ep-33b5ef6dc7e95d64" radio-codec="mp3" radio-bitrate="48" group-title="en" tvg-country="AU" tvg-language="en",2GB Sydney [MP3 48]
 https://28863.live.streamtheworld.com/2GB.mp3
-#EXTINF:-1 tvg-id="st-2glf-89-3-liverpool-89-3-fm-aac-en-8284b7da2b010f99" radio-endpoint-id="ep-476f9cb860a8e2b7" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2GLF 89.3 - Liverpool - 89.3 FM (AAC) [AAC 128]
+#EXTINF:-1 tvg-id="st-2glf-89-3-liverpool-89-3-fm-aac-en-8284b7da2b010f99" radio-endpoint-id="ep-476f9cb860a8e2b7" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2glf-89-3-liverpool-89-3-fm-aac-en-8284b7da2b010f99" radiova-name="2GLF 89.3 - Liverpool - 89.3 FM",2GLF 89.3 - Liverpool - 89.3 FM (AAC) [AAC 128]
 https://28803.live.streamtheworld.com/2GLFAAC.aac
-#EXTINF:-1 tvg-id="st-2glf-89-3-liverpool-89-3-fm-mp3-en-f49fe2a8bdc1a6e6" radio-endpoint-id="ep-72d6bab7eef6782e" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2GLF 89.3 - Liverpool - 89.3 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2glf-89-3-liverpool-89-3-fm-mp3-en-f49fe2a8bdc1a6e6" radio-endpoint-id="ep-72d6bab7eef6782e" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2glf-89-3-liverpool-89-3-fm-aac-en-8284b7da2b010f99" radiova-name="2GLF 89.3 - Liverpool - 89.3 FM",2GLF 89.3 - Liverpool - 89.3 FM (MP3) [MP3 128]
 https://14533.live.streamtheworld.com/2GLF.mp3
-#EXTINF:-1 tvg-id="st-2hay-fm-hay-92-1-fm-aac-en-015e7043e6a757de" radio-endpoint-id="ep-d2ef932c95026445" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2HAY FM - Hay - 92.1 FM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-2hay-fm-hay-92-1-fm-aac-en-015e7043e6a757de" radio-endpoint-id="ep-d2ef932c95026445" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2hay-fm-hay-92-1-fm-aac-en-015e7043e6a757de" radiova-name="2HAY FM - Hay - 92.1 FM",2HAY FM - Hay - 92.1 FM (AAC+) [AAC 128]
 https://28793.live.streamtheworld.com/2HAYAAC.aac
-#EXTINF:-1 tvg-id="st-2hay-fm-hay-92-1-fm-mp3-en-bd75baef7b5b5b82" radio-endpoint-id="ep-8d08e2f1435316c3" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2HAY FM - Hay - 92.1 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2hay-fm-hay-92-1-fm-mp3-en-bd75baef7b5b5b82" radio-endpoint-id="ep-8d08e2f1435316c3" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2hay-fm-hay-92-1-fm-aac-en-015e7043e6a757de" radiova-name="2HAY FM - Hay - 92.1 FM",2HAY FM - Hay - 92.1 FM (MP3) [MP3 128]
 https://23153.live.streamtheworld.com/2HAY.mp3
-#EXTINF:-1 tvg-id="st-2max-fm-narrabri-91-3-fm-aac-en-29cb2fe1526436dc" radio-endpoint-id="ep-b0fdafccec194f80" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2Max FM - Narrabri - 91.3 FM (AAC) [AAC 128]
+#EXTINF:-1 tvg-id="st-2max-fm-narrabri-91-3-fm-aac-en-29cb2fe1526436dc" radio-endpoint-id="ep-b0fdafccec194f80" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2max-fm-narrabri-91-3-fm-aac-en-29cb2fe1526436dc" radiova-name="2Max FM - Narrabri - 91.3 FM",2Max FM - Narrabri - 91.3 FM (AAC) [AAC 128]
 https://23163.live.streamtheworld.com/2MAXAAC.aac
-#EXTINF:-1 tvg-id="st-2max-fm-narrabri-91-3-fm-mp3-en-7e7201896b4da307" radio-endpoint-id="ep-bed6f8c06c177230" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2Max FM - Narrabri - 91.3 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2max-fm-narrabri-91-3-fm-mp3-en-7e7201896b4da307" radio-endpoint-id="ep-bed6f8c06c177230" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2max-fm-narrabri-91-3-fm-aac-en-29cb2fe1526436dc" radiova-name="2Max FM - Narrabri - 91.3 FM",2Max FM - Narrabri - 91.3 FM (MP3) [MP3 128]
 https://28853.live.streamtheworld.com/2MAX.mp3
 #EXTINF:-1 tvg-id="st-2mbs-fine-music-sydney-aac-256-en-abf287f91a57d9db" radio-endpoint-id="ep-a6c01eae5491a78a" radio-codec="aac" radio-bitrate="256" group-title="en" tvg-country="AU" tvg-language="en",2MBS Fine Music Sydney AAC 256 [AAC 256]
 https://radio12.shoutcast.net.au:2020/stream/2MBS-ICE
 #EXTINF:-1 tvg-id="st-2mia-griffith-95-1-fm-mp3-en-d9eaf43b47245384" radio-endpoint-id="ep-a55a70ebca1caf62" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2MIA - Griffith - 95.1 FM (MP3) [MP3 128]
 https://23163.live.streamtheworld.com/2MIA.mp3
-#EXTINF:-1 tvg-id="st-2nm-muswellbrook-981-am-aac-en-25961dc5188a29f5" radio-endpoint-id="ep-c9178634736ecd20" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",2NM - Muswellbrook - 981 AM (AAC) [AAC 64]
+#EXTINF:-1 tvg-id="st-2nm-muswellbrook-981-am-aac-en-25961dc5188a29f5" radio-endpoint-id="ep-c9178634736ecd20" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2nm-muswellbrook-981-am-aac-en-25961dc5188a29f5" radiova-name="2NM - Muswellbrook - 981 AM",2NM - Muswellbrook - 981 AM (AAC) [AAC 64]
 https://16643.live.streamtheworld.com/MUS_2NMAAC.aac
-#EXTINF:-1 tvg-id="st-2nm-muswellbrook-981-am-mp3-en-681eb7bc68ef845d" radio-endpoint-id="ep-04e6818271748640" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2NM - Muswellbrook - 981 AM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2nm-muswellbrook-981-am-mp3-en-681eb7bc68ef845d" radio-endpoint-id="ep-04e6818271748640" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2nm-muswellbrook-981-am-aac-en-25961dc5188a29f5" radiova-name="2NM - Muswellbrook - 981 AM",2NM - Muswellbrook - 981 AM (MP3) [MP3 128]
 https://18193.live.streamtheworld.com/MUS_2NM.mp3
-#EXTINF:-1 tvg-id="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radio-endpoint-id="ep-0b86c3de46b71954" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2NUR FM - Newcastle - 103.7 FM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radio-endpoint-id="ep-0b86c3de46b71954" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radiova-name="2NUR FM - Newcastle - 103.7 FM",2NUR FM - Newcastle - 103.7 FM (AAC+) [AAC 128]
 https://23163.live.streamtheworld.com/2NURFMAAC.aac
-#EXTINF:-1 tvg-id="st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07" radio-endpoint-id="ep-b93ad8c319e33e7f" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2NUR FM - Newcastle - 103.7 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07" radio-endpoint-id="ep-b93ad8c319e33e7f" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radiova-name="2NUR FM - Newcastle - 103.7 FM",2NUR FM - Newcastle - 103.7 FM (MP3) [MP3 128]
 https://23153.live.streamtheworld.com/2NURFM.mp3
 #EXTINF:-1 tvg-id="st-2nurfm-en-490d2581602e5272" radio-endpoint-id="ep-4e155de4e2807fa2" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2NURFM [MP3 128]
 https://28793.live.streamtheworld.com/2NURFM.mp3
 #EXTINF:-1 tvg-id="st-2nvr-nambucca-valley-radio-nambucca-heads-105-9--4392bfa3cf242615" radio-endpoint-id="ep-d1cdaa0752cd3a6d" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2NVR - Nambucca Valley Radio - Nambucca Heads - 105.9 FM (MP3) [MP3 128]
 https://s14.myradiostream.com:19092/listen.mp3?nocache=1792265294
-#EXTINF:-1 tvg-id="st-2rrr-ryde-88-5-fm-aac-en-d0fdab741e0e73fc" radio-endpoint-id="ep-51d25549eac15a17" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2RRR - Ryde - 88.5 FM (AAC) [AAC 128]
+#EXTINF:-1 tvg-id="st-2rrr-ryde-88-5-fm-aac-en-d0fdab741e0e73fc" radio-endpoint-id="ep-51d25549eac15a17" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2rrr-ryde-88-5-fm-aac-en-d0fdab741e0e73fc" radiova-name="2RRR - Ryde - 88.5 FM",2RRR - Ryde - 88.5 FM (AAC) [AAC 128]
 https://28803.live.streamtheworld.com/2RRRAAC.aac
-#EXTINF:-1 tvg-id="st-2rrr-ryde-88-5-fm-mp3-en-619fb767b1e0755a" radio-endpoint-id="ep-d52e71f5905fb91d" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2RRR - Ryde - 88.5 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2rrr-ryde-88-5-fm-mp3-en-619fb767b1e0755a" radio-endpoint-id="ep-d52e71f5905fb91d" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2rrr-ryde-88-5-fm-aac-en-d0fdab741e0e73fc" radiova-name="2RRR - Ryde - 88.5 FM",2RRR - Ryde - 88.5 FM (MP3) [MP3 128]
 https://28853.live.streamtheworld.com/2RRR.mp3
-#EXTINF:-1 tvg-id="st-2sea-eden-104-7-fm-aac-en-de007443e43042d4" radio-endpoint-id="ep-2a453100004cdbb5" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2SEA - Eden - 104.7 FM (AAC) [AAC 128]
+#EXTINF:-1 tvg-id="st-2sea-eden-104-7-fm-aac-en-de007443e43042d4" radio-endpoint-id="ep-2a453100004cdbb5" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2sea-eden-104-7-fm-aac-en-de007443e43042d4" radiova-name="2SEA - Eden - 104.7 FM",2SEA - Eden - 104.7 FM (AAC) [AAC 128]
 https://28853.live.streamtheworld.com/2SEA_EDENAAC.aac
-#EXTINF:-1 tvg-id="st-2sea-eden-104-7-fm-mp3-en-06dc721b1de49a5f" radio-endpoint-id="ep-07d739ad2738982c" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2SEA - Eden - 104.7 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2sea-eden-104-7-fm-mp3-en-06dc721b1de49a5f" radio-endpoint-id="ep-07d739ad2738982c" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2sea-eden-104-7-fm-aac-en-de007443e43042d4" radiova-name="2SEA - Eden - 104.7 FM",2SEA - Eden - 104.7 FM (MP3) [MP3 128]
 https://23163.live.streamtheworld.com/2SEA_EDEN.mp3
 #EXTINF:-1 tvg-id="st-2ssr-sutherland-99-7-fm-mp3-en-e011da1a37781521" radio-endpoint-id="ep-79261926128cbcba" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",2SSR - Sutherland - 99.7 FM (MP3) [AAC 64]
 https://radio12.shoutcast.net.au:2020/stream/8000
@@ -505,9 +505,9 @@ https://18193.live.streamtheworld.com/BOW_2ST.mp3
 https://18193.live.streamtheworld.com/BOW_2STAAC.aac
 #EXTINF:-1 tvg-id="st-2tripleo-en-039e38bdf5e6f9d1" radio-endpoint-id="ep-d0f9ac16642e1a90" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2TripleO [AAC 128]
 https://23203.live.streamtheworld.com/2OOOAAC.aac
-#EXTINF:-1 tvg-id="st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f" radio-endpoint-id="ep-ff536d27b08fc5c1" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2TripleO - Sydney - 98.5 FM (AAC) [AAC 128]
+#EXTINF:-1 tvg-id="st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f" radio-endpoint-id="ep-ff536d27b08fc5c1" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f" radiova-name="2TripleO - Sydney - 98.5 FM",2TripleO - Sydney - 98.5 FM (AAC) [AAC 128]
 https://28853.live.streamtheworld.com/2OOOAAC.aac
-#EXTINF:-1 tvg-id="st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e" radio-endpoint-id="ep-ac25e3a816d7df84" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2TripleO - Sydney - 98.5 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e" radio-endpoint-id="ep-ac25e3a816d7df84" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f" radiova-name="2TripleO - Sydney - 98.5 FM",2TripleO - Sydney - 98.5 FM (MP3) [MP3 128]
 https://23093.live.streamtheworld.com/2OOO.mp3
 #EXTINF:-1 tvg-id="st-2way-fm-port-macquarie-103-9-fm-mp3-en-27437a4c03563ea8" radio-endpoint-id="ep-d0968dafd64fe4d2" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2WAY FM - Port Macquarie - 103.9 FM (MP3) [MP3 128]
 https://s34.myradiostream.com:12612/
@@ -525,9 +525,9 @@ https://stream.rcast.net/211258
 https://war.streamguys1.com:7185/live
 #EXTINF:-1 tvg-id="st-3aw-melbourne-693-am-mp3-en-ea5218b6ed59bb5c" radio-endpoint-id="ep-07df429d9daefed4" radio-codec="mp3" radio-bitrate="48" group-title="en" tvg-country="AU" tvg-language="en",3AW - Melbourne - 693 AM (MP3) [MP3 48]
 https://14533.live.streamtheworld.com/3AW.mp3
-#EXTINF:-1 tvg-id="st-3ba-ballarat-102-3-fm-aac-en-8b1295a8527d409d" radio-endpoint-id="ep-15a35b447be37400" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",3BA - Ballarat - 102.3 FM (AAC+) [AAC 64]
+#EXTINF:-1 tvg-id="st-3ba-ballarat-102-3-fm-aac-en-8b1295a8527d409d" radio-endpoint-id="ep-15a35b447be37400" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-3ba-ballarat-102-3-fm-aac-en-8b1295a8527d409d" radiova-name="3BA - Ballarat - 102.3 FM",3BA - Ballarat - 102.3 FM (AAC+) [AAC 64]
 https://19273.live.streamtheworld.com/BAL_3BAAAC.aac
-#EXTINF:-1 tvg-id="st-3ba-ballarat-102-3-fm-mp3-en-7331523a99475e1f" radio-endpoint-id="ep-bfdb0df5f2e91f9a" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",3BA - Ballarat - 102.3 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-3ba-ballarat-102-3-fm-mp3-en-7331523a99475e1f" radio-endpoint-id="ep-bfdb0df5f2e91f9a" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-3ba-ballarat-102-3-fm-aac-en-8b1295a8527d409d" radiova-name="3BA - Ballarat - 102.3 FM",3BA - Ballarat - 102.3 FM (MP3) [MP3 128]
 https://18193.live.streamtheworld.com/BAL_3BA.mp3
 #EXTINF:-1 tvg-id="st-3bbr-drouin-103-1-fm-mp3-en-bef32640434b974a" radio-endpoint-id="ep-0425d9680d042e7f" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",3BBR - Drouin - 103.1 FM (MP3) [MP3 128]
 https://bbr0.radioca.st/stream
@@ -535,9 +535,9 @@ https://bbr0.radioca.st/stream
 https://23193.live.streamtheworld.com/3CRAAC.aac
 #EXTINF:-1 tvg-id="st-3cr-en-424b759171ab139f" radio-endpoint-id="ep-b297f23dbb3b2104" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",3CR [MP3 128]
 https://28853.live.streamtheworld.com/3CR.mp3
-#EXTINF:-1 tvg-id="st-3cr-melbourne-855-am-aac-en-d4238e55e1855a61" radio-endpoint-id="ep-1e5dfc8458e8e76b" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",3CR - Melbourne - 855 AM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-3cr-melbourne-855-am-aac-en-d4238e55e1855a61" radio-endpoint-id="ep-1e5dfc8458e8e76b" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-3cr-melbourne-855-am-aac-en-d4238e55e1855a61" radiova-name="3CR - Melbourne - 855 AM",3CR - Melbourne - 855 AM (AAC+) [AAC 128]
 https://28803.live.streamtheworld.com/3CRAAC.aac
-#EXTINF:-1 tvg-id="st-3cr-melbourne-855-am-mp3-en-f93f1a3b5ba73fa6" radio-endpoint-id="ep-d83056a598ff787b" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",3CR - Melbourne - 855 AM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-3cr-melbourne-855-am-mp3-en-f93f1a3b5ba73fa6" radio-endpoint-id="ep-d83056a598ff787b" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-3cr-melbourne-855-am-aac-en-d4238e55e1855a61" radiova-name="3CR - Melbourne - 855 AM",3CR - Melbourne - 855 AM (MP3) [MP3 128]
 https://14533.live.streamtheworld.com/3CR.mp3
 #EXTINF:-1 tvg-id="st-3gg-warragul-531-am-aac-en-325ac03d4f71595f" radio-endpoint-id="ep-d1b0f8f2a692e367" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",3GG - Warragul - 531 AM (AAC+) [AAC 64]
 https://16643.live.streamtheworld.com/3GGAAC.aac
@@ -545,9 +545,9 @@ https://16643.live.streamtheworld.com/3GGAAC.aac
 https://28863.live.streamtheworld.com/3MGB.mp3
 #EXTINF:-1 tvg-id="st-3wbc-box-hill-melbourne-94-1-fm-aac-en-f8a43d4ceb972b2c" radio-endpoint-id="ep-f9363ea9af7b1d3e" radio-codec="aac" radio-bitrate="56" group-title="en" tvg-country="AU" tvg-language="en",3WBC - Box Hill\, Melbourne - 94.1 FM (AAC+) [AAC 56]
 https://stream.tcom.net.au/3wbc
-#EXTINF:-1 tvg-id="st-3zzz-melbourne-92-3-fm-aac-en-7a53b061156d8c94" radio-endpoint-id="ep-87752594b414283f" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",3ZZZ - Melbourne - 92.3 FM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-3zzz-melbourne-92-3-fm-aac-en-7a53b061156d8c94" radio-endpoint-id="ep-87752594b414283f" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-3zzz-melbourne-92-3-fm-aac-en-7a53b061156d8c94" radiova-name="3ZZZ - Melbourne - 92.3 FM",3ZZZ - Melbourne - 92.3 FM (AAC+) [AAC 128]
 https://23193.live.streamtheworld.com/3ZZZAAC.aac
-#EXTINF:-1 tvg-id="st-3zzz-melbourne-92-3-fm-mp3-en-912ea747c398a886" radio-endpoint-id="ep-e3d94d9881b524a4" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",3ZZZ - Melbourne - 92.3 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-3zzz-melbourne-92-3-fm-mp3-en-912ea747c398a886" radio-endpoint-id="ep-e3d94d9881b524a4" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-3zzz-melbourne-92-3-fm-aac-en-7a53b061156d8c94" radiova-name="3ZZZ - Melbourne - 92.3 FM",3ZZZ - Melbourne - 92.3 FM (MP3) [MP3 128]
 https://23163.live.streamtheworld.com/3ZZZ.mp3
 #EXTINF:-1 tvg-id="st-4-to-the-floor-nts-en-b814d7c4077d69eb" radio-endpoint-id="ep-ba3198818caf8292" radio-codec="mp3" radio-bitrate="256" group-title="en" tvg-country="GB" tvg-language="en",4 To The Floor | NTS [MP3 256]
 https://audio-edge-vqwx4.yyz.g.radiomast.io/b629c9c9-0354-4eea-a0e9-b0baea808669
@@ -561,9 +561,9 @@ http://radio.ukr.radio:8000/ur3-aacplus-l
 http://radio.ukr.radio:8000/rui-aacplus-l
 #EXTINF:-1 tvg-id="st-4bc-brisbane-882-am-mp3-en-5dae2c13b33b656d" radio-endpoint-id="ep-91128a4e5e3f7d3e" radio-codec="mp3" radio-bitrate="96" group-title="en" tvg-country="AU" tvg-language="en",4BC - Brisbane - 882 AM (MP3) [MP3 96]
 https://14533.live.streamtheworld.com/4BC.mp3
-#EXTINF:-1 tvg-id="st-4bu-bundaberg-1332-am-aac-en-98bf18e3b20a541a" radio-endpoint-id="ep-f69ac704a717d2fe" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",4BU - Bundaberg - 1332 AM (AAC+) [AAC 64]
+#EXTINF:-1 tvg-id="st-4bu-bundaberg-1332-am-aac-en-98bf18e3b20a541a" radio-endpoint-id="ep-f69ac704a717d2fe" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4bu-bundaberg-1332-am-aac-en-98bf18e3b20a541a" radiova-name="4BU - Bundaberg - 1332 AM",4BU - Bundaberg - 1332 AM (AAC+) [AAC 64]
 https://14553.live.streamtheworld.com/BUN_4BUAAC.aac
-#EXTINF:-1 tvg-id="st-4bu-bundaberg-1332-am-mp3-en-bd684a0c5604d66b" radio-endpoint-id="ep-51e116948439aece" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4BU - Bundaberg - 1332 AM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-4bu-bundaberg-1332-am-mp3-en-bd684a0c5604d66b" radio-endpoint-id="ep-51e116948439aece" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4bu-bundaberg-1332-am-aac-en-98bf18e3b20a541a" radiova-name="4BU - Bundaberg - 1332 AM",4BU - Bundaberg - 1332 AM (MP3) [MP3 128]
 https://17853.live.streamtheworld.com/BUN_4BU.mp3
 #EXTINF:-1 tvg-id="st-4ca-846-am-cairns-online-en-e671057bb12f12f8" radio-endpoint-id="ep-e6d7e863345f180b" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",4CA 846 AM CAIRNS ONLINE [AAC 64]
 https://14553.live.streamtheworld.com/CAI_4CAAAC.aac
@@ -573,9 +573,9 @@ https://14553.live.streamtheworld.com/CAI_4CAAAC_SC
 https://18433.live.streamtheworld.com/CAI_4CA.mp3
 #EXTINF:-1 tvg-id="st-4cc-gladstone-927-am-mp3-en-82f9c906b58d4cb6" radio-endpoint-id="ep-19b0c6e589e30276" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4CC - Gladstone - 927 AM (MP3) [MP3 128]
 https://29321.live.streamtheworld.com/GLA_4CC.mp3
-#EXTINF:-1 tvg-id="st-4eb-brisbane-98-1-fm-aac-en-ec5a8dd38053999f" radio-endpoint-id="ep-9d5a6086f86607ac" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4EB - Brisbane - 98.1 FM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-4eb-brisbane-98-1-fm-aac-en-ec5a8dd38053999f" radio-endpoint-id="ep-9d5a6086f86607ac" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4eb-brisbane-98-1-fm-aac-en-ec5a8dd38053999f" radiova-name="4EB - Brisbane - 98.1 FM",4EB - Brisbane - 98.1 FM (AAC+) [AAC 128]
 https://14533.live.streamtheworld.com/4EBAAC.aac
-#EXTINF:-1 tvg-id="st-4eb-brisbane-98-1-fm-mp3-en-00e4be6911144d81" radio-endpoint-id="ep-eeb033dcd10c8522" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4EB - Brisbane - 98.1 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-4eb-brisbane-98-1-fm-mp3-en-00e4be6911144d81" radio-endpoint-id="ep-eeb033dcd10c8522" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4eb-brisbane-98-1-fm-aac-en-ec5a8dd38053999f" radiova-name="4EB - Brisbane - 98.1 FM",4EB - Brisbane - 98.1 FM (MP3) [MP3 128]
 https://28863.live.streamtheworld.com/4EB.mp3
 #EXTINF:-1 tvg-id="st-4lobos-bollywood-radio-en-8db8728728f9f99a" radio-endpoint-id="ep-2bed2d20395a5880" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="CA" tvg-language="en",4lobos bollywood radio [MP3 128]
 https://puma.streemlion.com:4130/stream
@@ -597,9 +597,9 @@ https://azure.bullantcomm.com:8030/HD
 https://azure.bullantcomm.com:8030/SD
 #EXTINF:-1 tvg-id="st-4tunesfm-en-bc3ff1f9d2f3e648" radio-endpoint-id="ep-58fdbf805f4c9eb8" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en",4TunesFM [MP3 128]
 https://c30.radioboss.fm:18274/stream
-#EXTINF:-1 tvg-id="st-4you-rockhampton-98-5-fm-aac-en-ba9bdb47cb9a511c" radio-endpoint-id="ep-01836ffaf23ea32d" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4YOU - Rockhampton - 98.5 FM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-4you-rockhampton-98-5-fm-aac-en-ba9bdb47cb9a511c" radio-endpoint-id="ep-01836ffaf23ea32d" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4you-rockhampton-98-5-fm-aac-en-ba9bdb47cb9a511c" radiova-name="4YOU - Rockhampton - 98.5 FM",4YOU - Rockhampton - 98.5 FM (AAC+) [AAC 128]
 https://23153.live.streamtheworld.com/4YOUAAC.aac
-#EXTINF:-1 tvg-id="st-4you-rockhampton-98-5-fm-mp3-en-fadee474c9fee7e0" radio-endpoint-id="ep-69d1ec280b4573c7" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4YOU - Rockhampton - 98.5 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-4you-rockhampton-98-5-fm-mp3-en-fadee474c9fee7e0" radio-endpoint-id="ep-69d1ec280b4573c7" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4you-rockhampton-98-5-fm-aac-en-ba9bdb47cb9a511c" radiova-name="4YOU - Rockhampton - 98.5 FM",4YOU - Rockhampton - 98.5 FM (MP3) [MP3 128]
 https://23193.live.streamtheworld.com/4YOU.mp3
 #EXTINF:-1 tvg-id="st-50s60s-radio-de-c19c36a24aba8951" radio-endpoint-id="ep-31a3b3576c54c7cf" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",50s60s Radio [MP3 128]
 https://50s60s-radio.stream.laut.fm/50s60s-radio?uuid=73de8cad-880e-fed1-e61c-d3cbe0434450&t302=2026-10-17_20-36-50
@@ -633,13 +633,13 @@ https://70s-80s-90s-riw-vintage-channel.stream.laut.fm/70s-80s-90s-riw-vintage-c
 https://cast1.torontocast.com:1830/stream
 #EXTINF:-1 tvg-id="st-70s-classics-sydney-mp3-en-05d249bc4909e14e" radio-endpoint-id="ep-49cfe7ce94677c03" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",70s Classics - Sydney (MP3) [MP3 128]
 https://stream-177.surfernetwork.com/glsntnn7et8vv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnbHNudG5uN2V0OHZ2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikd5TGFqRWVWUl9XX1FKRnpjQlBNclEiLCJpYXQiOjE3OTIyNTUxMTksImV4cCI6MTc5MjI1NTE3OX0.rrDu7D92B3o_BHmDTpmwa_h4NR5EUYhasJIgxE-IrXo
-#EXTINF:-1 tvg-id="st-7ho-classic-hits-hobart-aac-en-38740bdacab829d0" radio-endpoint-id="ep-684ae7c692e73ffd" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",7HO Classic Hits - Hobart (AAC+) [AAC 64]
+#EXTINF:-1 tvg-id="st-7ho-classic-hits-hobart-aac-en-38740bdacab829d0" radio-endpoint-id="ep-684ae7c692e73ffd" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-7ho-classic-hits-hobart-aac-en-38740bdacab829d0" radiova-name="7HO Classic Hits - Hobart",7HO Classic Hits - Hobart (AAC+) [AAC 64]
 https://18253.live.streamtheworld.com/HOB_7HOCLASSICHITSAAC.aac
-#EXTINF:-1 tvg-id="st-7ho-classic-hits-hobart-mp3-en-866bcdfd794814d2" radio-endpoint-id="ep-f9e9e5b776e33329" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",7HO Classic Hits - Hobart (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-7ho-classic-hits-hobart-mp3-en-866bcdfd794814d2" radio-endpoint-id="ep-f9e9e5b776e33329" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-7ho-classic-hits-hobart-aac-en-38740bdacab829d0" radiova-name="7HO Classic Hits - Hobart",7HO Classic Hits - Hobart (MP3) [MP3 128]
 https://24153.live.streamtheworld.com/HOB_7HOCLASSICHITS.mp3
-#EXTINF:-1 tvg-id="st-7ho-river-hobart-aac-en-9e5d89b176e66d4b" radio-endpoint-id="ep-a9df22a0dc61e478" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",7HO River - Hobart (AAC+) [AAC 64]
+#EXTINF:-1 tvg-id="st-7ho-river-hobart-aac-en-9e5d89b176e66d4b" radio-endpoint-id="ep-a9df22a0dc61e478" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-7ho-river-hobart-aac-en-9e5d89b176e66d4b" radiova-name="7HO River - Hobart",7HO River - Hobart (AAC+) [AAC 64]
 https://15263.live.streamtheworld.com/HOB_7HORIVERAAC.aac
-#EXTINF:-1 tvg-id="st-7ho-river-hobart-mp3-en-5d8f79adc8725d06" radio-endpoint-id="ep-ab485de1f06b73a1" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",7HO River - Hobart (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-7ho-river-hobart-mp3-en-5d8f79adc8725d06" radio-endpoint-id="ep-ab485de1f06b73a1" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-7ho-river-hobart-aac-en-9e5d89b176e66d4b" radiova-name="7HO River - Hobart",7HO River - Hobart (MP3) [MP3 128]
 https://18073.live.streamtheworld.com/HOB_7HORIVER.mp3
 #EXTINF:-1 tvg-id="st-7way-105-3-way-fm-launceston-tas-en-cd282c58f2dcc697" radio-endpoint-id="ep-6073db08ff27bda7" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",7WAY 105.3 Way FM - Launceston\, TAS [MP3 128]
 https://stream2.cnmns.net/wayfm-mp3
@@ -659,9 +659,9 @@ https://shinefm.streamguys1.com/cjsi
 https://stream04.sigile.net/gulffm-64-aac
 #EXTINF:-1 tvg-id="st-89-7fm-perth-en-7ef4615fb30c0a65" radio-endpoint-id="ep-68481aed6457d608" radio-codec="aac" radio-bitrate="48" group-title="en" tvg-country="AU" tvg-language="en",89.7FM Perth [AAC 48]
 https://ice8.securenetsystems.net/897FM
-#EXTINF:-1 tvg-id="st-8ccc-alice-springs-tennant-creek-102-1-fm-aac-en-8eecb46de178e377" radio-endpoint-id="ep-b4c09ca5cdd3f525" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",8CCC - Alice Springs / Tennant Creek - 102.1 FM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-8ccc-alice-springs-tennant-creek-102-1-fm-aac-en-8eecb46de178e377" radio-endpoint-id="ep-b4c09ca5cdd3f525" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-8ccc-alice-springs-tennant-creek-102-1-fm-aac-en-8eecb46de178e377" radiova-name="8CCC - Alice Springs / Tennant Creek - 102.1 FM",8CCC - Alice Springs / Tennant Creek - 102.1 FM (AAC+) [AAC 128]
 https://23093.live.streamtheworld.com/8CCCAAC.aac
-#EXTINF:-1 tvg-id="st-8ccc-alice-springs-tennant-creek-102-1-fm-mp3-en-9b7bbb86807a434d" radio-endpoint-id="ep-4f93bd0378d9f123" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",8CCC - Alice Springs / Tennant Creek - 102.1 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-8ccc-alice-springs-tennant-creek-102-1-fm-mp3-en-9b7bbb86807a434d" radio-endpoint-id="ep-4f93bd0378d9f123" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-8ccc-alice-springs-tennant-creek-102-1-fm-aac-en-8eecb46de178e377" radiova-name="8CCC - Alice Springs / Tennant Creek - 102.1 FM",8CCC - Alice Springs / Tennant Creek - 102.1 FM (MP3) [MP3 128]
 https://28803.live.streamtheworld.com/8CCC.mp3
 #EXTINF:-1 tvg-id="st-8radio-en-512bccc04099c7fa" radio-endpoint-id="ep-235e4a33c7deb716" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-language="en",8radio [MP3 128]
 https://edge4.audioxi.com/8RADIO
@@ -669,9 +669,9 @@ https://edge4.audioxi.com/8RADIO
 https://rautemusik.stream38.radiohost.de/90s?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5NzgzJmQ9YThlNjg0MWY0YmQ3MGI2Y2I0ZDI
 #EXTINF:-1 tvg-id="st-90s-hiphop-en-540f0c56918ef182" radio-endpoint-id="ep-d1ba5f653104e7b4" radio-codec="mp3" radio-bitrate="256" group-title="en" tvg-country="GB" tvg-language="en",90s Hiphop [MP3 256]
 https://strm112.1.fm/spanishtophits_mobile_mp3?aw_0_req.gdpr=true
-#EXTINF:-1 tvg-id="st-91-1-hot-fm-maroochydore-91-1-fm-aac-en-46de2fb827b654a4" radio-endpoint-id="ep-6d71184daa4e7e92" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",91.1 Hot FM - Maroochydore - 91.1 FM (AAC+) [AAC 64]
+#EXTINF:-1 tvg-id="st-91-1-hot-fm-maroochydore-91-1-fm-aac-en-46de2fb827b654a4" radio-endpoint-id="ep-6d71184daa4e7e92" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-91-1-hot-fm-maroochydore-91-1-fm-aac-en-46de2fb827b654a4" radiova-name="91.1 Hot FM - Maroochydore - 91.1 FM",91.1 Hot FM - Maroochydore - 91.1 FM (AAC+) [AAC 64]
 https://26113.live.streamtheworld.com/MAR_HOT91AAC.aac
-#EXTINF:-1 tvg-id="st-91-1-hot-fm-maroochydore-91-1-fm-mp3-en-2bdf0d065ce557cb" radio-endpoint-id="ep-ab3cb5f61b269a4c" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",91.1 Hot FM - Maroochydore - 91.1 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-91-1-hot-fm-maroochydore-91-1-fm-mp3-en-2bdf0d065ce557cb" radio-endpoint-id="ep-ab3cb5f61b269a4c" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-91-1-hot-fm-maroochydore-91-1-fm-aac-en-46de2fb827b654a4" radiova-name="91.1 Hot FM - Maroochydore - 91.1 FM",91.1 Hot FM - Maroochydore - 91.1 FM (MP3) [MP3 128]
 https://14013.live.streamtheworld.com/MAR_HOT91.mp3
 #EXTINF:-1 tvg-id="st-91-2-oamaru-fm-en-a0114632fafad4e2" radio-endpoint-id="ep-b3d0ba750e2d7634" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-language="en",91.2 Oamaru FM [MP3 128]
 https://usa1-vn.mixstream.net/:8096/listen.mp3
@@ -687,9 +687,9 @@ https://14533.live.streamtheworld.com/2BARAAC.aac
 https://torres-media.streamb.live/SB00191?starttime=1692206600
 #EXTINF:-1 tvg-id="st-93-9-en-180818b97cae8cba" radio-endpoint-id="ep-e93027fd3a4a61e8" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",93.9 [AAC 64]
 https://16643.live.streamtheworld.com/GEE_BAY939AAC.aac
-#EXTINF:-1 tvg-id="st-94-1-fm-gold-coast-94-1-fm-aac-en-73132dd04e8d632f" radio-endpoint-id="ep-d9bf0c1f4a24aaec" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",94.1 FM - Gold Coast - 94.1 FM (AAC+) [AAC 128]
+#EXTINF:-1 tvg-id="st-94-1-fm-gold-coast-94-1-fm-aac-en-73132dd04e8d632f" radio-endpoint-id="ep-d9bf0c1f4a24aaec" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-94-1-fm-gold-coast-94-1-fm-aac-en-73132dd04e8d632f" radiova-name="94.1 FM - Gold Coast - 94.1 FM",94.1 FM - Gold Coast - 94.1 FM (AAC+) [AAC 128]
 https://23163.live.streamtheworld.com/941FMAAC.aac
-#EXTINF:-1 tvg-id="st-94-1-fm-gold-coast-94-1-fm-mp3-en-5045c39a9cb7494a" radio-endpoint-id="ep-9d7b9e3244ed69b5" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",94.1 FM - Gold Coast - 94.1 FM (MP3) [MP3 128]
+#EXTINF:-1 tvg-id="st-94-1-fm-gold-coast-94-1-fm-mp3-en-5045c39a9cb7494a" radio-endpoint-id="ep-9d7b9e3244ed69b5" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-94-1-fm-gold-coast-94-1-fm-aac-en-73132dd04e8d632f" radiova-name="94.1 FM - Gold Coast - 94.1 FM",94.1 FM - Gold Coast - 94.1 FM (MP3) [MP3 128]
 https://23153.live.streamtheworld.com/941FM.mp3
 #EXTINF:-1 tvg-id="st-98-fm-uk-033165d2b60f01df" radio-endpoint-id="ep-04394bd2ef3f818b" group-title="uk" tvg-country="UA" tvg-language="uk",РАДІО КИЇВ – 98 FM
 https://cdn.vsnw.net:8943/kyiv_fm_128k
@@ -757,11 +757,11 @@ https://stream-281.surfernetwork.com/9ep9qg3za6quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 https://stream.zeno.fm/9ep9qg3za6quv
 #EXTINF:-1 tvg-id="st-best-of-schlager-by-rautemusik-rm-fm-de-fc614475b0b8aa9d" radio-endpoint-id="ep-a6723dfe29043f89" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__BEST OF SCHLAGER__ by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream38.radiohost.de/rm-best-of-schlager_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5Nzk2JmQ9NjI3NGRjODE0NmQyYTg5YzAxMzY
-#EXTINF:-1 tvg-id="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radio-endpoint-id="ep-6f8ec5bd1252d1da" tvg-logo="https://radiostationslive.com/uploads/2024/01/20966.v4.png" group-title="en" tvg-language="en",BRN Radio - English Channel
+#EXTINF:-1 tvg-id="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radio-endpoint-id="ep-6f8ec5bd1252d1da" tvg-logo="https://radiostationslive.com/uploads/2024/01/20966.v4.png" group-title="en" tvg-language="en" radiova-group="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radiova-name="BRN Radio - English Channel",BRN Radio - English Channel
 https://shout2.brnstream.com/proxy/brnradio1?mp=/stream
-#EXTINF:-1 tvg-id="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radio-endpoint-id="ep-2c9d8939207a9e18" group-title="en" tvg-language="en",Bible Radio Network - English Channel
+#EXTINF:-1 tvg-id="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radio-endpoint-id="ep-2c9d8939207a9e18" group-title="en" tvg-language="en" radiova-group="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radiova-name="BRN Radio - English Channel",Bible Radio Network - English Channel
 https://stream.rcast.net/2321
-#EXTINF:-1 tvg-id="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radio-endpoint-id="ep-ca42111482c320e6" group-title="en" tvg-language="en",Bible Radio Network - English Channel
+#EXTINF:-1 tvg-id="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radio-endpoint-id="ep-ca42111482c320e6" group-title="en" tvg-language="en" radiova-group="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radiova-name="BRN Radio - English Channel",Bible Radio Network - English Channel
 https://stream.rcast.net/4834
 #EXTINF:-1 tvg-id="st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9" radio-endpoint-id="ep-27b7b06ab5e70287" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__BIGCITYBEATS.FM__ by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/charthits?upd-meta&upd-scheme=https&ref=radiobrowser&amsparams=radiobrowser&_art=dD0xNzkyMjYzNDIxJmQ9OWM0OTIwMzNkZDcyZTg4MzU1ZmU
@@ -773,7 +773,7 @@ https://bluesrock.stream.laut.fm/bluesrock?uuid=78aaf302-68e4-6537-c94b-d380aa38
 https://rautemusik.stream48.radiohost.de/breakz?ref=radiobrowserinfo&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyMTY3JmQ9OGQ3NzBkOWEyYmJjZjJmYWFkZTU
 #EXTINF:-1 tvg-id="st-brn-radio-english-channel-en-3f3e5875ceca2b77" radio-endpoint-id="ep-a84c5953ecc3bb7b" group-title="en" tvg-language="en",BRN Radio English Channel
 http://shout2.brnstream.com:8076/?_=0.13037858027348248
-#EXTINF:-1 tvg-id="st-brn-radio-english-channel-en-ed70775a6377cdaf" radio-endpoint-id="ep-343c88bb3e39a12c" group-title="en" tvg-language="en",BRN Radio - English Channel
+#EXTINF:-1 tvg-id="st-brn-radio-english-channel-en-ed70775a6377cdaf" radio-endpoint-id="ep-343c88bb3e39a12c" group-title="en" tvg-language="en" radiova-group="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radiova-name="BRN Radio - English Channel",BRN Radio - English Channel
 https://shout2.brnstream.com/proxy/brnradio1?mp=%2Fstream
 #EXTINF:-1 tvg-id="st-c4-uk-9d02027ddea3ed40" radio-endpoint-id="ep-f2ef2a2d3109ad75" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо C4
 https://radio.c4.com.ua:8443/320

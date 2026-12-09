@@ -2717,7 +2717,8 @@
     "enabled": true,
     "languageCodes": [
       "de"
-    ]
+    ],
+    "groupId": "st-1000-electronic-dance-music-de-9f8e276f173812e6"
   },
   {
     "id": "st-1000-electronic-dance-music-de-c4c0edce26a4cbd3",
@@ -2730,7 +2731,8 @@
     "enabled": true,
     "languageCodes": [
       "de"
-    ]
+    ],
+    "groupId": "st-1000-electronic-dance-music-de-9f8e276f173812e6"
   },
   {
     "id": "st-1000-goldschlager-de-33aa83e8aab98bb1",
@@ -2899,7 +2901,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-101-fm-logan-101-1-fm-aac-en-88612159c5025064"
   },
   {
     "id": "st-101-fm-logan-101-1-fm-mp3-en-2e9b4df37aa0cae5",
@@ -2912,7 +2915,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-101-fm-logan-101-1-fm-aac-en-88612159c5025064"
   },
   {
     "id": "st-101fm-90s-de-ace73a9bc06b2e9c",
@@ -3172,7 +3176,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57"
   },
   {
     "id": "st-2-triple-b-bellingen-107-3-fm-mp3-en-527dc0f26735ca40",
@@ -3185,7 +3190,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57"
   },
   {
     "id": "st-20ft-radio-ukraine-kyiv-uk-711da3dc01ec1684",
@@ -3354,7 +3360,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1"
   },
   {
     "id": "st-2bob-radio-taree-104-7-fm-mp3-en-d10f542dcd2fefad",
@@ -3367,7 +3374,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1"
   },
   {
     "id": "st-2brw-braidwood-fm-en-de59726866f5f9a4",
@@ -3406,7 +3414,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2ca-canberra-1053-am-aac-en-4490b6a4ae1447f8"
   },
   {
     "id": "st-2ca-canberra-1053-am-mp3-en-767d32d9b91d5a61",
@@ -3419,7 +3428,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2ca-canberra-1053-am-aac-en-4490b6a4ae1447f8"
   },
   {
     "id": "st-2cbd-fm-glen-innes-105-9-fm-aac-en-2be02e7907883c87",
@@ -3432,7 +3442,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2cbd-fm-glen-innes-105-9-fm-aac-en-2be02e7907883c87"
   },
   {
     "id": "st-2cbd-fm-glen-innes-105-9-fm-mp3-en-3cd0ed66ec0adb37",
@@ -3445,7 +3456,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2cbd-fm-glen-innes-105-9-fm-aac-en-2be02e7907883c87"
   },
   {
     "id": "st-2cc-1206-am-en-764f56c95e64c3ed",
@@ -3484,7 +3496,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2chr-cessnock-96-5-fm-aac-en-94b159701c829e3c"
   },
   {
     "id": "st-2chr-cessnock-96-5-fm-mp3-en-1ab568bec3a8812d",
@@ -3497,7 +3510,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2chr-cessnock-96-5-fm-aac-en-94b159701c829e3c"
   },
   {
     "id": "st-2dry-fm-broken-hill-107-7-fm-aac-en-124bb2ee1d88d19e",
@@ -3510,7 +3524,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2dry-fm-broken-hill-107-7-fm-aac-en-124bb2ee1d88d19e"
   },
   {
     "id": "st-2dry-fm-broken-hill-107-7-fm-mp3-en-18978385fcbfd479",
@@ -3523,7 +3538,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2dry-fm-broken-hill-107-7-fm-aac-en-124bb2ee1d88d19e"
   },
   {
     "id": "st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-aac-en-c6e225e61143a687",
@@ -3536,7 +3552,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-aac-en-c6e225e61143a687"
   },
   {
     "id": "st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-mp3-en-3354cbee642783d9",
@@ -3549,7 +3566,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-aac-en-c6e225e61143a687"
   },
   {
     "id": "st-2ec-en-68a4ee797c6caa2c",
@@ -3588,7 +3606,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2glf-89-3-liverpool-89-3-fm-aac-en-8284b7da2b010f99"
   },
   {
     "id": "st-2glf-89-3-liverpool-89-3-fm-mp3-en-f49fe2a8bdc1a6e6",
@@ -3601,7 +3620,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2glf-89-3-liverpool-89-3-fm-aac-en-8284b7da2b010f99"
   },
   {
     "id": "st-2hay-fm-hay-92-1-fm-aac-en-015e7043e6a757de",
@@ -3614,7 +3634,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2hay-fm-hay-92-1-fm-aac-en-015e7043e6a757de"
   },
   {
     "id": "st-2hay-fm-hay-92-1-fm-mp3-en-bd75baef7b5b5b82",
@@ -3627,7 +3648,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2hay-fm-hay-92-1-fm-aac-en-015e7043e6a757de"
   },
   {
     "id": "st-2max-fm-narrabri-91-3-fm-aac-en-29cb2fe1526436dc",
@@ -3640,7 +3662,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2max-fm-narrabri-91-3-fm-aac-en-29cb2fe1526436dc"
   },
   {
     "id": "st-2max-fm-narrabri-91-3-fm-mp3-en-7e7201896b4da307",
@@ -3653,7 +3676,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2max-fm-narrabri-91-3-fm-aac-en-29cb2fe1526436dc"
   },
   {
     "id": "st-2mbs-fine-music-sydney-aac-256-en-abf287f91a57d9db",
@@ -3692,7 +3716,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2nm-muswellbrook-981-am-aac-en-25961dc5188a29f5"
   },
   {
     "id": "st-2nm-muswellbrook-981-am-mp3-en-681eb7bc68ef845d",
@@ -3705,7 +3730,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2nm-muswellbrook-981-am-aac-en-25961dc5188a29f5"
   },
   {
     "id": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad",
@@ -3718,7 +3744,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad"
   },
   {
     "id": "st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07",
@@ -3731,7 +3758,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad"
   },
   {
     "id": "st-2nurfm-en-490d2581602e5272",
@@ -3770,7 +3798,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2rrr-ryde-88-5-fm-aac-en-d0fdab741e0e73fc"
   },
   {
     "id": "st-2rrr-ryde-88-5-fm-mp3-en-619fb767b1e0755a",
@@ -3783,7 +3812,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2rrr-ryde-88-5-fm-aac-en-d0fdab741e0e73fc"
   },
   {
     "id": "st-2rrr-ryde-en-26413ecbdae93faf",
@@ -3809,7 +3839,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2sea-eden-104-7-fm-aac-en-de007443e43042d4"
   },
   {
     "id": "st-2sea-eden-104-7-fm-mp3-en-06dc721b1de49a5f",
@@ -3822,7 +3853,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2sea-eden-104-7-fm-aac-en-de007443e43042d4"
   },
   {
     "id": "st-2ssr-sutherland-99-7-fm-mp3-en-e011da1a37781521",
@@ -3900,7 +3932,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f"
   },
   {
     "id": "st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e",
@@ -3913,7 +3946,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f"
   },
   {
     "id": "st-2way-fm-port-macquarie-103-9-fm-mp3-en-27437a4c03563ea8",
@@ -4017,7 +4051,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-3ba-ballarat-102-3-fm-aac-en-8b1295a8527d409d"
   },
   {
     "id": "st-3ba-ballarat-102-3-fm-mp3-en-7331523a99475e1f",
@@ -4030,7 +4065,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-3ba-ballarat-102-3-fm-aac-en-8b1295a8527d409d"
   },
   {
     "id": "st-3bbr-drouin-103-1-fm-mp3-en-bef32640434b974a",
@@ -4082,7 +4118,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-3cr-melbourne-855-am-aac-en-d4238e55e1855a61"
   },
   {
     "id": "st-3cr-melbourne-855-am-mp3-en-f93f1a3b5ba73fa6",
@@ -4095,7 +4132,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-3cr-melbourne-855-am-aac-en-d4238e55e1855a61"
   },
   {
     "id": "st-3gg-warragul-531-am-aac-en-325ac03d4f71595f",
@@ -4147,7 +4185,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-3zzz-melbourne-92-3-fm-aac-en-7a53b061156d8c94"
   },
   {
     "id": "st-3zzz-melbourne-92-3-fm-mp3-en-912ea747c398a886",
@@ -4160,7 +4199,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-3zzz-melbourne-92-3-fm-aac-en-7a53b061156d8c94"
   },
   {
     "id": "st-4-to-the-floor-nts-en-b814d7c4077d69eb",
@@ -4251,7 +4291,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4bu-bundaberg-1332-am-aac-en-98bf18e3b20a541a"
   },
   {
     "id": "st-4bu-bundaberg-1332-am-mp3-en-bd684a0c5604d66b",
@@ -4264,7 +4305,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4bu-bundaberg-1332-am-aac-en-98bf18e3b20a541a"
   },
   {
     "id": "st-4ca-846-am-cairns-online-en-e671057bb12f12f8",
@@ -4329,7 +4371,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4eb-brisbane-98-1-fm-aac-en-ec5a8dd38053999f"
   },
   {
     "id": "st-4eb-brisbane-98-1-fm-mp3-en-00e4be6911144d81",
@@ -4342,7 +4385,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4eb-brisbane-98-1-fm-aac-en-ec5a8dd38053999f"
   },
   {
     "id": "st-4eb-en-9bc42bc0cf50af81",
@@ -4498,7 +4542,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4you-rockhampton-98-5-fm-aac-en-ba9bdb47cb9a511c"
   },
   {
     "id": "st-4you-rockhampton-98-5-fm-mp3-en-fadee474c9fee7e0",
@@ -4511,7 +4556,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4you-rockhampton-98-5-fm-aac-en-ba9bdb47cb9a511c"
   },
   {
     "id": "st-50s60s-radio-de-c19c36a24aba8951",
@@ -4732,7 +4778,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-7ho-classic-hits-hobart-aac-en-38740bdacab829d0"
   },
   {
     "id": "st-7ho-classic-hits-hobart-mp3-en-866bcdfd794814d2",
@@ -4745,7 +4792,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-7ho-classic-hits-hobart-aac-en-38740bdacab829d0"
   },
   {
     "id": "st-7ho-river-hobart-aac-en-9e5d89b176e66d4b",
@@ -4758,7 +4806,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-7ho-river-hobart-aac-en-9e5d89b176e66d4b"
   },
   {
     "id": "st-7ho-river-hobart-mp3-en-5d8f79adc8725d06",
@@ -4771,7 +4820,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-7ho-river-hobart-aac-en-9e5d89b176e66d4b"
   },
   {
     "id": "st-7way-105-3-way-fm-launceston-tas-en-cd282c58f2dcc697",
@@ -4901,7 +4951,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-8ccc-alice-springs-tennant-creek-102-1-fm-aac-en-8eecb46de178e377"
   },
   {
     "id": "st-8ccc-alice-springs-tennant-creek-102-1-fm-mp3-en-9b7bbb86807a434d",
@@ -4914,7 +4965,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-8ccc-alice-springs-tennant-creek-102-1-fm-aac-en-8eecb46de178e377"
   },
   {
     "id": "st-8radio-en-512bccc04099c7fa",
@@ -4966,7 +5018,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-91-1-hot-fm-maroochydore-91-1-fm-aac-en-46de2fb827b654a4"
   },
   {
     "id": "st-91-1-hot-fm-maroochydore-91-1-fm-mp3-en-2bdf0d065ce557cb",
@@ -4979,7 +5032,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-91-1-hot-fm-maroochydore-91-1-fm-aac-en-46de2fb827b654a4"
   },
   {
     "id": "st-91-2-oamaru-fm-en-a0114632fafad4e2",
@@ -5083,7 +5137,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-94-1-fm-gold-coast-94-1-fm-aac-en-73132dd04e8d632f"
   },
   {
     "id": "st-94-1-fm-gold-coast-94-1-fm-mp3-en-5045c39a9cb7494a",
@@ -5096,7 +5151,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-94-1-fm-gold-coast-94-1-fm-aac-en-73132dd04e8d632f"
   },
   {
     "id": "st-94-2-uk-626270800ab05b45",
@@ -5512,7 +5568,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-bible-radio-network-english-channel-en-981f8b8d2f65962e"
   },
   {
     "id": "st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9",
@@ -5590,7 +5647,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-bible-radio-network-english-channel-en-981f8b8d2f65962e"
   },
   {
     "id": "st-brokenbeats-net-ukraine-odesa-uk-aab5fcd03ea31cb6",

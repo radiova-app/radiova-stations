@@ -207,9 +207,9 @@ https://100090er.stream.laut.fm/100090er
 https://1000countryhits.stream.laut.fm/1000countryhits?t302=2026-01-15_02-30-50&uuid=aec044c3-6982-4ec7-9eee-e7098477cbcd
 #EXTINF:-1 tvg-id="st-1000-discohits-de-e6be694f346a8987" radio-endpoint-id="ep-d70bf38a11d42d88" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Discohits [MP3 128]
 https://1000discohits.stream.laut.fm/1000discohits?uuid=04a91240-e976-e66b-3c14-160edbed89a1&t302=2026-10-17_18-40-13
-#EXTINF:-1 tvg-id="st-1000-electronic-dance-music-de-9f8e276f173812e6" radio-endpoint-id="ep-59239365091849bb" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",1000-ELECTRONIC-DANCE-MUSIC [MP3 128]
+#EXTINF:-1 tvg-id="st-1000-electronic-dance-music-de-9f8e276f173812e6" radio-endpoint-id="ep-59239365091849bb" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de" radiova-group="st-1000-electronic-dance-music-de-9f8e276f173812e6" radiova-name="1000-ELECTRONIC-DANCE-MUSIC",1000-ELECTRONIC-DANCE-MUSIC [MP3 128]
 https://1000-electronic-dance-music.stream.laut.fm/1000-electronic-dance-music?pl=m3u&t302=2026-01-15_07-00-37&uuid=723aa614-de54-4e48-af9b-a44bd7f9884b
-#EXTINF:-1 tvg-id="st-1000-electronic-dance-music-de-c4c0edce26a4cbd3" radio-endpoint-id="ep-e644b856b48f7eb0" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",1000 ELECTRONIC DANCE MUSIC [MP3 128]
+#EXTINF:-1 tvg-id="st-1000-electronic-dance-music-de-c4c0edce26a4cbd3" radio-endpoint-id="ep-e644b856b48f7eb0" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de" radiova-group="st-1000-electronic-dance-music-de-9f8e276f173812e6" radiova-name="1000-ELECTRONIC-DANCE-MUSIC",1000 ELECTRONIC DANCE MUSIC [MP3 128]
 https://1000-electronic-dance-music.stream.laut.fm/1000-electronic-dance-music?uuid=dd1017a2-f7ac-169d-be15-d5013f3a15b9&t302=2026-10-17_18-04-47
 #EXTINF:-1 tvg-id="st-1000-goldschlager-de-33aa83e8aab98bb1" radio-endpoint-id="ep-72866ee0659bc89b" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1000 Goldschlager [MP3 128]
 https://1000goldschlager.stream.laut.fm/1000goldschlager

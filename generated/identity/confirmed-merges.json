@@ -1,0 +1,545 @@
+{
+  "schemaVersion": 1,
+  "mode": "group",
+  "merges": [
+    {
+      "canonicalId": "st-1000-electronic-dance-music-de-9f8e276f173812e6",
+      "memberIds": [
+        "st-1000-electronic-dance-music-de-c4c0edce26a4cbd3"
+      ],
+      "displayName": "1000-ELECTRONIC-DANCE-MUSIC",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "same-name",
+          "detail": "same name \"1000-ELECTRONIC-DANCE-MUSIC\" without enough proof of one station (same or unknown codec)"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount laut.fm/1000electronicdancemusic"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-101-fm-logan-101-1-fm-aac-en-88612159c5025064",
+      "memberIds": [
+        "st-101-fm-logan-101-1-fm-mp3-en-2e9b4df37aa0cae5"
+      ],
+      "displayName": "101 FM - Logan - 101.1 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"101 FM - Logan - 101.1 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/4cbl"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57",
+      "memberIds": [
+        "st-2-triple-b-bellingen-107-3-fm-mp3-en-527dc0f26735ca40"
+      ],
+      "displayName": "2 Triple B - Bellingen - 107.3 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2 Triple B - Bellingen - 107.3 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2bbb"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1",
+      "memberIds": [
+        "st-2bob-radio-taree-104-7-fm-mp3-en-d10f542dcd2fefad"
+      ],
+      "displayName": "2BOB Radio - Taree - 104.7 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2BOB Radio - Taree - 104.7 FM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2bob"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2ca-canberra-1053-am-aac-en-4490b6a4ae1447f8",
+      "memberIds": [
+        "st-2ca-canberra-1053-am-mp3-en-767d32d9b91d5a61"
+      ],
+      "displayName": "2CA - Canberra - 1053 AM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2CA - Canberra - 1053 AM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2cbd-fm-glen-innes-105-9-fm-aac-en-2be02e7907883c87",
+      "memberIds": [
+        "st-2cbd-fm-glen-innes-105-9-fm-mp3-en-3cd0ed66ec0adb37"
+      ],
+      "displayName": "2CBD FM - Glen Innes - 105.9 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2CBD FM - Glen Innes - 105.9 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2cbd"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2chr-cessnock-96-5-fm-aac-en-94b159701c829e3c",
+      "memberIds": [
+        "st-2chr-cessnock-96-5-fm-mp3-en-1ab568bec3a8812d"
+      ],
+      "displayName": "2CHR - Cessnock - 96.5 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2CHR - Cessnock - 96.5 FM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2chr"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2dry-fm-broken-hill-107-7-fm-aac-en-124bb2ee1d88d19e",
+      "memberIds": [
+        "st-2dry-fm-broken-hill-107-7-fm-mp3-en-18978385fcbfd479"
+      ],
+      "displayName": "2DRY FM - Broken Hill - 107.7 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2DRY FM - Broken Hill - 107.7 FM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2dry"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-aac-en-c6e225e61143a687",
+      "memberIds": [
+        "st-2ec-bega-batemans-bay-94-5-fm-105-9-fm-mp3-en-3354cbee642783d9"
+      ],
+      "displayName": "2EC - Bega / Batemans Bay - 94.5 FM / 105.9 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2EC - Bega / Batemans Bay - 94.5 FM / 105.9 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/beg2ec"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2glf-89-3-liverpool-89-3-fm-aac-en-8284b7da2b010f99",
+      "memberIds": [
+        "st-2glf-89-3-liverpool-89-3-fm-mp3-en-f49fe2a8bdc1a6e6"
+      ],
+      "displayName": "2GLF 89.3 - Liverpool - 89.3 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2GLF 89.3 - Liverpool - 89.3 FM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2glf"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2hay-fm-hay-92-1-fm-aac-en-015e7043e6a757de",
+      "memberIds": [
+        "st-2hay-fm-hay-92-1-fm-mp3-en-bd75baef7b5b5b82"
+      ],
+      "displayName": "2HAY FM - Hay - 92.1 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2HAY FM - Hay - 92.1 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2hay"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2max-fm-narrabri-91-3-fm-aac-en-29cb2fe1526436dc",
+      "memberIds": [
+        "st-2max-fm-narrabri-91-3-fm-mp3-en-7e7201896b4da307"
+      ],
+      "displayName": "2Max FM - Narrabri - 91.3 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2Max FM - Narrabri - 91.3 FM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2max"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2nm-muswellbrook-981-am-aac-en-25961dc5188a29f5",
+      "memberIds": [
+        "st-2nm-muswellbrook-981-am-mp3-en-681eb7bc68ef845d"
+      ],
+      "displayName": "2NM - Muswellbrook - 981 AM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2NM - Muswellbrook - 981 AM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/mus2nm"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad",
+      "memberIds": [
+        "st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07"
+      ],
+      "displayName": "2NUR FM - Newcastle - 103.7 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2NUR FM - Newcastle - 103.7 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2nurfm"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2rrr-ryde-88-5-fm-aac-en-d0fdab741e0e73fc",
+      "memberIds": [
+        "st-2rrr-ryde-88-5-fm-mp3-en-619fb767b1e0755a"
+      ],
+      "displayName": "2RRR - Ryde - 88.5 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2RRR - Ryde - 88.5 FM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2rrr"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2sea-eden-104-7-fm-aac-en-de007443e43042d4",
+      "memberIds": [
+        "st-2sea-eden-104-7-fm-mp3-en-06dc721b1de49a5f"
+      ],
+      "displayName": "2SEA - Eden - 104.7 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2SEA - Eden - 104.7 FM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2seaeden"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f",
+      "memberIds": [
+        "st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e"
+      ],
+      "displayName": "2TripleO - Sydney - 98.5 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"2TripleO - Sydney - 98.5 FM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/2ooo"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-3ba-ballarat-102-3-fm-aac-en-8b1295a8527d409d",
+      "memberIds": [
+        "st-3ba-ballarat-102-3-fm-mp3-en-7331523a99475e1f"
+      ],
+      "displayName": "3BA - Ballarat - 102.3 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"3BA - Ballarat - 102.3 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/bal3ba"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-3cr-melbourne-855-am-aac-en-d4238e55e1855a61",
+      "memberIds": [
+        "st-3cr-melbourne-855-am-mp3-en-f93f1a3b5ba73fa6"
+      ],
+      "displayName": "3CR - Melbourne - 855 AM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"3CR - Melbourne - 855 AM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-3zzz-melbourne-92-3-fm-aac-en-7a53b061156d8c94",
+      "memberIds": [
+        "st-3zzz-melbourne-92-3-fm-mp3-en-912ea747c398a886"
+      ],
+      "displayName": "3ZZZ - Melbourne - 92.3 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"3ZZZ - Melbourne - 92.3 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/3zzz"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-4bu-bundaberg-1332-am-aac-en-98bf18e3b20a541a",
+      "memberIds": [
+        "st-4bu-bundaberg-1332-am-mp3-en-bd684a0c5604d66b"
+      ],
+      "displayName": "4BU - Bundaberg - 1332 AM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"4BU - Bundaberg - 1332 AM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/bun4bu"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-4eb-brisbane-98-1-fm-aac-en-ec5a8dd38053999f",
+      "memberIds": [
+        "st-4eb-brisbane-98-1-fm-mp3-en-00e4be6911144d81"
+      ],
+      "displayName": "4EB - Brisbane - 98.1 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"4EB - Brisbane - 98.1 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-4you-rockhampton-98-5-fm-aac-en-ba9bdb47cb9a511c",
+      "memberIds": [
+        "st-4you-rockhampton-98-5-fm-mp3-en-fadee474c9fee7e0"
+      ],
+      "displayName": "4YOU - Rockhampton - 98.5 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"4YOU - Rockhampton - 98.5 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/4you"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-7ho-classic-hits-hobart-aac-en-38740bdacab829d0",
+      "memberIds": [
+        "st-7ho-classic-hits-hobart-mp3-en-866bcdfd794814d2"
+      ],
+      "displayName": "7HO Classic Hits - Hobart",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"7HO Classic Hits - Hobart (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/hob7hoclassichits"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-7ho-river-hobart-aac-en-9e5d89b176e66d4b",
+      "memberIds": [
+        "st-7ho-river-hobart-mp3-en-5d8f79adc8725d06"
+      ],
+      "displayName": "7HO River - Hobart",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"7HO River - Hobart (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/hob7horiver"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-8ccc-alice-springs-tennant-creek-102-1-fm-aac-en-8eecb46de178e377",
+      "memberIds": [
+        "st-8ccc-alice-springs-tennant-creek-102-1-fm-mp3-en-9b7bbb86807a434d"
+      ],
+      "displayName": "8CCC - Alice Springs / Tennant Creek - 102.1 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"8CCC - Alice Springs / Tennant Creek - 102.1 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/8ccc"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-91-1-hot-fm-maroochydore-91-1-fm-aac-en-46de2fb827b654a4",
+      "memberIds": [
+        "st-91-1-hot-fm-maroochydore-91-1-fm-mp3-en-2bdf0d065ce557cb"
+      ],
+      "displayName": "91.1 Hot FM - Maroochydore - 91.1 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"91.1 Hot FM - Maroochydore - 91.1 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/marhot"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-94-1-fm-gold-coast-94-1-fm-aac-en-73132dd04e8d632f",
+      "memberIds": [
+        "st-94-1-fm-gold-coast-94-1-fm-mp3-en-5045c39a9cb7494a"
+      ],
+      "displayName": "94.1 FM - Gold Coast - 94.1 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"94.1 FM - Gold Coast - 94.1 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/941fm"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-bible-radio-network-english-channel-en-981f8b8d2f65962e",
+      "memberIds": [
+        "st-brn-radio-english-channel-en-ed70775a6377cdaf"
+      ],
+      "displayName": "BRN Radio - English Channel",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "same-name",
+          "detail": "same name \"BRN Radio - English Channel\" without enough proof of one station (same or unknown codec)"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount brnstream.com/proxy"
+        }
+      ]
+    }
+  ]
+}

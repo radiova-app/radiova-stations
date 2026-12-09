@@ -14,6 +14,9 @@ generated/*
 !generated/provenance.json
 !generated/review-required.json
 !generated/stations.json
+!generated/filters-index.json
+!generated/id-aliases.json
+!generated/identity/
 
 # Playlists are committed
 playlists/*
