@@ -47,34 +47,65 @@
       ],
       "displayName": "2 Triple B - Bellingen - 107.3 FM",
       "aliases": [],
-      "origin": "confirmed-rule",
+      "origin": "approved-mapping",
       "evidence": [
         {
-          "rule": "codec-variant",
-          "detail": "same name \"2 Triple B - Bellingen - 107.3 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2bbb"
         },
         {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount streamtheworld.com/2bbb"
+          "rule": "evidence-s2",
+          "detail": "same name core \"2tripleb\""
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 107.3"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same place \"bellingen\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"2BBB\""
         }
       ]
     },
     {
-      "canonicalId": "st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1",
+      "canonicalId": "st-2bob-radio-104-7fm-en-7d53c430fed79704",
       "memberIds": [
+        "st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1",
         "st-2bob-radio-taree-104-7-fm-mp3-en-d10f542dcd2fefad"
       ],
-      "displayName": "2BOB Radio - Taree - 104.7 FM",
-      "aliases": [],
-      "origin": "confirmed-rule",
+      "displayName": "2BOB Radio 104.7FM",
+      "aliases": [
+        "2BOB Radio - Taree - 104.7 FM"
+      ],
+      "origin": "approved-mapping",
       "evidence": [
         {
-          "rule": "codec-variant",
-          "detail": "same name \"2BOB Radio - Taree - 104.7 FM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2bob"
         },
         {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount streamtheworld.com/2bob"
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 104.7"
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"2BOB Radio\""
+        },
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2bob"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 104.7"
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"2BOB Radio\""
         }
       ]
     },
@@ -248,19 +279,46 @@
     {
       "canonicalId": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad",
       "memberIds": [
-        "st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07"
+        "st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07",
+        "st-2nurfm-en-490d2581602e5272"
       ],
       "displayName": "2NUR FM - Newcastle - 103.7 FM",
-      "aliases": [],
-      "origin": "confirmed-rule",
+      "aliases": [
+        "2NURFM"
+      ],
+      "origin": "approved-mapping",
       "evidence": [
         {
-          "rule": "codec-variant",
-          "detail": "same name \"2NUR FM - Newcastle - 103.7 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2nurfm"
         },
         {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount streamtheworld.com/2nurfm"
+          "rule": "evidence-s2",
+          "detail": "same name core \"2nurfm\""
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 103.7"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same place \"newcastle\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"2NURFM\""
+        },
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2nurfm"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"2nurfm\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"2NURFM\""
         }
       ]
     },
@@ -303,21 +361,40 @@
       ]
     },
     {
-      "canonicalId": "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f",
+      "canonicalId": "st-2tripleo-en-039e38bdf5e6f9d1",
       "memberIds": [
+        "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f",
         "st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e"
       ],
-      "displayName": "2TripleO - Sydney - 98.5 FM",
-      "aliases": [],
-      "origin": "confirmed-rule",
+      "displayName": "2TripleO",
+      "aliases": [
+        "2TripleO - Sydney - 98.5 FM"
+      ],
+      "origin": "approved-mapping",
       "evidence": [
         {
-          "rule": "codec-variant",
-          "detail": "same name \"2TripleO - Sydney - 98.5 FM (AAC)\" in the same country and language; codecs aac and mp3 from one provider"
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2ooo"
         },
         {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount streamtheworld.com/2ooo"
+          "rule": "evidence-s2",
+          "detail": "same name core \"2tripleo\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"Radio 2TripleO\""
+        },
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2ooo"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"2tripleo\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"Radio 2TripleO\""
         }
       ]
     },
@@ -409,6 +486,29 @@
       ]
     },
     {
+      "canonicalId": "st-4rr-fm-charleville-105-7-fm-hd-mp3-en-5e22d5b53ad2346a",
+      "memberIds": [
+        "st-4rr-fm-charleville-105-7-fm-sd-mp3-en-c077588cdf582636"
+      ],
+      "displayName": "4RR FM - Charleville - 105.7 FM",
+      "aliases": [],
+      "origin": "approved-mapping",
+      "evidence": [
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"4rrfm\""
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 105.7"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same place \"charleville\""
+        }
+      ]
+    },
+    {
       "canonicalId": "st-4you-rockhampton-98-5-fm-aac-en-ba9bdb47cb9a511c",
       "memberIds": [
         "st-4you-rockhampton-98-5-fm-mp3-en-fadee474c9fee7e0"
@@ -424,6 +524,31 @@
         {
           "rule": "shared-provider-mount",
           "detail": "both use stream mount streamtheworld.com/4you"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a",
+      "memberIds": [
+        "st-7-rays-radio-uk-4a57e519967887fb"
+      ],
+      "displayName": "7 Rays Radio Listen live",
+      "aliases": [
+        "7 Rays Radio"
+      ],
+      "origin": "approved-mapping",
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity laut:7rays"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"7raysradio\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"Mark Dwane - I Remember You from Tomorrow\" now"
         }
       ]
     },
@@ -601,15 +726,96 @@
       ],
       "displayName": "BRN Radio - English Channel",
       "aliases": [],
-      "origin": "confirmed-rule",
+      "origin": "approved-mapping",
       "evidence": [
         {
-          "rule": "same-name",
-          "detail": "same name \"BRN Radio - English Channel\" without enough proof of one station (same or unknown codec)"
+          "rule": "evidence-s1",
+          "detail": "same stream identity host:brnstream.com:proxy/brnradio1"
         },
         {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount brnstream.com/proxy"
+          "rule": "evidence-s2",
+          "detail": "same name core \"brnradio\""
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same place \"englishchannel\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"God Already Sees - Crown College Traveling Groups 2012\" now"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-fred-film-radio-ch1-english-en-0e7e31a8dd637a2f",
+      "memberIds": [
+        "st-fred-film-radio-ch1-english-en-b3e038fbc7abab5d"
+      ],
+      "displayName": "FRED FILM RADIO",
+      "aliases": [],
+      "origin": "approved-mapping",
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity host:fred.fm:/stream"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"fredfilmradio\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"2026 VENICE PRODUCTION BRIDGE - Savina Neirotti, Head of Programme - Biennale College Blend\" now"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45",
+      "memberIds": [
+        "st-kexxx-rocks-ukraine-uk-1343bed9d2ad1588"
+      ],
+      "displayName": "KEXXXRocks",
+      "aliases": [
+        "KEXXX Rocks"
+      ],
+      "origin": "approved-mapping",
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity host:myradio24.com:/51020"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"kexxxrocks\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"Crystal Gayle - I\" now"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf",
+      "memberIds": [
+        "st-liqui-radio-uk-8141fef968a6d575"
+      ],
+      "displayName": "Liqui Radio - Ukraine - Kyiv",
+      "aliases": [
+        "Liqui Radio"
+      ],
+      "origin": "approved-mapping",
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity host:surfernetwork.com:/ug59eq099yzuv"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"liquiradio\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"Liqui Radio  - Winter Liquid Drum & Bass Mix. Part 1\" now"
         }
       ]
     }

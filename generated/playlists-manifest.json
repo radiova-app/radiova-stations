@@ -7,8 +7,8 @@
       "path": "playlists/all.m3u",
       "stationCount": 773,
       "endpointCount": 930,
-      "sha256": "8687fb5956d4365d2cd355c7c44367c5b71ff7cdf2bc04c15ffb293b4f7860e9",
-      "generatedAt": "2026-12-10T20:48:27.872Z",
+      "sha256": "18450c3fb2213395f999b14635479f76f1542328ea3f7e96910c73df4b1fad27",
+      "generatedAt": "2026-12-10T21:18:09.959Z",
       "source": "manual+automatic"
     },
     {
@@ -23,8 +23,8 @@
       "path": "playlists/en.m3u",
       "stationCount": 299,
       "endpointCount": 349,
-      "sha256": "8f32a200b0a73cacc7b26d6df71a393c8d3097e416f7c6100373a6e9b4fd9f2b",
-      "generatedAt": "2026-12-10T20:48:27.872Z",
+      "sha256": "8146e408d6cf7d50e696c4c018b7472f0630cc55edb8009c802ae49ba448a464",
+      "generatedAt": "2026-12-10T21:18:09.959Z",
       "source": "manual+automatic"
     },
     {
@@ -39,8 +39,8 @@
       "path": "playlists/uk.m3u",
       "stationCount": 246,
       "endpointCount": 326,
-      "sha256": "e50fb5411b1175a3a5aad4b8210bac53f15ecd5bedc119508fef7ed752a6f842",
-      "generatedAt": "2026-12-10T20:48:27.872Z",
+      "sha256": "5225c274fda9cc5db7d36f883231132b4011e5773b9c4a82fd8d0f8d1cc64036",
+      "generatedAt": "2026-12-10T21:18:09.959Z",
       "source": "manual+automatic"
     }
   ]

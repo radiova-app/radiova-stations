@@ -23,9 +23,9 @@ http://radio.ukr.radio:8000/ur3-aacplus-l
 http://radio.ukr.radio:8000/rui-aacplus-l
 #EXTINF:-1 tvg-id="st-680-cjob-listen-live-uk-fcfdfc6aa50e30c9" radio-endpoint-id="ep-bab12169b7cfbb25" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",680 CJOB Listen live [MP3 128]
 https://corus.leanstream.co/CJOBAM-MP3
-#EXTINF:-1 tvg-id="st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a" radio-endpoint-id="ep-5814f403e256f599" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",7 Rays Radio Listen live [MP3 128]
+#EXTINF:-1 tvg-id="st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a" radio-endpoint-id="ep-5814f403e256f599" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a" radiova-name="7 Rays Radio Listen live" radiova-aliases="7 Rays Radio",7 Rays Radio Listen live [MP3 128]
 https://7rays.stream.laut.fm/7rays?t302=2026-10-27_01-04-01&ref=radiode&uuid=0147e63b-b7c6-1700-f135-65477e5d999e
-#EXTINF:-1 tvg-id="st-7-rays-radio-uk-4a57e519967887fb" radio-endpoint-id="ep-146183a15a986899" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",7 Rays Radio [MP3 128]
+#EXTINF:-1 tvg-id="st-7-rays-radio-uk-4a57e519967887fb" radio-endpoint-id="ep-146183a15a986899" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a" radiova-name="7 Rays Radio Listen live" radiova-aliases="7 Rays Radio",7 Rays Radio [MP3 128]
 https://7rays.stream.laut.fm/7rays
 #EXTINF:-1 tvg-id="st-98-fm-uk-033165d2b60f01df" radio-endpoint-id="ep-04394bd2ef3f818b" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",РАДІО КИЇВ – 98 FM [MP3 128]
 https://cdn.vsnw.net:8943/kyiv_fm_128k
@@ -211,13 +211,13 @@ https://listen6.myradio24.com/78387
 https://listen1.myradio24.com/78387
 #EXTINF:-1 tvg-id="st-kexxx-lite-relaxing-tunes-from-ukraine-uk-01a3518f7e57c102" radio-endpoint-id="ep-5b40b68edeabbad5" radio-codec="aac" radio-bitrate="84" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX lite - Relaxing Tunes from Ukraine [AAC 84]
 https://myradio24.org/78387
-#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-f9aa2c455d11e753" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXXRocks [MP3 128]
+#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-f9aa2c455d11e753" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radiova-name="KEXXXRocks" radiova-aliases="KEXXX Rocks",KEXXXRocks [MP3 128]
 https://listen1.myradio24.com/51020
-#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-8e7db5894ad62cee" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX Rocks - Rock Vibes from Ukraine [MP3 128]
+#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-8e7db5894ad62cee" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radiova-name="KEXXXRocks" radiova-aliases="KEXXX Rocks",KEXXX Rocks - Rock Vibes from Ukraine [MP3 128]
 https://myradio24.org/51020
 #EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-kyiv-uk-8172dde043ddc12a" radio-endpoint-id="ep-34f4a9a12dd67103" radio-codec="aac" radio-bitrate="93" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41935.png" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX FM Kiev [AAC 93]
 https://listen6.myradio24.com/82192
-#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-uk-1343bed9d2ad1588" radio-endpoint-id="ep-930ace992bf8b668" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX Rocks [MP3 128]
+#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-uk-1343bed9d2ad1588" radio-endpoint-id="ep-930ace992bf8b668" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radiova-name="KEXXXRocks" radiova-aliases="KEXXX Rocks",KEXXX Rocks [MP3 128]
 https://listen6.myradio24.com/51020
 #EXTINF:-1 tvg-id="st-kharkif-surf-rock-uk-ef9e901caf04e363" radio-endpoint-id="ep-23cace63c4622685" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kharkif Surf Rock [MP3 128]
 https://stream-178.surfernetwork.com/td4yedynbwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0ZDR5ZWR5bmJ3enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImpFZGtsWEpTUXpPT2g0aFZ1eElra0EiLCJpYXQiOjE3OTIyNTY4ODgsImV4cCI6MTc5MjI1Njk0OH0.N8wXWN0za859xS8jKsfOXNtfe-alaB_RZ_OuDM_bP-A
@@ -257,11 +257,11 @@ https://stream-176.surfernetwork.com/ux0ahwd8p98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 https://stream.zeno.fm/ux0ahwd8p98uv
 #EXTINF:-1 tvg-id="st-liberland-fm-uk-040a0608377e86c6" radio-endpoint-id="ep-4404e0b1bcb2af5d" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liberland FM [MP3 128]
 http://s02.radio-tochka.com:4410/stream
-#EXTINF:-1 tvg-id="st-liqui-radio-uk-8141fef968a6d575" radio-endpoint-id="ep-25683fa8be116897" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio [MP3 128]
+#EXTINF:-1 tvg-id="st-liqui-radio-uk-8141fef968a6d575" radio-endpoint-id="ep-25683fa8be116897" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radiova-name="Liqui Radio - Ukraine - Kyiv" radiova-aliases="Liqui Radio",Liqui Radio [MP3 128]
 https://stream-289.surfernetwork.com/ug59eq099yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZzU5ZXEwOTl5enV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InU3YkdGNXZsUWMtN2Y3S0ZQbHBzZGciLCJpYXQiOjE3OTIyNTY4ODYsImV4cCI6MTc5MjI1Njk0Nn0.Gmiwg5pnYz4MNjxxHEzEF_9qA8tRYUqxOq4tg5pgXuA
-#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-fc2b9eb8ad3e68d6" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio - Ukraine - Kyiv [MP3 128]
+#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-fc2b9eb8ad3e68d6" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radiova-name="Liqui Radio - Ukraine - Kyiv" radiova-aliases="Liqui Radio",Liqui Radio - Ukraine - Kyiv [MP3 128]
 https://stream-289.surfernetwork.com/ug59eq099yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZzU5ZXEwOTl5enV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkNic2VGem1jUXZ5dGFkWjFxQ3AyWVEiLCJpYXQiOjE3OTIyNTMwMzYsImV4cCI6MTc5MjI1MzA5Nn0.0VBWbJltuwYT4elLQbzL62AUkRs6bo7sFL6h5UbQPKk
-#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-c7bd9b9426c49e13" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio - Ukraine - Kyiv [MP3 128]
+#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-c7bd9b9426c49e13" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radiova-name="Liqui Radio - Ukraine - Kyiv" radiova-aliases="Liqui Radio",Liqui Radio - Ukraine - Kyiv [MP3 128]
 https://stream.zeno.fm/ug59eq099yzuv
 #EXTINF:-1 tvg-id="st-lisfm-radio-uk-e3b631908d136c62" radio-endpoint-id="ep-18b760a921562e19" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",LisFm radio [MP3 128]
 https://globalic.stream:1970/stream

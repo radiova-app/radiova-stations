@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 1,
+  "mappings": [
+    {
+      "canonicalId": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad",
+      "memberIds": [
+        "st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07",
+        "st-2nurfm-en-490d2581602e5272"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2nurfm"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"2nurfm\""
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 103.7"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same place \"newcastle\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"2NURFM\""
+        },
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2nurfm"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"2nurfm\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"2NURFM\""
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-2tripleo-en-039e38bdf5e6f9d1",
+      "memberIds": [
+        "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f",
+        "st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2ooo"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"2tripleo\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"Radio 2TripleO\""
+        },
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2ooo"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"2tripleo\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"Radio 2TripleO\""
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a",
+      "memberIds": [
+        "st-7-rays-radio-uk-4a57e519967887fb"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity laut:7rays"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"7raysradio\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"Mark Dwane - I Remember You from Tomorrow\" now"
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45",
+      "memberIds": [
+        "st-kexxx-rocks-ukraine-uk-1343bed9d2ad1588"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity host:myradio24.com:/51020"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"kexxxrocks\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"Crystal Gayle - I\" now"
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf",
+      "memberIds": [
+        "st-liqui-radio-uk-8141fef968a6d575"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity host:surfernetwork.com:/ug59eq099yzuv"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"liquiradio\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"Liqui Radio  - Winter Liquid Drum & Bass Mix. Part 1\" now"
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57",
+      "memberIds": [
+        "st-2-triple-b-bellingen-107-3-fm-mp3-en-527dc0f26735ca40"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2bbb"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"2tripleb\""
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 107.3"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same place \"bellingen\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"2BBB\""
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-2bob-radio-104-7fm-en-7d53c430fed79704",
+      "memberIds": [
+        "st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1",
+        "st-2bob-radio-taree-104-7-fm-mp3-en-d10f542dcd2fefad"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2bob"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 104.7"
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"2BOB Radio\""
+        },
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:2bob"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 104.7"
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"2BOB Radio\""
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-bible-radio-network-english-channel-en-981f8b8d2f65962e",
+      "memberIds": [
+        "st-brn-radio-english-channel-en-ed70775a6377cdaf"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity host:brnstream.com:proxy/brnradio1"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"brnradio\""
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same place \"englishchannel\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"God Already Sees - Crown College Traveling Groups 2012\" now"
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-4rr-fm-charleville-105-7-fm-hd-mp3-en-5e22d5b53ad2346a",
+      "memberIds": [
+        "st-4rr-fm-charleville-105-7-fm-sd-mp3-en-c077588cdf582636"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"4rrfm\""
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 105.7"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same place \"charleville\""
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-fred-film-radio-ch1-english-en-0e7e31a8dd637a2f",
+      "memberIds": [
+        "st-fred-film-radio-ch1-english-en-b3e038fbc7abab5d"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity host:fred.fm:/stream"
+        },
+        {
+          "rule": "evidence-s2",
+          "detail": "same name core \"fredfilmradio\""
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"2026 VENICE PRODUCTION BRIDGE - Savina Neirotti, Head of Programme - Biennale College Blend\" now"
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    }
+  ]
+}

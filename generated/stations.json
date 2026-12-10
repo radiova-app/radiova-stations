@@ -3386,6 +3386,10 @@
     "enabled": true,
     "languageCodes": [
       "en"
+    ],
+    "groupId": "st-2bob-radio-104-7fm-en-7d53c430fed79704",
+    "aliases": [
+      "2BOB Radio - Taree - 104.7 FM"
     ]
   },
   {
@@ -3400,7 +3404,7 @@
     "languageCodes": [
       "en"
     ],
-    "groupId": "st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1"
+    "groupId": "st-2bob-radio-104-7fm-en-7d53c430fed79704"
   },
   {
     "id": "st-2bob-radio-taree-104-7-fm-mp3-en-d10f542dcd2fefad",
@@ -3414,7 +3418,7 @@
     "languageCodes": [
       "en"
     ],
-    "groupId": "st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1"
+    "groupId": "st-2bob-radio-104-7fm-en-7d53c430fed79704"
   },
   {
     "id": "st-2brw-braidwood-fm-en-de59726866f5f9a4",
@@ -3784,7 +3788,10 @@
     "languageCodes": [
       "en"
     ],
-    "groupId": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad"
+    "groupId": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad",
+    "aliases": [
+      "2NURFM"
+    ]
   },
   {
     "id": "st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07",
@@ -3811,7 +3818,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad"
   },
   {
     "id": "st-2nvr-nambucca-valley-radio-nambucca-heads-105-9--4392bfa3cf242615",
@@ -3958,6 +3966,10 @@
     "enabled": true,
     "languageCodes": [
       "en"
+    ],
+    "groupId": "st-2tripleo-en-039e38bdf5e6f9d1",
+    "aliases": [
+      "2TripleO - Sydney - 98.5 FM"
     ]
   },
   {
@@ -3972,7 +3984,7 @@
     "languageCodes": [
       "en"
     ],
-    "groupId": "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f"
+    "groupId": "st-2tripleo-en-039e38bdf5e6f9d1"
   },
   {
     "id": "st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e",
@@ -3986,7 +3998,7 @@
     "languageCodes": [
       "en"
     ],
-    "groupId": "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f"
+    "groupId": "st-2tripleo-en-039e38bdf5e6f9d1"
   },
   {
     "id": "st-2way-fm-port-macquarie-103-9-fm-mp3-en-27437a4c03563ea8",
@@ -4542,7 +4554,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4rr-fm-charleville-105-7-fm-hd-mp3-en-5e22d5b53ad2346a"
   },
   {
     "id": "st-4rr-fm-charleville-105-7-fm-sd-mp3-en-c077588cdf582636",
@@ -4555,7 +4568,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4rr-fm-charleville-105-7-fm-hd-mp3-en-5e22d5b53ad2346a"
   },
   {
     "id": "st-4tunesfm-en-bc3ff1f9d2f3e648",
@@ -4739,6 +4753,10 @@
     "enabled": true,
     "languageCodes": [
       "uk"
+    ],
+    "groupId": "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a",
+    "aliases": [
+      "7 Rays Radio"
     ]
   },
   {
@@ -4752,7 +4770,8 @@
     "enabled": true,
     "languageCodes": [
       "uk"
-    ]
+    ],
+    "groupId": "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a"
   },
   {
     "id": "st-70-80-90-italia-d-autore-en-a9348809cc547470",
@@ -7203,7 +7222,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-fred-film-radio-ch1-english-en-0e7e31a8dd637a2f"
   },
   {
     "id": "st-fred-film-radio-ch1-english-en-b3e038fbc7abab5d",
@@ -7216,7 +7236,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-fred-film-radio-ch1-english-en-0e7e31a8dd637a2f"
   },
   {
     "id": "st-fred-film-radio-english-en-ea395f1d07e1f37c",
@@ -7840,6 +7861,10 @@
     "enabled": true,
     "languageCodes": [
       "uk"
+    ],
+    "groupId": "st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45",
+    "aliases": [
+      "KEXXX Rocks"
     ]
   },
   {
@@ -7879,7 +7904,8 @@
     "enabled": true,
     "languageCodes": [
       "uk"
-    ]
+    ],
+    "groupId": "st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45"
   },
   {
     "id": "st-kharkif-surf-rock-uk-ef9e901caf04e363",
@@ -8100,7 +8126,8 @@
     "enabled": true,
     "languageCodes": [
       "uk"
-    ]
+    ],
+    "groupId": "st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf"
   },
   {
     "id": "st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf",
@@ -8113,6 +8140,10 @@
     "enabled": true,
     "languageCodes": [
       "uk"
+    ],
+    "groupId": "st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf",
+    "aliases": [
+      "Liqui Radio"
     ]
   },
   {

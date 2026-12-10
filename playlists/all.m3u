@@ -457,11 +457,11 @@ https://s10.myradiostream.com:10122/
 https://24293.live.streamtheworld.com/SAM02AAC109_SC
 #EXTINF:-1 tvg-id="st-2bbb-bellingen-en-20864877cf08bcca" radio-endpoint-id="ep-208c9fbf79ffa2cc" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2BBB Bellingen [AAC 128]
 https://28793.live.streamtheworld.com/2BBBAAC.aac
-#EXTINF:-1 tvg-id="st-2bob-radio-104-7fm-en-7d53c430fed79704" radio-endpoint-id="ep-58365687654749c3" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2BOB Radio 104.7FM [MP3 128]
+#EXTINF:-1 tvg-id="st-2bob-radio-104-7fm-en-7d53c430fed79704" radio-endpoint-id="ep-58365687654749c3" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2bob-radio-104-7fm-en-7d53c430fed79704" radiova-name="2BOB Radio 104.7FM" radiova-aliases="2BOB Radio - Taree - 104.7 FM",2BOB Radio 104.7FM [MP3 128]
 https://14533.live.streamtheworld.com/2BOB.mp3
-#EXTINF:-1 tvg-id="st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1" radio-endpoint-id="ep-b39d12678dd8c239" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1" radiova-name="2BOB Radio - Taree - 104.7 FM",2BOB Radio - Taree - 104.7 FM [AAC 128]
+#EXTINF:-1 tvg-id="st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1" radio-endpoint-id="ep-b39d12678dd8c239" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2bob-radio-104-7fm-en-7d53c430fed79704" radiova-name="2BOB Radio 104.7FM" radiova-aliases="2BOB Radio - Taree - 104.7 FM",2BOB Radio - Taree - 104.7 FM [AAC 128]
 https://23203.live.streamtheworld.com/2BOBAAC.aac
-#EXTINF:-1 tvg-id="st-2bob-radio-taree-104-7-fm-mp3-en-d10f542dcd2fefad" radio-endpoint-id="ep-56033106426cdaeb" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2bob-radio-taree-104-7-fm-aac-en-e531593b5a4039d1" radiova-name="2BOB Radio - Taree - 104.7 FM",2BOB Radio - Taree - 104.7 FM [MP3 128]
+#EXTINF:-1 tvg-id="st-2bob-radio-taree-104-7-fm-mp3-en-d10f542dcd2fefad" radio-endpoint-id="ep-56033106426cdaeb" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2bob-radio-104-7fm-en-7d53c430fed79704" radiova-name="2BOB Radio 104.7FM" radiova-aliases="2BOB Radio - Taree - 104.7 FM",2BOB Radio - Taree - 104.7 FM [MP3 128]
 https://23093.live.streamtheworld.com/2BOB.mp3
 #EXTINF:-1 tvg-id="st-2brw-braidwood-fm-en-de59726866f5f9a4" radio-endpoint-id="ep-89eeef1cd5c7b1a7" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2BRW Braidwood FM [AAC 128]
 https://audio-edge-5bkfj.fra.h.radiomast.io/ba864be6-11d1-4e13-aa74-f8e8781f64f6
@@ -513,11 +513,11 @@ https://23163.live.streamtheworld.com/2MIA.mp3
 https://16643.live.streamtheworld.com/MUS_2NMAAC.aac
 #EXTINF:-1 tvg-id="st-2nm-muswellbrook-981-am-mp3-en-681eb7bc68ef845d" radio-endpoint-id="ep-04e6818271748640" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2nm-muswellbrook-981-am-aac-en-25961dc5188a29f5" radiova-name="2NM - Muswellbrook - 981 AM",2NM - Muswellbrook - 981 AM [MP3 128]
 https://18193.live.streamtheworld.com/MUS_2NM.mp3
-#EXTINF:-1 tvg-id="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radio-endpoint-id="ep-0b86c3de46b71954" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radiova-name="2NUR FM - Newcastle - 103.7 FM",2NUR FM - Newcastle - 103.7 FM [AAC 128]
+#EXTINF:-1 tvg-id="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radio-endpoint-id="ep-0b86c3de46b71954" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radiova-name="2NUR FM - Newcastle - 103.7 FM" radiova-aliases="2NURFM",2NUR FM - Newcastle - 103.7 FM [AAC 128]
 https://23163.live.streamtheworld.com/2NURFMAAC.aac
-#EXTINF:-1 tvg-id="st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07" radio-endpoint-id="ep-b93ad8c319e33e7f" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radiova-name="2NUR FM - Newcastle - 103.7 FM",2NUR FM - Newcastle - 103.7 FM [MP3 128]
+#EXTINF:-1 tvg-id="st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07" radio-endpoint-id="ep-b93ad8c319e33e7f" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radiova-name="2NUR FM - Newcastle - 103.7 FM" radiova-aliases="2NURFM",2NUR FM - Newcastle - 103.7 FM [MP3 128]
 https://23153.live.streamtheworld.com/2NURFM.mp3
-#EXTINF:-1 tvg-id="st-2nurfm-en-490d2581602e5272" radio-endpoint-id="ep-4e155de4e2807fa2" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2NURFM [MP3 128]
+#EXTINF:-1 tvg-id="st-2nurfm-en-490d2581602e5272" radio-endpoint-id="ep-4e155de4e2807fa2" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad" radiova-name="2NUR FM - Newcastle - 103.7 FM" radiova-aliases="2NURFM",2NURFM [MP3 128]
 https://28793.live.streamtheworld.com/2NURFM.mp3
 #EXTINF:-1 tvg-id="st-2nvr-nambucca-valley-radio-nambucca-heads-105-9--4392bfa3cf242615" radio-endpoint-id="ep-d1cdaa0752cd3a6d" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2NVR - Nambucca Valley Radio - Nambucca Heads - 105.9 FM [MP3 128]
 https://s14.myradiostream.com:19092/listen.mp3?nocache=1792265294
@@ -537,11 +537,11 @@ https://18193.live.streamtheworld.com/NOW_2ST.mp3
 https://18193.live.streamtheworld.com/BOW_2ST.mp3
 #EXTINF:-1 tvg-id="st-2st-southern-highlands-91-7-fm-aac-en-702ff12dc841526a" radio-endpoint-id="ep-2bca2eb26862b1c3" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",2ST - Southern Highlands - 91.7 FM [AAC 64]
 https://18193.live.streamtheworld.com/BOW_2STAAC.aac
-#EXTINF:-1 tvg-id="st-2tripleo-en-039e38bdf5e6f9d1" radio-endpoint-id="ep-d0f9ac16642e1a90" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2TripleO [AAC 128]
+#EXTINF:-1 tvg-id="st-2tripleo-en-039e38bdf5e6f9d1" radio-endpoint-id="ep-d0f9ac16642e1a90" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2tripleo-en-039e38bdf5e6f9d1" radiova-name="2TripleO" radiova-aliases="2TripleO - Sydney - 98.5 FM",2TripleO [AAC 128]
 https://23203.live.streamtheworld.com/2OOOAAC.aac
-#EXTINF:-1 tvg-id="st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f" radio-endpoint-id="ep-ff536d27b08fc5c1" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f" radiova-name="2TripleO - Sydney - 98.5 FM",2TripleO - Sydney - 98.5 FM [AAC 128]
+#EXTINF:-1 tvg-id="st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f" radio-endpoint-id="ep-ff536d27b08fc5c1" radio-codec="aac" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2tripleo-en-039e38bdf5e6f9d1" radiova-name="2TripleO" radiova-aliases="2TripleO - Sydney - 98.5 FM",2TripleO - Sydney - 98.5 FM [AAC 128]
 https://28853.live.streamtheworld.com/2OOOAAC.aac
-#EXTINF:-1 tvg-id="st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e" radio-endpoint-id="ep-ac25e3a816d7df84" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f" radiova-name="2TripleO - Sydney - 98.5 FM",2TripleO - Sydney - 98.5 FM [MP3 128]
+#EXTINF:-1 tvg-id="st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e" radio-endpoint-id="ep-ac25e3a816d7df84" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-2tripleo-en-039e38bdf5e6f9d1" radiova-name="2TripleO" radiova-aliases="2TripleO - Sydney - 98.5 FM",2TripleO - Sydney - 98.5 FM [MP3 128]
 https://23093.live.streamtheworld.com/2OOO.mp3
 #EXTINF:-1 tvg-id="st-2way-fm-port-macquarie-103-9-fm-mp3-en-27437a4c03563ea8" radio-endpoint-id="ep-d0968dafd64fe4d2" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",2WAY FM - Port Macquarie - 103.9 FM [MP3 128]
 https://s34.myradiostream.com:12612/
@@ -627,9 +627,9 @@ https://17633.live.streamtheworld.com/ROC_4RO.mp3
 https://audio-edge-vqwx4.yyz.g.radiomast.io/2416c895-f32d-4faa-90a6-b2cf9212488d
 #EXTINF:-1 tvg-id="st-4rr-charleville-105-7-fm-transmission-mp3-en-b4d43cb41b3bf11f" radio-endpoint-id="ep-0feeb1db2df8f417" radio-codec="mp3" radio-bitrate="256" group-title="en" tvg-country="AU" tvg-language="en",4RR - Charleville - 105.7 FM (Transmission) [MP3 256]
 https://azure.bullantcomm.com:8030/Transmission
-#EXTINF:-1 tvg-id="st-4rr-fm-charleville-105-7-fm-hd-mp3-en-5e22d5b53ad2346a" radio-endpoint-id="ep-adc5a367125a8032" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4RR FM - Charleville - 105.7 FM [MP3 128]
+#EXTINF:-1 tvg-id="st-4rr-fm-charleville-105-7-fm-hd-mp3-en-5e22d5b53ad2346a" radio-endpoint-id="ep-adc5a367125a8032" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4rr-fm-charleville-105-7-fm-hd-mp3-en-5e22d5b53ad2346a" radiova-name="4RR FM - Charleville - 105.7 FM",4RR FM - Charleville - 105.7 FM [MP3 128]
 https://azure.bullantcomm.com:8030/HD
-#EXTINF:-1 tvg-id="st-4rr-fm-charleville-105-7-fm-sd-mp3-en-c077588cdf582636" radio-endpoint-id="ep-b142f0b257630094" radio-codec="mp3" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",4RR FM - Charleville - 105.7 FM [MP3 64]
+#EXTINF:-1 tvg-id="st-4rr-fm-charleville-105-7-fm-sd-mp3-en-c077588cdf582636" radio-endpoint-id="ep-b142f0b257630094" radio-codec="mp3" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4rr-fm-charleville-105-7-fm-hd-mp3-en-5e22d5b53ad2346a" radiova-name="4RR FM - Charleville - 105.7 FM",4RR FM - Charleville - 105.7 FM [MP3 64]
 https://azure.bullantcomm.com:8030/SD
 #EXTINF:-1 tvg-id="st-4tunesfm-en-bc3ff1f9d2f3e648" radio-endpoint-id="ep-58fdbf805f4c9eb8" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en",4TunesFM [MP3 128]
 https://c30.radioboss.fm:18274/stream
@@ -663,9 +663,9 @@ https://corus.leanstream.co/CHEDAM-MP3
 https://live.leanstream.co/CHEDAM?type=.mp3
 #EXTINF:-1 tvg-id="st-680-cjob-listen-live-uk-fcfdfc6aa50e30c9" radio-endpoint-id="ep-bab12169b7cfbb25" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",680 CJOB Listen live [MP3 128]
 https://corus.leanstream.co/CJOBAM-MP3
-#EXTINF:-1 tvg-id="st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a" radio-endpoint-id="ep-5814f403e256f599" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",7 Rays Radio Listen live [MP3 128]
+#EXTINF:-1 tvg-id="st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a" radio-endpoint-id="ep-5814f403e256f599" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a" radiova-name="7 Rays Radio Listen live" radiova-aliases="7 Rays Radio",7 Rays Radio Listen live [MP3 128]
 https://7rays.stream.laut.fm/7rays?t302=2026-10-27_01-04-01&ref=radiode&uuid=0147e63b-b7c6-1700-f135-65477e5d999e
-#EXTINF:-1 tvg-id="st-7-rays-radio-uk-4a57e519967887fb" radio-endpoint-id="ep-146183a15a986899" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",7 Rays Radio [MP3 128]
+#EXTINF:-1 tvg-id="st-7-rays-radio-uk-4a57e519967887fb" radio-endpoint-id="ep-146183a15a986899" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a" radiova-name="7 Rays Radio Listen live" radiova-aliases="7 Rays Radio",7 Rays Radio [MP3 128]
 https://7rays.stream.laut.fm/7rays
 #EXTINF:-1 tvg-id="st-70-80-90-italia-d-autore-en-a9348809cc547470" radio-endpoint-id="ep-002fc7e9ffc366b8" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="CA" tvg-language="en",70 80 90 ITALIA D'AUTORE [MP3 128]
 https://maggie.torontocast.com:2020/stream/708090italiadautore
@@ -1075,9 +1075,9 @@ https://radio.ukr.radio/tysafm-aacplus
 https://radio.perec.fm/radio-stilnoe
 #EXTINF:-1 tvg-id="st-fred-english-united-kingdom-london-en-ba4c923f7977dce6" radio-endpoint-id="ep-186d728dac008f96" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en",FRED English - United Kingdom - London [MP3 128]
 https://s10.webradio-hosting.com/proxy/fredradioen/stream/;
-#EXTINF:-1 tvg-id="st-fred-film-radio-ch1-english-en-0e7e31a8dd637a2f" radio-endpoint-id="ep-5700f882b1b9f623" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-language="en",FRED FILM RADIO [MP3 128]
+#EXTINF:-1 tvg-id="st-fred-film-radio-ch1-english-en-0e7e31a8dd637a2f" radio-endpoint-id="ep-5700f882b1b9f623" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-language="en" radiova-group="st-fred-film-radio-ch1-english-en-0e7e31a8dd637a2f" radiova-name="FRED FILM RADIO",FRED FILM RADIO [MP3 128]
 http://stream.fred.fm:8094/stream/
-#EXTINF:-1 tvg-id="st-fred-film-radio-ch1-english-en-b3e038fbc7abab5d" radio-endpoint-id="ep-f8c98d536acafb32" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en",Fred Film Radio [MP3 128]
+#EXTINF:-1 tvg-id="st-fred-film-radio-ch1-english-en-b3e038fbc7abab5d" radio-endpoint-id="ep-f8c98d536acafb32" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-group="st-fred-film-radio-ch1-english-en-0e7e31a8dd637a2f" radiova-name="FRED FILM RADIO",Fred Film Radio [MP3 128]
 http://stream.fred.fm:8094/stream
 #EXTINF:-1 tvg-id="st-fred-film-radio-english-en-ea395f1d07e1f37c" radio-endpoint-id="ep-fe9c77647f482b53" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en",FRED FILM RADIO English [MP3 128]
 https://s10.webradio-hosting.com/proxy/fredradioen/stream
@@ -1201,13 +1201,13 @@ https://listen6.myradio24.com/78387
 https://listen1.myradio24.com/78387
 #EXTINF:-1 tvg-id="st-kexxx-lite-relaxing-tunes-from-ukraine-uk-01a3518f7e57c102" radio-endpoint-id="ep-5b40b68edeabbad5" radio-codec="aac" radio-bitrate="84" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX lite - Relaxing Tunes from Ukraine [AAC 84]
 https://myradio24.org/78387
-#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-f9aa2c455d11e753" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXXRocks [MP3 128]
+#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-f9aa2c455d11e753" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radiova-name="KEXXXRocks" radiova-aliases="KEXXX Rocks",KEXXXRocks [MP3 128]
 https://listen1.myradio24.com/51020
-#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-8e7db5894ad62cee" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX Rocks - Rock Vibes from Ukraine [MP3 128]
+#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-8e7db5894ad62cee" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radiova-name="KEXXXRocks" radiova-aliases="KEXXX Rocks",KEXXX Rocks - Rock Vibes from Ukraine [MP3 128]
 https://myradio24.org/51020
 #EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-kyiv-uk-8172dde043ddc12a" radio-endpoint-id="ep-34f4a9a12dd67103" radio-codec="aac" radio-bitrate="93" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41935.png" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX FM Kiev [AAC 93]
 https://listen6.myradio24.com/82192
-#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-uk-1343bed9d2ad1588" radio-endpoint-id="ep-930ace992bf8b668" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX Rocks [MP3 128]
+#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-uk-1343bed9d2ad1588" radio-endpoint-id="ep-930ace992bf8b668" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radiova-name="KEXXXRocks" radiova-aliases="KEXXX Rocks",KEXXX Rocks [MP3 128]
 https://listen6.myradio24.com/51020
 #EXTINF:-1 tvg-id="st-kharkif-surf-rock-uk-ef9e901caf04e363" radio-endpoint-id="ep-23cace63c4622685" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kharkif Surf Rock [MP3 128]
 https://stream-178.surfernetwork.com/td4yedynbwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0ZDR5ZWR5bmJ3enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImpFZGtsWEpTUXpPT2g0aFZ1eElra0EiLCJpYXQiOjE3OTIyNTY4ODgsImV4cCI6MTc5MjI1Njk0OH0.N8wXWN0za859xS8jKsfOXNtfe-alaB_RZ_OuDM_bP-A
@@ -1269,11 +1269,11 @@ https://stream-284.surfernetwork.com/fd2gpd28ma0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 https://stream.zeno.fm/fd2gpd28ma0uv
 #EXTINF:-1 tvg-id="st-liberland-fm-uk-040a0608377e86c6" radio-endpoint-id="ep-4404e0b1bcb2af5d" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liberland FM [MP3 128]
 http://s02.radio-tochka.com:4410/stream
-#EXTINF:-1 tvg-id="st-liqui-radio-uk-8141fef968a6d575" radio-endpoint-id="ep-25683fa8be116897" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio [MP3 128]
+#EXTINF:-1 tvg-id="st-liqui-radio-uk-8141fef968a6d575" radio-endpoint-id="ep-25683fa8be116897" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radiova-name="Liqui Radio - Ukraine - Kyiv" radiova-aliases="Liqui Radio",Liqui Radio [MP3 128]
 https://stream-289.surfernetwork.com/ug59eq099yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZzU5ZXEwOTl5enV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InU3YkdGNXZsUWMtN2Y3S0ZQbHBzZGciLCJpYXQiOjE3OTIyNTY4ODYsImV4cCI6MTc5MjI1Njk0Nn0.Gmiwg5pnYz4MNjxxHEzEF_9qA8tRYUqxOq4tg5pgXuA
-#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-fc2b9eb8ad3e68d6" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio - Ukraine - Kyiv [MP3 128]
+#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-fc2b9eb8ad3e68d6" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radiova-name="Liqui Radio - Ukraine - Kyiv" radiova-aliases="Liqui Radio",Liqui Radio - Ukraine - Kyiv [MP3 128]
 https://stream-289.surfernetwork.com/ug59eq099yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZzU5ZXEwOTl5enV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkNic2VGem1jUXZ5dGFkWjFxQ3AyWVEiLCJpYXQiOjE3OTIyNTMwMzYsImV4cCI6MTc5MjI1MzA5Nn0.0VBWbJltuwYT4elLQbzL62AUkRs6bo7sFL6h5UbQPKk
-#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-c7bd9b9426c49e13" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio - Ukraine - Kyiv [MP3 128]
+#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-c7bd9b9426c49e13" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-group="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radiova-name="Liqui Radio - Ukraine - Kyiv" radiova-aliases="Liqui Radio",Liqui Radio - Ukraine - Kyiv [MP3 128]
 https://stream.zeno.fm/ug59eq099yzuv
 #EXTINF:-1 tvg-id="st-lisfm-radio-uk-e3b631908d136c62" radio-endpoint-id="ep-18b760a921562e19" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",LisFm radio [MP3 128]
 https://globalic.stream:1970/stream
