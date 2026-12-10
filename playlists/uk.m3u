@@ -1,487 +1,697 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="st-1-fm-amsterdam-trance-uk-569304880ba5d086" radio-endpoint-id="ep-ee2825b4eb3defb2" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",1.FM - Amsterdam Trance [MP3 256]
 https://strm112.1.fm/atr_mobile_mp3
+#EXTINF:-1 tvg-id="st-1-uk-b88f4ca8ce99f1d7" radio-endpoint-id="ep-c72d50c471486c67" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",1] Авторадіо [MP3 128]
+https://cast.mediaonline.net.ua/avtoradio
 #EXTINF:-1 tvg-id="st-100-1-uk-a25541549d9cd732" radio-endpoint-id="ep-dd438fcfc440ca5c" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радио Крым 100.1 [MP3 128]
 https://streaming.brol.tech/rtfmlounge
-#EXTINF:-1 tvg-id="st-107-3-ukraine-dnipro-uk-1b9c7a434e4a3f34" radio-endpoint-id="ep-c3c69cc3a4436dbc" group-title="uk" tvg-country="UA" tvg-language="uk",Информатор ФМRock! -
+#EXTINF:-1 tvg-id="st-1000-hits-80s-uk-515c3cf2041e0837" radio-endpoint-id="ep-81b38f780816da68" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",1000 HITS 80s [MP3 128]
+https://c2.auracast.net:8048/stream
+#EXTINF:-1 tvg-id="st-107-3-ukraine-dnipro-uk-1b9c7a434e4a3f34" radio-endpoint-id="ep-c3c69cc3a4436dbc" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Информатор ФМRock! [MP3 128]
 https://main.inf.fm:8101/;
-#EXTINF:-1 tvg-id="st-109fm-uk-60fbb42fbb84c339" radio-endpoint-id="ep-d32afa496565b0b8" group-title="uk" tvg-country="UA" tvg-language="uk",109FM
+#EXTINF:-1 tvg-id="st-109fm-uk-60fbb42fbb84c339" radio-endpoint-id="ep-d32afa496565b0b8" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",109FM [MP3 320]
 https://solid48.streamupsolutions.com/proxy/cfujtbgw/109fm
-#EXTINF:-1 tvg-id="st-20ft-radio-ukraine-kyiv-uk-711da3dc01ec1684" radio-endpoint-id="ep-d921ecd58c2cae1d" group-title="uk" tvg-country="UA" tvg-language="uk",С4 (Blysk) FM
+#EXTINF:-1 tvg-id="st-2000s-online-radio-website-uk-9b047d022d063471" radio-endpoint-id="ep-9a57df31b2bb4bfe" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",2000S ONLINE RADIO | WEBSITE [MP3 128]
+https://2000er.stream.laut.fm/2000er
+#EXTINF:-1 tvg-id="st-20ft-radio-ukraine-kyiv-uk-711da3dc01ec1684" radio-endpoint-id="ep-d921ecd58c2cae1d" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",С4 (Blysk) FM [MP3 320]
 https://20ft-radio.radiocult.fm/stream
 #EXTINF:-1 tvg-id="st-32-uk-75c555ff956336ac" radio-endpoint-id="ep-1b377830ec2f3944" radio-codec="mp3" radio-bitrate="96" group-title="uk" tvg-country="UA" tvg-language="uk",Львівська хвиля (32 кбіт/с) [MP3 96]
 http://onair.lviv.fm:8000/lviv32.fm
-#EXTINF:-1 tvg-id="st-48-uk-10744ef2c8892d99" radio-endpoint-id="ep-7e676a0f7285357e" radio-codec="aac" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Культура. (48 кбіт/с) [AAC]
+#EXTINF:-1 tvg-id="st-48-uk-10744ef2c8892d99" radio-endpoint-id="ep-7e676a0f7285357e" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Культура. (48 кбіт/с) [AAC 48]
 http://radio.ukr.radio:8000/ur3-aacplus-l
-#EXTINF:-1 tvg-id="st-48-uk-29fdeaf9957f0aa4" radio-endpoint-id="ep-b1be45c2540c23ba" radio-codec="aac" group-title="uk" tvg-country="UA" tvg-language="uk",Всесвітня служба радіомовлення України. (48кбіт/с) [AAC]
+#EXTINF:-1 tvg-id="st-48-uk-29fdeaf9957f0aa4" radio-endpoint-id="ep-b1be45c2540c23ba" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Всесвітня служба радіомовлення України. (48кбіт/с) [AAC 48]
 http://radio.ukr.radio:8000/rui-aacplus-l
 #EXTINF:-1 tvg-id="st-680-cjob-listen-live-uk-fcfdfc6aa50e30c9" radio-endpoint-id="ep-bab12169b7cfbb25" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",680 CJOB Listen live [MP3 128]
 https://corus.leanstream.co/CJOBAM-MP3
+#EXTINF:-1 tvg-id="st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a" radio-endpoint-id="ep-5814f403e256f599" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",7 Rays Radio Listen live [MP3 128]
+https://7rays.stream.laut.fm/7rays?t302=2026-10-27_01-04-01&ref=radiode&uuid=0147e63b-b7c6-1700-f135-65477e5d999e
 #EXTINF:-1 tvg-id="st-7-rays-radio-uk-4a57e519967887fb" radio-endpoint-id="ep-146183a15a986899" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",7 Rays Radio [MP3 128]
 https://7rays.stream.laut.fm/7rays
-#EXTINF:-1 tvg-id="st-98-fm-uk-033165d2b60f01df" radio-endpoint-id="ep-04394bd2ef3f818b" group-title="uk" tvg-country="UA" tvg-language="uk",РАДІО КИЇВ – 98 FM
+#EXTINF:-1 tvg-id="st-7-rays-radio-uk-4a57e519967887fb" radio-endpoint-id="ep-d3c1176533498f1f" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radio.streamitter.com/images/logos/AEERMY.png" group-title="uk" tvg-country="UA" tvg-language="uk",7 Rays Radio [MP3 128]
+https://7rays.stream.laut.fm/7rays?t302=2026-10-27_01-11-46&uuid=010e0ea2-454d-f5f1-e7dd-132e91dec496
+#EXTINF:-1 tvg-id="st-98-fm-uk-033165d2b60f01df" radio-endpoint-id="ep-04394bd2ef3f818b" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",РАДІО КИЇВ – 98 FM [MP3 128]
 https://cdn.vsnw.net:8943/kyiv_fm_128k
 #EXTINF:-1 tvg-id="st-abdulbasit-abdulsamad-uk-208a97fecda6132f" radio-endpoint-id="ep-1fb10856001647bc" radio-codec="mp3" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",. Abdulbasit Abdulsamad [MP3 64]
 https://radio.mp3islam.com/listen/abdulbasit/radio.mp3
+#EXTINF:-1 tvg-id="st-agriculture-online-radio-eric-jones-uk-accc03b80be92e18" radio-endpoint-id="ep-9f7c0faa8d03fee4" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",AGRICULTURE ONLINE RADIO | ERIC JONES [MP3 128]
+https://radio-lakeside.stream.laut.fm/radio-lakeside
+#EXTINF:-1 tvg-id="st-alt-rock-metal-radioband-listen-live-uk-d2adbfaff9eb8610" radio-endpoint-id="ep-50a74f267a1ed0f0" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Alt Rock Metal-Radioband Listen live [MP3 128]
+https://altrockmetal-radioband.stream.laut.fm/altrockmetal-radioband?t302=2026-10-27_01-04-01&ref=radiode&uuid=1d317c3a-1399-4116-7404-2b61738b307f
+#EXTINF:-1 tvg-id="st-alt-rock-metal-radiogirls-listen-live-uk-18195782fa3280bf" radio-endpoint-id="ep-14ba41374442f213" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Alt Rock Metal-Radiogirls Listen live [MP3 128]
+https://altrockmetal-radiogirls.stream.laut.fm/altrockmetal-radiogirls?t302=2026-10-27_01-04-01&ref=radiode&uuid=3b9fdf5f-5bdb-01b9-bd60-a229edd29bd3
 #EXTINF:-1 tvg-id="st-antenna-web-kyiv-uk-756554fc69591924" radio-endpoint-id="ep-a276092cbb5f6c1e" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Antenna Web Kyiv [MP3 320]
 https://italiavera.radioca.st/stream
 #EXTINF:-1 tvg-id="st-antenna-web-odessa-radio-uk-2e85581dc5c6ad11" radio-endpoint-id="ep-3f711f28b2e752b4" radio-codec="mp3" radio-bitrate="320" tvg-logo="https://radiospinner.com/media/logos/180/49186/logo_NLcPmhDEKJ.png" group-title="uk" tvg-country="UA" tvg-language="uk",Antenna Web Odessa Radio [MP3 320]
 https://halo.streamerr.co/listen/italiavera/stream.mp3
+#EXTINF:-1 tvg-id="st-antenne-h-ckeswagen-listen-live-uk-c37ff17914ee4ee7" radio-endpoint-id="ep-9ad09e51080bd622" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Antenne Hückeswagen Listen live [MP3 128]
+https://antenne-hueckeswagen.stream.laut.fm/antenne-hueckeswagen?uuid=854bab1f-423a-024c-439a-b508da167fad&t302=2026-10-27_01-04-06
 #EXTINF:-1 tvg-id="st-ax-radio-uk-71384e25183ceb5d" radio-endpoint-id="ep-a148fe3f5815bb91" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Ax Radio! [MP3]
 https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=8880&type=s2&mount=1
+#EXTINF:-1 tvg-id="st-ax-radio-uk-71384e25183ceb5d" radio-endpoint-id="ep-2be7535421f009d8" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Ax Radio! [MP3]
+https://fpsnew2.listen2myradio.com:2199/listen.php?ip=212.84.160.3&port=9542&type=s2&mount=1
+#EXTINF:-1 tvg-id="st-background-uk-1942f68a17993bbc" radio-endpoint-id="ep-10f494ad0addcc61" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Background [MP3 128]
+https://listen4.myradio24.com/84802
+#EXTINF:-1 tvg-id="st-blues-rock-radio-uk-2b81e171301e960e" radio-endpoint-id="ep-9c8c5ddd77b044e8" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Blues & Rock Radio [MP3 128]
+https://bluesrock.stream.laut.fm/bluesrock?t302=2026-10-26_17-32-38&uuid=fbec988f-53d1-4f30-d4a3-1dfcb805caf6
 #EXTINF:-1 tvg-id="st-blues-rock-radio-uk-2b81e171301e960e" radio-endpoint-id="ep-57dac9dd0d47920a" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Blues & Rock Radio [MP3 128]
 https://bluesrock.stream.laut.fm/bluesrock?uuid=78aaf302-68e4-6537-c94b-d380aa381016&t302=2026-10-17_18-12-57
-#EXTINF:-1 tvg-id="st-c4-uk-9d02027ddea3ed40" radio-endpoint-id="ep-f2ef2a2d3109ad75" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо C4
+#EXTINF:-1 tvg-id="st-c4-uk-9d02027ddea3ed40" radio-endpoint-id="ep-f2ef2a2d3109ad75" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо C4 [MP3 320]
 https://radio.c4.com.ua:8443/320
+#EXTINF:-1 tvg-id="st-chill-and-relax-uk-e9fe806d9b394ba6" radio-endpoint-id="ep-e2b658fa9e1cabf8" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Люкс ФМ – Chill and Relax [AAC 128]
+https://lux.radio.tvstitch.com/chill-sd
+#EXTINF:-1 tvg-id="st-christian-live-uk-90bfb51e48f027c4" radio-endpoint-id="ep-1130653fadd405ee" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiostationslive.com/uploads/2024/01/87867.v3.png" group-title="uk" tvg-country="UA" tvg-language="uk",Christian Live [MP3 128]
+http://strsrv.mirvokrugnas.in.ua:8017/live
 #EXTINF:-1 tvg-id="st-christian-live-uk-90bfb51e48f027c4" radio-endpoint-id="ep-098d14c76eedaf39" radio-codec="aac" radio-bitrate="56" group-title="uk" tvg-country="UA" tvg-language="uk",Christian Live [AAC 56]
 https://pcr.streamguys1.com/pcrnational-96k.aac
 #EXTINF:-1 tvg-id="st-classic-hits-forest-gold-uk-ecc74cc9d32612e4" radio-endpoint-id="ep-ac3e150c9ded6e29" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Classic Hits Forest Gold [AAC 128]
 https://c2.prostream365.com:8000/live
-#EXTINF:-1 tvg-id="st-coma-fm-ukraine-kyiv-uk-4e19c4a9eda435e5" radio-endpoint-id="ep-e9d20f4c5cb9fa35" group-title="uk" tvg-country="UA" tvg-language="uk",Coma FM
+#EXTINF:-1 tvg-id="st-coma-fm-ukraine-kyiv-uk-4e19c4a9eda435e5" radio-endpoint-id="ep-e9d20f4c5cb9fa35" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Coma FM [MP3 128]
 https://stream.radio.co/s4360dbc20/listen
-#EXTINF:-1 tvg-id="st-disco-radio-ukraine-uk-b4250ca6e2e0b9b4" radio-endpoint-id="ep-051d4fd58d9a74ff" group-title="uk" tvg-country="UA" tvg-language="uk",Disco Radio Ukraine
+#EXTINF:-1 tvg-id="st-disco-radio-ukraine-uk-b4250ca6e2e0b9b4" radio-endpoint-id="ep-051d4fd58d9a74ff" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Disco Radio Ukraine [AAC 64]
 https://stream-164.zeno.fm/hvxqsct29x1tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJodnhxc2N0Mjl4MXR2IiwiaG9zdCI6InN0cmVhbS0xNjQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlY4TkRQMGhNUWxTei1aMnYzM0c4YlEiLCJpYXQiOjE3MjY1NTU5ODgsImV4cCI6MTcyNjU1NjA0OH0.xzsoaZegP5romFlRWHAgLXMAipno739pCH-otexrVAY
-#EXTINF:-1 tvg-id="st-disco-radio-ukraine-uk-b4250ca6e2e0b9b4" radio-endpoint-id="ep-02b2aabb7449f6f1" group-title="uk" tvg-country="UA" tvg-language="uk",Disco Radio Ukraine
+#EXTINF:-1 tvg-id="st-disco-radio-ukraine-uk-b4250ca6e2e0b9b4" radio-endpoint-id="ep-02b2aabb7449f6f1" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Disco Radio Ukraine [AAC 64]
 https://stream-283.surfernetwork.com/hvxqsct29x1tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJodnhxc2N0Mjl4MXR2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InZ6U0xyQjhLUVI2Y3ZlODQyRVFiVUEiLCJpYXQiOjE3OTI2NTIzOTEsImV4cCI6MTc5MjY1MjQ1MX0.iDTNuqn31UARbgJISOVvhgncJ-DR7KtAn47gHLFxxi0
-#EXTINF:-1 tvg-id="st-djfm-dance-uk-7d09999b32f649c2" radio-endpoint-id="ep-179c596a531e6941" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",DJFM DANCE [MP3]
+#EXTINF:-1 tvg-id="st-dj-makellos-uk-486dbf0805b6eed5" radio-endpoint-id="ep-cede3f528b9790c3" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",DJ Makellos [MP3 128]
+https://air.radiolla.com/equalyza.128k.mp3
+#EXTINF:-1 tvg-id="st-dj-makellos-uk-486dbf0805b6eed5" radio-endpoint-id="ep-d1fb820d7df45557" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Dj Makellos [MP3]
+https://fps6.listen2myradio.com:2199/listen.php?ip=78.129.237.53&ampport=10727
+#EXTINF:-1 tvg-id="st-djfm-dance-uk-7d09999b32f649c2" radio-endpoint-id="ep-179c596a531e6941" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",DJFM DANCE [MP3 256]
 https://cast.brg.ua/djfmdance_main_public_mp3_hq
+#EXTINF:-1 tvg-id="st-dogfm-uk-a05f61c3bf48c0ec" radio-endpoint-id="ep-6824eecebb5ab4e8" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",DogFM [MP3 128]
+https://azurahosting.xtvmedia.pp.ua/listen/dogfm/DogFM.mp3
 #EXTINF:-1 tvg-id="st-dreams-uk-bb9f967dab11d308" radio-endpoint-id="ep-6d8819070082321e" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiostationslive.com/uploads/2024/01/131784.v1.png" group-title="uk" tvg-country="UA" tvg-language="uk",Dreams [MP3 128]
 https://listen2.myradio24.com/dreams
-#EXTINF:-1 tvg-id="st-europa-plus-ukraine-uk-d7f83a56f1c80970" radio-endpoint-id="ep-e23e3cf92b47d6f5" group-title="uk" tvg-country="UA" tvg-language="uk",Europa Plus Ukraine
+#EXTINF:-1 tvg-id="st-dreams-uk-bb9f967dab11d308" radio-endpoint-id="ep-18ecbe9172e4b5cb" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiostationslive.com/uploads/2024/01/131784.v1.png" group-title="uk" tvg-country="UA" tvg-language="uk",Dreams [MP3 128]
+https://myradio24.org/dreams
+#EXTINF:-1 tvg-id="st-eqve-radio-uk-13b5542f240496d8" radio-endpoint-id="ep-2458272766e2338b" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",EQVE Radio [MP3 128]
+https://listen1.myradio24.com/nazarik
+#EXTINF:-1 tvg-id="st-eurobeat-fm-listen-live-uk-0aef0b91c609ce25" radio-endpoint-id="ep-85dccfa20b91ca3e" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Eurobeat FM Listen live [MP3 128]
+https://eurobeat.stream.laut.fm/eurobeat?t302=2026-10-27_01-04-05&uuid=01026244-f57b-2333-c08d-749153c375b4
+#EXTINF:-1 tvg-id="st-europa-plus-ukraine-uk-d7f83a56f1c80970" radio-endpoint-id="ep-e23e3cf92b47d6f5" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Europa Plus Ukraine [MP3 192]
 https://s5.radioforge.com:7908/live
-#EXTINF:-1 tvg-id="st-fm-87-5-ukraine-dnipro-uk-6859059ff110a169" radio-endpoint-id="ep-cbc27aa38c347cbd" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Днепр FM 87.5 Украинское радио - Ukraine - Dnipro [MP3]
+#EXTINF:-1 tvg-id="st-exclusively-jonas-brothers-listen-live-uk-f05f60caf0e04771" radio-endpoint-id="ep-c35603c9e94625ad" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Exclusively Jonas Brothers Listen live [MP3 128]
+https://streaming.exclusive.radio/er/jonasbrothers/icecast.audio
+#EXTINF:-1 tvg-id="st-exclusively-prince-listen-live-uk-1a15c2ab656c1dc3" radio-endpoint-id="ep-cce5b042fcaffba9" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Exclusively Prince Listen live [MP3 128]
+https://streaming.exclusive.radio/er/prince/icecast.audio
+#EXTINF:-1 tvg-id="st-fm-100-0-uk-88f417562a946bbe" radio-endpoint-id="ep-4cceb914aaf3dce4" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Країна FM 100.0 [MP3 128]
+https://main.inf.fm:8101/;?type=http
+#EXTINF:-1 tvg-id="st-fm-104-8-fm-uk-0e502ec999e925e2" radio-endpoint-id="ep-2c6964c216a90d4e" radio-codec="aac" radio-bitrate="240" group-title="uk" tvg-country="UA" tvg-language="uk",Фреш FM (Стрий\, 104.8 FM) [AAC 240]
+https://stream.nikopolnews.net/listen/radio_nikopol/high
+#EXTINF:-1 tvg-id="st-fm-87-5-ukraine-dnipro-uk-6859059ff110a169" radio-endpoint-id="ep-cbc27aa38c347cbd" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Днепр FM 87.5 Украинское радио - Ukraine - Dnipro [MP3 128]
 https://radio.ukr.radio/ur1-dp-mp3-m
-#EXTINF:-1 tvg-id="st-fm-95-2-uk-30eb086f76ad3498" radio-endpoint-id="ep-1d2371d44ae5ae7a" group-title="uk" tvg-country="UA" tvg-language="uk",Мелодія FM 95.2
+#EXTINF:-1 tvg-id="st-fm-95-2-uk-30eb086f76ad3498" radio-endpoint-id="ep-1d2371d44ae5ae7a" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Мелодія FM 95.2 [MP3 128]
 https://online.melodiafm.ua/MelodiaFM
-#EXTINF:-1 tvg-id="st-fm-97-6-ukraine-kyiv-uk-1260f86b94eb4332" radio-endpoint-id="ep-7102cf12956d0649" radio-codec="aac" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Культура FM 97.6 - Ukraine - Kyiv [AAC]
+#EXTINF:-1 tvg-id="st-fm-97-6-ukraine-kyiv-uk-1260f86b94eb4332" radio-endpoint-id="ep-7102cf12956d0649" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Культура FM 97.6 - Ukraine - Kyiv [AAC 48]
 https://radio.ukr.radio/ur3-aacplus-l
+#EXTINF:-1 tvg-id="st-fm-disco-uk-72c9beccb03e1236" radio-endpoint-id="ep-1e01068acf0e8f79" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Мелодія FM Disco [MP3 128]
+https://768260.radio.tvstitch.com/radio.mp3?station=melodiadisco&source=aHR0cDovL29ubGluZS5tZWxvZGlhZm0udWEvTWVsb2RpYUZNX0Rpc2Nv
+#EXTINF:-1 tvg-id="st-fm-international-uk-335b50717a361dd1" radio-endpoint-id="ep-d3662d1da5110714" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Мелодія FM International [MP3 128]
+https://768260.radio.tvstitch.com/radio.mp3?station=melodiaint&source=aHR0cDovL29ubGluZS5tZWxvZGlhZm0udWEvTWVsb2RpYUZNX0ludA%3D%3D
 #EXTINF:-1 tvg-id="st-fm-pop-hits-from-ukraine-uk-eeb5b8e5dcd96ce2" radio-endpoint-id="ep-c8045d9b134c61a2" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Радио Море [HLS]
 https://765211.live.tvstitch.com/stream.m3u8?&m=aHR0cHM6Ly9zdHJlYW12aWRlby5sdXhuZXQudWEvbWF4aW11bV9hZHYvbWFzdGVyLm0zdTg=&u=&channel=maximum
-#EXTINF:-1 tvg-id="st-fm-pop-hits-from-ukraine-uk-eeb5b8e5dcd96ce2" radio-endpoint-id="ep-30bf627df03520ab" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Максимум FM - Pop Hits from Ukraine [HLS]
+#EXTINF:-1 tvg-id="st-fm-pop-hits-from-ukraine-uk-eeb5b8e5dcd96ce2" radio-endpoint-id="ep-30bf627df03520ab" radio-codec="hls" tvg-logo="https://radiospinner.com/media/logos/180/49143/logo_30fg8sAuaW.png" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Максимум [HLS]
 https://streamvideo.luxnet.ua/maximum/smil:maximum.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="st-fm-uk-087859e642b74c59" radio-endpoint-id="ep-ae9c96253b084350" group-title="uk" tvg-country="UA" tvg-language="uk",Рекорд FM
+#EXTINF:-1 tvg-id="st-fm-romantic-uk-44744dc994147bab" radio-endpoint-id="ep-5413033c925c1f98" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Мелодія FM Romantic [MP3 128]
+https://768260.radio.tvstitch.com/radio.mp3?station=melodiaromantic&source=aHR0cDovL29ubGluZS5tZWxvZGlhZm0udWEvTWVsb2RpYUZNX1JvbWFudGlj
+#EXTINF:-1 tvg-id="st-fm-uk-087859e642b74c59" radio-endpoint-id="ep-ae9c96253b084350" radio-codec="mp3" radio-bitrate="96" group-title="uk" tvg-country="UA" tvg-language="uk",Рекорд FM [MP3 96]
 https://nrf1.newradio.it:10058/stream
+#EXTINF:-1 tvg-id="st-fm-uk-4ccebe6e981514c2" radio-endpoint-id="ep-ec341c9d32dac765" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",Бліц-FM (Умань) [MP3 256]
+https://stream.nikopolnews.net/listen/radio_nikopol/nikopolnews.mp3
+#EXTINF:-1 tvg-id="st-fm-uk-5147578673f98c47" radio-endpoint-id="ep-eba5ab7bc09851a5" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Бессарабия FM [MP3 128]
+https://listen2.myradio24.com/bessarab
 #EXTINF:-1 tvg-id="st-fm-uk-7a0aaeb77fa245e5" radio-endpoint-id="ep-da591a448dff20a2" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Закарпаття FM [MP3 128]
 http://195.234.148.51:8000/
+#EXTINF:-1 tvg-id="st-fm-uk-7a0aaeb77fa245e5" radio-endpoint-id="ep-e145aae13c0b3f15" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Закарпаття FM [MP3 128]
+http://195.234.148.51:8000/;stream.mp3
 #EXTINF:-1 tvg-id="st-fm-uk-8d33105bb76847d7" radio-endpoint-id="ep-eb5bf533236c99c2" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Надвірна FM [MP3]
 http://195.114.96.114:7878/
 #EXTINF:-1 tvg-id="st-fm-uk-a1436d8d1f25c678" radio-endpoint-id="ep-22b491ebc990bb63" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Світ FM [MP3 128]
 http://195.234.148.52:8000/
-#EXTINF:-1 tvg-id="st-fm-uk-a5d4c64ebad80bb3" radio-endpoint-id="ep-10d64832fd2b5ae0" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Шлягер FM [MP3]
+#EXTINF:-1 tvg-id="st-fm-uk-a5d4c64ebad80bb3" radio-endpoint-id="ep-10d64832fd2b5ae0" radio-codec="mp3" radio-bitrate="224" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Шлягер FM [MP3 224]
 https://cast.brg.ua/shanson_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-fm-uk-b549cf3e17603368" radio-endpoint-id="ep-80de0e47d4edfdc0" group-title="uk" tvg-country="UA" tvg-language="uk",Армия FM
+#EXTINF:-1 tvg-id="st-fm-uk-b549cf3e17603368" radio-endpoint-id="ep-80de0e47d4edfdc0" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Армия FM [MP3 128]
 https://icecast.armyfm.com.ua:8443/ArmyFM
 #EXTINF:-1 tvg-id="st-fm-uk-ced06855d526d4f0" radio-endpoint-id="ep-1b4a307489132166" group-title="uk" tvg-country="UA" tvg-language="uk",Захід FM+
 https://radio.zfm.com.ua:8443/zfm
-#EXTINF:-1 tvg-id="st-fm-uk-e97f391b81099053" radio-endpoint-id="ep-492f4f14e7f97cce" group-title="uk" tvg-country="UA" tvg-language="uk",Перець FM
+#EXTINF:-1 tvg-id="st-fm-uk-e0e8202a0f683f8b" radio-endpoint-id="ep-c35553bf8c827ce9" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Тиса FM [AAC 48]
+https://radio.ukr.radio/tysafm-aacplus
+#EXTINF:-1 tvg-id="st-fm-uk-e97f391b81099053" radio-endpoint-id="ep-492f4f14e7f97cce" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Перець FM [MP3 128]
 https://radio.perec.fm/radio-stilnoe
+#EXTINF:-1 tvg-id="st-fm-uk-e97f391b81099053" radio-endpoint-id="ep-aad52bfb58f6a7f4" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiostationslive.com/uploads/2024/01/54.v15.png" group-title="uk" tvg-country="UA" tvg-language="uk",Перець FM [MP3 128]
+https://radio.urg.ua/radio-stilnoe
 #EXTINF:-1 tvg-id="st-free-fm-world-uk-6b16b627c241a70c" radio-endpoint-id="ep-31be5f18bb1bc73b" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Free FM World [MP3 320]
 https://rocafmadrid.radioca.st/stream
-#EXTINF:-1 tvg-id="st-free-ukraine-uk-c107afa1dc6bf11e" radio-endpoint-id="ep-15488219f75428a8" group-title="uk" tvg-country="UA" tvg-language="uk",Free Ukraine
+#EXTINF:-1 tvg-id="st-free-ukraine-uk-c107afa1dc6bf11e" radio-endpoint-id="ep-15488219f75428a8" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Free Ukraine [MP3 128]
 https://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjBGN1lsQmR4VFVHWlFKUkphdDlEQVEiLCJpYXQiOjE3OTIyNDQyMzEsImV4cCI6MTc5MjI0NDI5MX0.X1HjCBmDEgA2N3EZgG22rv1CqdU_e00FIscfxKkPrT4
-#EXTINF:-1 tvg-id="st-free-ukraine-uk-c107afa1dc6bf11e" radio-endpoint-id="ep-393700b05d994d83" group-title="uk" tvg-country="UA" tvg-language="uk",Free Ukraine
+#EXTINF:-1 tvg-id="st-free-ukraine-uk-c107afa1dc6bf11e" radio-endpoint-id="ep-393700b05d994d83" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/48962/logo_gJ47uqJ3mF.png" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Вільної України [MP3 128]
 https://stream.zenolive.com/vn4r1hp339duv
-#EXTINF:-1 tvg-id="st-gachi-station-ukraine-uk-9fa2fee14d1b8647" radio-endpoint-id="ep-e01adf1e775c2b92" group-title="uk" tvg-country="UA" tvg-language="uk",Гачімучі Станція (Gachi Station Ukraine)
+#EXTINF:-1 tvg-id="st-gachi-station-ukraine-uk-9fa2fee14d1b8647" radio-endpoint-id="ep-e01adf1e775c2b92" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Гачімучі Станція (Gachi Station Ukraine) [MP3 128]
 https://stream-176.surfernetwork.com/kfli6dpd8cuuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrZmxpNmRwZDhjdXV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ijk5dlljcDgtVDdtdVNEYTFOSVd6ZEEiLCJpYXQiOjE3OTI3NDUxNDQsImV4cCI6MTc5Mjc0NTIwNH0.stWZtK9EI9dr0K7jBXMHzySr1FOab9RvG5cjtdWvo8Q
-#EXTINF:-1 tvg-id="st-gachi-station-ukraine-uk-9fa2fee14d1b8647" radio-endpoint-id="ep-b27f1bdca7abe75b" group-title="uk" tvg-country="UA" tvg-language="uk",Гачімучі Станція (Gachi Station Ukraine)
+#EXTINF:-1 tvg-id="st-gachi-station-ukraine-uk-9fa2fee14d1b8647" radio-endpoint-id="ep-b27f1bdca7abe75b" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Гачімучі Станція (Gachi Station Ukraine) [MP3 128]
 https://stream-176.surfernetwork.com/kfli6dpd8cuuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJrZmxpNmRwZDhjdXV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkxyRjAyZ0xhUTVXcU4tdGRNWTNPZEEiLCJpYXQiOjE3OTI3NDY5NDIsImV4cCI6MTc5Mjc0NzAwMn0.m_m5lFFg6kOx6xfK96gCOtYoNsADTjZ7YxvkGBNDK-0
-#EXTINF:-1 tvg-id="st-gachi-station-ukraine-uk-9fa2fee14d1b8647" radio-endpoint-id="ep-f4f00e93e7949e6a" group-title="uk" tvg-country="US" tvg-language="uk",Гачімучі Станція (Gachi Station Ukraine)
+#EXTINF:-1 tvg-id="st-gachi-station-ukraine-uk-9fa2fee14d1b8647" radio-endpoint-id="ep-f4f00e93e7949e6a" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="US" tvg-language="uk",Гачімучі Станція (Gachi Station Ukraine) [MP3 128]
 https://stream.zeno.fm/kfli6dpd8cuuv
-#EXTINF:-1 tvg-id="st-gachi-station-ukrainian-playlist-1-uk-03384f5e4e92f75a" radio-endpoint-id="ep-8a577a1cb2e978f1" group-title="uk" tvg-country="UA" tvg-language="uk",Gachi Station (Ukrainian playlist) #1
+#EXTINF:-1 tvg-id="st-gachi-station-ukrainian-playlist-1-uk-03384f5e4e92f75a" radio-endpoint-id="ep-8a577a1cb2e978f1" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Gachi Station (Ukrainian playlist) #1 [MP3 128]
 https://stream-176.surfernetwork.com/bmb6ihzfbpdtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJibWI2aWh6ZmJwZHR2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik91RU5LRnNpUVNLYjFPZnVCZnhvT1EiLCJpYXQiOjE3OTIzMzU3ODcsImV4cCI6MTc5MjMzNTg0N30.Y4_bmEBgxSM_rxHB8AXa9H27cTrNHQDTIX7RE33oDso
-#EXTINF:-1 tvg-id="st-gachi-station-ukrainian-playlist-1-uk-03384f5e4e92f75a" radio-endpoint-id="ep-dfc68ec393ba8437" group-title="uk" tvg-country="UA" tvg-language="uk",Gachi Station (Ukrainian playlist) #1
+#EXTINF:-1 tvg-id="st-gachi-station-ukrainian-playlist-1-uk-03384f5e4e92f75a" radio-endpoint-id="ep-dfc68ec393ba8437" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Gachi Station (Ukrainian playlist) #1 [MP3 128]
 https://stream-176.surfernetwork.com/bmb6ihzfbpdtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJibWI2aWh6ZmJwZHR2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkJPY3lRSDBiUi15c0tnQ1ZGNnk2enciLCJpYXQiOjE3OTIzNDY5OTMsImV4cCI6MTc5MjM0NzA1M30.XGzwBBmySYoo0vgRBPxxr5yNLF3g332Xwbv90Kf3Hn0
-#EXTINF:-1 tvg-id="st-gachi-station-ukrainian-playlist-1-uk-03384f5e4e92f75a" radio-endpoint-id="ep-7fe2014c941fcf57" group-title="uk" tvg-country="UA" tvg-language="uk",Gachi Station (Ukrainian playlist) #1
+#EXTINF:-1 tvg-id="st-gachi-station-ukrainian-playlist-1-uk-03384f5e4e92f75a" radio-endpoint-id="ep-7fe2014c941fcf57" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Gachi Station (Ukrainian playlist) #1 [MP3 128]
 https://stream-176.surfernetwork.com/bmb6ihzfbpdtv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJibWI2aWh6ZmJwZHR2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImJxa3A0TDF1UWtLdXJaRll0eDl2TGciLCJpYXQiOjE3OTI1NzAxNDIsImV4cCI6MTc5MjU3MDIwMn0.WfKvcJRlrNT-FV9-soeA_ITyKNZB_JOcmP-QfrbjZ9k
-#EXTINF:-1 tvg-id="st-gachi-station-ukrainian-playlist-1-uk-03384f5e4e92f75a" radio-endpoint-id="ep-8a7d4e2eaedd4153" group-title="uk" tvg-country="UA" tvg-language="uk",Gachi Station (Ukrainian playlist) #1
+#EXTINF:-1 tvg-id="st-gachi-station-ukrainian-playlist-1-uk-03384f5e4e92f75a" radio-endpoint-id="ep-8a7d4e2eaedd4153" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Gachi Station (Ukrainian playlist) #1 [MP3 128]
 https://stream.zeno.fm/bmb6ihzfbpdtv
 #EXTINF:-1 tvg-id="st-garta-uk-0384f8b1705bf853" radio-endpoint-id="ep-5030ad225025acf2" radio-codec="aac" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Ґарта / Garta [AAC 256]
 https://rockradioua.online:8433/metal_256
+#EXTINF:-1 tvg-id="st-gbsradio-listen-live-uk-5b91cd21e215e2b3" radio-endpoint-id="ep-547c4150d70888b3" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",GBSRadio Listen live [MP3 128]
+https://listen.radioking.com/radio/132484/stream/172396
 #EXTINF:-1 tvg-id="st-good-morning-ukraine-uk-4f8c3a91719598c1" radio-endpoint-id="ep-c82e81bb83ee9045" group-title="uk" tvg-country="UA" tvg-language="uk",Good morning Ukraine
 https://stream-176.surfernetwork.com/hvbt18f2ekhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJodmJ0MThmMmVraHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImRmZjFYS2pGUjlLSjFzU0xPTUxYdFEiLCJpYXQiOjE3OTI3NDUxNDQsImV4cCI6MTc5Mjc0NTIwNH0.8Ozcf78FkLCQ_EFCIF2iyZFZCY340HbaZF6hJoHv1pk
 #EXTINF:-1 tvg-id="st-good-morning-ukraine-uk-4f8c3a91719598c1" radio-endpoint-id="ep-4e0e90da38e263ed" group-title="uk" tvg-country="UA" tvg-language="uk",Good morning Ukraine
 https://stream-176.surfernetwork.com/hvbt18f2ekhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJodmJ0MThmMmVraHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InptbnlCNW0zU1JtTzdObWhGVnM1OXciLCJpYXQiOjE3OTI3NDY5NDIsImV4cCI6MTc5Mjc0NzAwMn0.2FNnrbqazZj8z_WUOriQQbiNoEz7wizZEwxNuVK7gjk
-#EXTINF:-1 tvg-id="st-good-morning-ukraine-uk-4f8c3a91719598c1" radio-endpoint-id="ep-3113edd8a668a23c" group-title="uk" tvg-country="UA" tvg-language="uk",Good morning Ukraine
+#EXTINF:-1 tvg-id="st-good-morning-ukraine-uk-4f8c3a91719598c1" radio-endpoint-id="ep-3113edd8a668a23c" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Good morning Ukraine [MP3 128]
 https://stream.zeno.fm/hvbt18f2ekhvv
-#EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-498e330c2955b264" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine
+#EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-498e330c2955b264" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine [AAC 128]
 https://stream-285.surfernetwork.com/nkeaps48xg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJua2VhcHM0OHhnMHV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkQyWnN3V3EwU1p1Yjh1WEdScFZsOFEiLCJpYXQiOjE3OTI1NzA3NTgsImV4cCI6MTc5MjU3MDgxOH0.GUNdIGwB4pit4Y6QUGasv0SDqSmvezyitbmnCrZTtWc
-#EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-8c970649fc251e5f" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine
+#EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-8c970649fc251e5f" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine [AAC 128]
 https://stream-285.surfernetwork.com/nkeaps48xg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJua2VhcHM0OHhnMHV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImxuZk9RTkxJUjg2YVJ4N2d6VE43TXciLCJpYXQiOjE3OTIyMjA5NjQsImV4cCI6MTc5MjIyMTAyNH0.yk8eIrlvQKEJr8-KMuBFytp3eIoJQYXNYMFEYuJONKs
-#EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-bd6d81258a32cacf" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine
+#EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-bd6d81258a32cacf" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine [AAC 128]
 https://stream-285.surfernetwork.com/nkeaps48xg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJua2VhcHM0OHhnMHV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InVMMTEyQVVsUUpTWER1Z2thR3AtZkEiLCJpYXQiOjE3OTI0NDczMDEsImV4cCI6MTc5MjQ0NzM2MX0.GLXUzj5XVk7XLC6o4FaB4km3oBfz8tixpYSmcmluMpk
-#EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-15505db00d694d31" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine
+#EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-15505db00d694d31" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine [AAC 128]
 https://stream-38.zeno.fm/nkeaps48xg0uv
-#EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-8552d6824f14611b" tvg-logo="https://radiostationslive.com/uploads/2024/01/336.v69.png" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine
+#EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-8552d6824f14611b" radio-codec="aac" radio-bitrate="128" tvg-logo="https://radiostationslive.com/uploads/2024/01/336.v69.png" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine [AAC 128]
 https://stream.zeno.fm/nkeaps48xg0uv
+#EXTINF:-1 tvg-id="st-hitradio-leipzig-uk-2bea7fb235b8cb91" radio-endpoint-id="ep-cee66e9b09add731" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Hitradio-Leipzig [MP3 128]
+https://hitradio-leipzig.stream.laut.fm/hitradio-leipzig?t302=2023-04-25_20-34-27&uuid=587ae6b5-3464-4b18-be41-950b7481df80
 #EXTINF:-1 tvg-id="st-hits-60s-uk-3d1531526c766d65" radio-endpoint-id="ep-3847e4481a71f7d4" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",HITS 60s [MP3 128]
 https://c4.auracast.net:8020/stream
+#EXTINF:-1 tvg-id="st-hits-70s-uk-ed8fba17703504be" radio-endpoint-id="ep-6c2cfd8550101eb1" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",HITS 70s [MP3 128]
+https://c4.auracast.net:8040/stream
+#EXTINF:-1 tvg-id="st-hotswinki-uk-9dd999e5fdb30f56" radio-endpoint-id="ep-da5aca6ee37f7680" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Hotswinki [MP3 128]
+https://hotswinki.stream.laut.fm/hotswinki?t302=2026-10-27_01-14-29&uuid=0ad58d53-c86a-c9f8-9ba0-a3fe3c947336
 #EXTINF:-1 tvg-id="st-hromadske-radio-uk-febf8fd9dbe04c01" radio-endpoint-id="ep-3cc2c339f135743e" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Громадське радіо / Hromadske radio [MP3 192]
 http://91.218.212.67:8000/stream
-#EXTINF:-1 tvg-id="st-hromadske-radio-ukraine-kyiv-uk-a664c83856ca881c" radio-endpoint-id="ep-9dade7e7b570a838" group-title="uk" tvg-country="UA" tvg-language="uk",Hromadske Radio - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-hromadske-radio-ukraine-kyiv-uk-a664c83856ca881c" radio-endpoint-id="ep-9dade7e7b570a838" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Hromadske Radio - Ukraine - Kyiv [MP3 128]
 https://hromadske.radio/radio_https_upstream
-#EXTINF:-1 tvg-id="st-i-i-uk-4b81f87e4f62e9dd" radio-endpoint-id="ep-d7593d85a31b44df" group-title="uk" tvg-country="UA" tvg-language="uk",Радiо Марiя
+#EXTINF:-1 tvg-id="st-i-i-uk-4b81f87e4f62e9dd" radio-endpoint-id="ep-d7593d85a31b44df" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Радiо Марiя [AAC 64]
 http://dreamsiteradiocp.com:8022/stream
+#EXTINF:-1 tvg-id="st-informator-fm-uk-baaf9b523527ed62" radio-endpoint-id="ep-6be63e47d6dafbac" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Informator FM [MP3 128]
+https://main.inf.fm:8101/?type=http&nocache=221893
 #EXTINF:-1 tvg-id="st-informator-rock-radio-uk-3ae79ab5f902037a" radio-endpoint-id="ep-95140ca855317b1e" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/48958/logo_q5CT8ex9a5.png" group-title="uk" tvg-country="UA" tvg-language="uk",Informator Rock Radio [MP3 128]
 https://main.inf.fm:8102/
-#EXTINF:-1 tvg-id="st-keks-fm-kiev-uk-78fcf59211880cf3" radio-endpoint-id="ep-7921e183326810ba" group-title="uk" tvg-country="UA" tvg-language="uk",KEKS FM Kiev
+#EXTINF:-1 tvg-id="st-informator-rock-uk-99a28fac8eabaaec" radio-endpoint-id="ep-b0d566b615fab416" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Informator Rock [MP3 128]
+https://main.inf.fm:8102/;
+#EXTINF:-1 tvg-id="st-instrumental-orchestra-hits-listen-live-uk-2cea3c22be80179c" radio-endpoint-id="ep-5b352c458fa7f86e" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Instrumental orchestra HITS Listen live [MP3 128]
+https://instrumental-orchestral-hits.stream.laut.fm/instrumental-orchestral-hits?t302=2026-10-27_01-04-02&ref=radiode&uuid=a9360f85-e3d1-19e5-35f8-c7f3f0ab61f5
+#EXTINF:-1 tvg-id="st-instrumental-orchestral-hits-uk-242735605ed60cfa" radio-endpoint-id="ep-5a9dfb8d7c2059c7" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Instrumental & Orchestral Hits [MP3 128]
+https://instrumental-orchestral-hits.stream.laut.fm/instrumental-orchestral-hits
+#EXTINF:-1 tvg-id="st-k-pop-24-uk-b3e0b9f580ab428b" radio-endpoint-id="ep-17a76e7a51d786da" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",K-Pop 24 [AAC 128]
+https://lux.radio.tvstitch.com/k-pop-sd
+#EXTINF:-1 tvg-id="st-k-pop-radio-uk-30e907807b7297b7" radio-endpoint-id="ep-75e8dfee62d40fa8" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",K-POP Radio [MP3 128]
+https://tavr.tvstitch.com/KpopRadio
+#EXTINF:-1 tvg-id="st-keks-fm-kiev-uk-78fcf59211880cf3" radio-endpoint-id="ep-7921e183326810ba" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",KEKS FM Kiev [MP3 128]
 http://listen6.myradio24.com:9000/5390
-#EXTINF:-1 tvg-id="st-kexxx-fm-dance-beats-from-ukraine-uk-3816c27050cd7c8f" radio-endpoint-id="ep-40c6b6f9ecc417f9" group-title="uk" tvg-country="UA" tvg-language="uk",Kanal Blagodati
+#EXTINF:-1 tvg-id="st-keks-fm-kiev-uk-78fcf59211880cf3" radio-endpoint-id="ep-5056c525deaf2f1c" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",KEKS FM Kiev [MP3 192]
+https://listen6.myradio24.com/4171
+#EXTINF:-1 tvg-id="st-keks-radio-uk-d23ca939200db149" radio-endpoint-id="ep-acab0a2d755f28f6" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",KEKS Radio [MP3 128]
+https://listen6.myradio24.com/5390
+#EXTINF:-1 tvg-id="st-kexxx-fm-dance-beats-from-ukraine-uk-3816c27050cd7c8f" radio-endpoint-id="ep-40c6b6f9ecc417f9" radio-codec="aac" radio-bitrate="94" group-title="uk" tvg-country="UA" tvg-language="uk",Kanal Blagodati [AAC 94]
 https://listen1.myradio24.com/82192
-#EXTINF:-1 tvg-id="st-kexxx-fm-dance-beats-from-ukraine-uk-3816c27050cd7c8f" radio-endpoint-id="ep-e64cf79b2264c808" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX FM - Dance Beats from Ukraine
+#EXTINF:-1 tvg-id="st-kexxx-fm-dance-beats-from-ukraine-uk-3816c27050cd7c8f" radio-endpoint-id="ep-e64cf79b2264c808" radio-codec="aac" radio-bitrate="94" tvg-logo="https://radiospinner.com/media/logos/180/49279/logo_d1HfnW1qPO.png" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX FM Kyiv Radio [AAC 94]
 https://myradio24.org/82192
-#EXTINF:-1 tvg-id="st-kexxx-fm-ukraine-uk-c07c9950417ba1f6" radio-endpoint-id="ep-c5d357c66bdcfe4a" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX FM Ukraine
+#EXTINF:-1 tvg-id="st-kexxx-fm-ukraine-uk-c07c9950417ba1f6" radio-endpoint-id="ep-c5d357c66bdcfe4a" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX FM Ukraine [MP3 192]
 http://listen6.myradio24.com:9000/4171
-#EXTINF:-1 tvg-id="st-kexxx-lite-relaxing-tunes-from-ukraine-uk-01a3518f7e57c102" radio-endpoint-id="ep-b717925a3584bfa2" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX lite - Relaxing Tunes from Ukraine
+#EXTINF:-1 tvg-id="st-kexxx-light-uk-b92f293299a923bb" radio-endpoint-id="ep-cf6846afd023f381" radio-codec="aac" radio-bitrate="91" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX Light [AAC 91]
+https://listen6.myradio24.com/78387
+#EXTINF:-1 tvg-id="st-kexxx-lite-relaxing-tunes-from-ukraine-uk-01a3518f7e57c102" radio-endpoint-id="ep-b717925a3584bfa2" radio-codec="aac" radio-bitrate="84" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX lite - Relaxing Tunes from Ukraine [AAC 84]
 https://listen1.myradio24.com/78387
-#EXTINF:-1 tvg-id="st-kexxx-lite-relaxing-tunes-from-ukraine-uk-01a3518f7e57c102" radio-endpoint-id="ep-5b40b68edeabbad5" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX lite - Relaxing Tunes from Ukraine
+#EXTINF:-1 tvg-id="st-kexxx-lite-relaxing-tunes-from-ukraine-uk-01a3518f7e57c102" radio-endpoint-id="ep-5b40b68edeabbad5" radio-codec="aac" radio-bitrate="84" tvg-logo="https://radiospinner.com/media/logos/180/48978/logo_zuOGeW2sYH.png" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX lite Radio [AAC 84]
 https://myradio24.org/78387
-#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-f9aa2c455d11e753" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXXRocks
+#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-f9aa2c455d11e753" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXXRocks [MP3 128]
 https://listen1.myradio24.com/51020
-#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-8e7db5894ad62cee" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX Rocks - Rock Vibes from Ukraine
+#EXTINF:-1 tvg-id="st-kexxx-rocks-rock-vibes-from-ukraine-uk-f68028355c6a2d45" radio-endpoint-id="ep-8e7db5894ad62cee" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/49286/logo_5gFM5fmhul.png" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX Rocks Radio [MP3 128]
 https://myradio24.org/51020
-#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-kyiv-uk-8172dde043ddc12a" radio-endpoint-id="ep-34f4a9a12dd67103" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41935.png" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX FM Kiev
+#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-kyiv-uk-8172dde043ddc12a" radio-endpoint-id="ep-34f4a9a12dd67103" radio-codec="aac" radio-bitrate="93" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41935.png" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX FM Kiev [AAC 93]
 https://listen6.myradio24.com/82192
-#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-uk-1343bed9d2ad1588" radio-endpoint-id="ep-930ace992bf8b668" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX Rocks
+#EXTINF:-1 tvg-id="st-kexxx-rocks-ukraine-uk-1343bed9d2ad1588" radio-endpoint-id="ep-930ace992bf8b668" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",KEXXX Rocks [MP3 128]
 https://listen6.myradio24.com/51020
+#EXTINF:-1 tvg-id="st-kharkif-surf-rock-uk-ef9e901caf04e363" radio-endpoint-id="ep-d1f09507bdc6124a" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kharkif Surf Rock [MP3 128]
+http://stream-178.surfernetwork.com/td4yedynbwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0ZDR5ZWR5bmJ3enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjhVcVdtai1tUnVDVUNaZFM1TkdhMlEiLCJpYXQiOjE3OTI1NzMzMDAsImV4cCI6MTc5MjU3MzM2MH0.Djz-o3bNwvNdq8QZron8jBz5aZ8IXJQ7fb5WmW8gavM
 #EXTINF:-1 tvg-id="st-kharkif-surf-rock-uk-ef9e901caf04e363" radio-endpoint-id="ep-23cace63c4622685" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kharkif Surf Rock [MP3 128]
-https://stream-178.surfernetwork.com/td4yedynbwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0ZDR5ZWR5bmJ3enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImpFZGtsWEpTUXpPT2g0aFZ1eElra0EiLCJpYXQiOjE3OTIyNTY4ODgsImV4cCI6MTc5MjI1Njk0OH0.N8wXWN0za859xS8jKsfOXNtfe-alaB_RZ_OuDM_bP-A
-#EXTINF:-1 tvg-id="st-kiev-kyiv-city-ua-uk-8309cacf99da105e" radio-endpoint-id="ep-ebf4c3f546bd4ae3" group-title="uk" tvg-country="UA" tvg-language="uk",Взрослое радио
+http://stream-178.surfernetwork.com/td4yedynbwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0ZDR5ZWR5bmJ3enV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImpFZGtsWEpTUXpPT2g0aFZ1eElra0EiLCJpYXQiOjE3OTIyNTY4ODgsImV4cCI6MTc5MjI1Njk0OH0.N8wXWN0za859xS8jKsfOXNtfe-alaB_RZ_OuDM_bP-A
+#EXTINF:-1 tvg-id="st-khvylia-shchastia-uk-7d3e26c3ce90f604" radio-endpoint-id="ep-b9f63d93933946a4" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Волна счастья Khvylia Shchastia [MP3 128]
+https://listen.radioking.com/radio/562580/stream/622265
+#EXTINF:-1 tvg-id="st-kiev-fm-rock-uk-d0f1504c9cbc809b" radio-endpoint-id="ep-3c0bb2e7aa1af35c" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",KIEV FM Rock [MP3 192]
+https://cdn.vsnw.net:8943/kyiv_fm_rock_192k
+#EXTINF:-1 tvg-id="st-kiev-kyiv-city-ua-uk-8309cacf99da105e" radio-endpoint-id="ep-ebf4c3f546bd4ae3" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Взрослое радио [MP3 320]
 https://listen6.myradio24.com:443/alex542888
-#EXTINF:-1 tvg-id="st-kiss-fm-edm-ukraine-uk-a9c2b6a74712329b" radio-endpoint-id="ep-ae308fb7a0a2b331" group-title="uk" tvg-country="UA" tvg-language="uk",Прямий FM
+#EXTINF:-1 tvg-id="st-kiss-fm-deep-uk-4dc8f56e35ae213c" radio-endpoint-id="ep-45ae68ea468c9593" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Deep [MP3 128]
+https://768260.radio.tvstitch.com/radio.mp3?station=kiss_fm_deep&source=aHR0cDovL29ubGluZS5raXNzZm0udWEvS2lzc0ZNX0RlZXA%3D
+#EXTINF:-1 tvg-id="st-kiss-fm-deep-uk-4dc8f56e35ae213c" radio-endpoint-id="ep-39822f8b153ecee1" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Deep [MP3 128]
+https://online.kissfm.ua/KissFM_Deep
+#EXTINF:-1 tvg-id="st-kiss-fm-digital-uk-a97f9714d82447b6" radio-endpoint-id="ep-1177cd75c21796d6" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Digital [MP3 128]
+https://768260.radio.tvstitch.com/radio.mp3?station=kiss_fm_digital&source=aHR0cDovL29ubGluZS5raXNzZm0udWEvS2lzc0ZNX0RpZ2l0YWw%3D
+#EXTINF:-1 tvg-id="st-kiss-fm-edm-ukraine-uk-a9c2b6a74712329b" radio-endpoint-id="ep-ae308fb7a0a2b331" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Прямий FM [MP3 320]
 https://cast.mediaonline.net.ua/prmfm320
-#EXTINF:-1 tvg-id="st-kiss-fm-edm-ukraine-uk-a9c2b6a74712329b" radio-endpoint-id="ep-c9276270512a921d" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM EDM Ukraine
+#EXTINF:-1 tvg-id="st-kiss-fm-edm-ukraine-uk-a9c2b6a74712329b" radio-endpoint-id="ep-c9276270512a921d" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM [MP3 320]
 https://online.kissfm.ua/KissFM_HD
-#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-19141fe10b7e00d6" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Ukrainian [MP3]
+#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-19141fe10b7e00d6" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Ukrainian [MP3 128]
 https://768260.radio.tvstitch.com/radio.mp3?station=kiss_fm_ukr&source=aHR0cDovL29ubGluZS5raXNzZm0udWEvS2lzc0ZNX1Vrcg%3D%3D
-#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-faa1def1fa732078" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Ukrainian
+#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-faa1def1fa732078" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Ukrainian [MP3 128]
 https://online.kissfm.ua/KissFM_Ukr
-#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-6102a7d059f81dc3" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Ukrainian
+#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-6102a7d059f81dc3" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Ukraine HD [MP3 320]
 https://online.kissfm.ua/KissFM_Ukr_HD
-#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-22074bf772953a85" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss Fm Ukrainian
+#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-22074bf772953a85" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss Fm Ukrainian [MP3 128]
 https://stream-285.surfernetwork.com/yxrwhtwwhchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5eHJ3aHR3d2hjaHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhYOFFkXzJyUmNPbUVMTHgzZEp5d3ciLCJpYXQiOjE3OTI3NDYwNjcsImV4cCI6MTc5Mjc0NjEyN30.dF6YQDLgC-3WlqDNxdHmadOss31uwrNgFPv7SebgMHU
-#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-45835982111fb203" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss Fm Ukrainian
+#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-45835982111fb203" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss Fm Ukrainian [MP3 128]
 https://stream.zeno.fm/yxrwhtwwhchvv
-#EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-8a415bda36fe436e" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine
+#EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-8a415bda36fe436e" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine [MP3 128]
 https://node-03.zeno.fm/ux0ahwd8p98uv
-#EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-19ae0d815de50569" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine
+#EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-19ae0d815de50569" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine [MP3 128]
 https://stream-176.surfernetwork.com/ux0ahwd8p98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1eDBhaHdkOHA5OHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ii04Y1QxdlRMVEtxVnVUemhNVWpqTkEiLCJpYXQiOjE3OTI0NDk1OTAsImV4cCI6MTc5MjQ0OTY1MH0.otrxajmu2grYwKT2LY5q08tMnv0_EDGB4dBmB9vp9m8
-#EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-a211fbdea631009d" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine
+#EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-a211fbdea631009d" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine [MP3 128]
 https://stream-176.surfernetwork.com/ux0ahwd8p98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1eDBhaHdkOHA5OHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikw3WjBsNFJtUTJLTkNwUnhjcVJEMGciLCJpYXQiOjE3OTI3NDkxNjIsImV4cCI6MTc5Mjc0OTIyMn0.aQUsC-1BtbMMDg7y_imTzqslpYZOwlfHKONqf-1zmxo
-#EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-908458a060bcd4e9" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine
+#EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-908458a060bcd4e9" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine [MP3 128]
 https://stream-176.surfernetwork.com/ux0ahwd8p98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1eDBhaHdkOHA5OHV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Inc0b2gwOTl0UmhTN0Q1dUNGX0g4eUEiLCJpYXQiOjE3OTI1NzM3ODcsImV4cCI6MTc5MjU3Mzg0N30.SOlMQFWYWtralXKAc-AGmpvrFX9IHO21-NFT4q3tXVE
-#EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-b67750a455389cda" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine
+#EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-b67750a455389cda" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine [MP3 128]
 https://stream.zeno.fm/ux0ahwd8p98uv
-#EXTINF:-1 tvg-id="st-liberland-fm-uk-040a0608377e86c6" radio-endpoint-id="ep-4404e0b1bcb2af5d" group-title="uk" tvg-country="UA" tvg-language="uk",Liberland FM
+#EXTINF:-1 tvg-id="st-liberland-fm-uk-040a0608377e86c6" radio-endpoint-id="ep-4404e0b1bcb2af5d" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liberland FM [MP3 128]
 http://s02.radio-tochka.com:4410/stream
+#EXTINF:-1 tvg-id="st-liberland-fm-uk-040a0608377e86c6" radio-endpoint-id="ep-13e9312116485776" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liberland FM [MP3 128]
+https://stream-179.surfernetwork.com/m7mtczwxgkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJtN210Y3p3eGdraHZ2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjZ1ZkNkODFPVHVLejVNTXBQOWtSbHciLCJpYXQiOjE3OTI2NzM0NjEsImV4cCI6MTc5MjY3MzUyMX0.ekz7qlKM1LbSJDtKkXrRundkVGg4nurey0c10jAJ4yU
 #EXTINF:-1 tvg-id="st-liqui-radio-uk-8141fef968a6d575" radio-endpoint-id="ep-25683fa8be116897" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio [MP3 128]
-https://stream-289.surfernetwork.com/ug59eq099yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZzU5ZXEwOTl5enV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InU3YkdGNXZsUWMtN2Y3S0ZQbHBzZGciLCJpYXQiOjE3OTIyNTY4ODYsImV4cCI6MTc5MjI1Njk0Nn0.Gmiwg5pnYz4MNjxxHEzEF_9qA8tRYUqxOq4tg5pgXuA
-#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-fc2b9eb8ad3e68d6" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio - Ukraine - Kyiv
+http://stream-289.surfernetwork.com/ug59eq099yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZzU5ZXEwOTl5enV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InU3YkdGNXZsUWMtN2Y3S0ZQbHBzZGciLCJpYXQiOjE3OTIyNTY4ODYsImV4cCI6MTc5MjI1Njk0Nn0.Gmiwg5pnYz4MNjxxHEzEF_9qA8tRYUqxOq4tg5pgXuA
+#EXTINF:-1 tvg-id="st-liqui-radio-uk-8141fef968a6d575" radio-endpoint-id="ep-e1ff7e300183c32d" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio [MP3 128]
+https://stream-289.surfernetwork.com/5up88p099yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1dXA4OHAwOTl5enV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImxrMmhzSHRfUkEtSjJWQXFXX1c4TFEiLCJpYXQiOjE3OTI3NDUxNDQsImV4cCI6MTc5Mjc0NTIwNH0.kgGPbZXV8QieT561BgIIzXdhkkm62A3tSd3fHUx9NS0
+#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-fc2b9eb8ad3e68d6" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio - Ukraine - Kyiv [MP3 128]
 https://stream-289.surfernetwork.com/ug59eq099yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1ZzU5ZXEwOTl5enV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkNic2VGem1jUXZ5dGFkWjFxQ3AyWVEiLCJpYXQiOjE3OTIyNTMwMzYsImV4cCI6MTc5MjI1MzA5Nn0.0VBWbJltuwYT4elLQbzL62AUkRs6bo7sFL6h5UbQPKk
-#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-c7bd9b9426c49e13" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf" radio-endpoint-id="ep-c7bd9b9426c49e13" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/49019/logo_V4q38VXCCU.png" group-title="uk" tvg-country="UA" tvg-language="uk",Liqui Radio [MP3 128]
 https://stream.zeno.fm/ug59eq099yzuv
+#EXTINF:-1 tvg-id="st-lisfm-radio-uk-e3b631908d136c62" radio-endpoint-id="ep-18b760a921562e19" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",LisFm radio [MP3 128]
+https://globalic.stream:1970/stream
+#EXTINF:-1 tvg-id="st-lokalsport-duesseldorf-listen-live-uk-aca2cff539e09b58" radio-endpoint-id="ep-bd94711ece3ec29d" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",lokalsport-duesseldorf Listen live [MP3 128]
+https://lokalsport-duesseldorf.stream.laut.fm/lokalsport-duesseldorf?t302=2026-10-27_01-04-12&ref=radiode&uuid=d3e87383-93db-818c-b968-1340090db837
+#EXTINF:-1 tvg-id="st-lounge-fm-kiev-uk-97a6ad68502c069b" radio-endpoint-id="ep-c2dde46b61a8be43" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Lounge FM KIEV [MP3 128]
+https://cast.mediaonline.net.ua/loungefm
+#EXTINF:-1 tvg-id="st-lounge-fm-uk-ca6b1e4804599e53" radio-endpoint-id="ep-80faef233195bcf5" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радио Lounge FM [MP3 128]
+https://main.inf.fm:8101/
 #EXTINF:-1 tvg-id="st-love-uk-6dbece4aa6eb2010" radio-endpoint-id="ep-8e853d0e544719ed" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Love [MP3 128]
 https://c2.auracast.net:8097/stream
-#EXTINF:-1 tvg-id="st-lux-fm-lviv-104-7-ukraine-lviv-uk-4f8fd8312fc60e52" radio-endpoint-id="ep-7dfc84242b5bff49" group-title="uk" tvg-country="UA" tvg-language="uk",Lux FM Lviv 104.7 - Ukraine - Lviv
+#EXTINF:-1 tvg-id="st-luna-fm-brasil-uk-2ffb2160f4385815" radio-endpoint-id="ep-a8ef0968cfe78888" radio-codec="aac" radio-bitrate="96" group-title="uk" tvg-country="UA" tvg-language="uk",LUNA FM - Brasil [AAC 96]
+https://stream.lunafm.net/listen/lunabrasil/radio.aac
+#EXTINF:-1 tvg-id="st-lux-fm-lviv-104-7-ukraine-lviv-uk-4f8fd8312fc60e52" radio-endpoint-id="ep-7dfc84242b5bff49" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Lux FM Lviv 104.7 - Ukraine - Lviv [AAC 128]
 https://icecast.luxnet.ua/luxlviv
 #EXTINF:-1 tvg-id="st-lux-fm-p-lviv-104-7-fm-lviv-l-vivs-ka-oblast-ua--5267b069ff2b61f9" radio-endpoint-id="ep-62db1366beff5345" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Люкс FM Львів [HLS]
 https://streamvideo.luxnet.ua/luxlviv/luxlviv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766" radio-endpoint-id="ep-9c4351942ebb45da" group-title="uk" tvg-country="UA" tvg-language="uk",Lux FM - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-lux-fm-uk-508509e449a13bba" radio-endpoint-id="ep-fdd703bcb3d85c39" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радио Lux FM [MP3 128]
+https://icecast.luxfm.kz/luxfm
+#EXTINF:-1 tvg-id="st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766" radio-endpoint-id="ep-9c4351942ebb45da" radio-codec="aac" radio-bitrate="128" tvg-logo="https://radio.streamitter.com/images/logos/MJTKPU.png" group-title="uk" tvg-country="UA" tvg-language="uk",Lux FM [AAC 128]
 https://icecast.luxnet.ua/lux
-#EXTINF:-1 tvg-id="st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766" radio-endpoint-id="ep-38a027b503cbb63c" group-title="uk" tvg-country="UA" tvg-language="uk",Люкс ФМ
+#EXTINF:-1 tvg-id="st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766" radio-endpoint-id="ep-38a027b503cbb63c" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Люкс ФМ [AAC 128]
 https://lux.radio.tvstitch.com/kyiv/lux_adv_sd
-#EXTINF:-1 tvg-id="st-lviv-wave-radio-uk-54492855190bfbe7" radio-endpoint-id="ep-0b5940290209e5d0" group-title="uk" tvg-country="UA" tvg-language="uk",Lviv Wave Radio
+#EXTINF:-1 tvg-id="st-lviv-wave-radio-uk-54492855190bfbe7" radio-endpoint-id="ep-0b5940290209e5d0" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Lviv Wave Radio [MP3 128]
 http://onair.lviv.fm:8000/lviv.fm
+#EXTINF:-1 tvg-id="st-lviv-wave-radio-uk-54492855190bfbe7" radio-endpoint-id="ep-2300c2b0994dbc26" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Lviv Wave Radio [MP3 128]
+http://onair.lviv.fm:8000/lviv.fm?type=.mp3
+#EXTINF:-1 tvg-id="st-m1radio-listen-live-uk-3f00db240edc07ce" radio-endpoint-id="ep-22d3df95d9d27af3" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",M1radio Listen live [MP3 128]
+https://sonic.portalfoxmix.cl/9836/server
 #EXTINF:-1 tvg-id="st-made-in-ukraine-uk-f70576e9b7bd5ea3" radio-endpoint-id="ep-a49eb4464c9dcc8f" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Київстар Made in Ukraine [HLS]
 https://radio.kyivstar.ua/stream/ukraine/master.m3u8
-#EXTINF:-1 tvg-id="st-magic-radio-uk-32120ca6a911ff92" radio-endpoint-id="ep-9755b3f2b3233933" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",MAGIC Radio [MP3]
+#EXTINF:-1 tvg-id="st-magic-radio-uk-32120ca6a911ff92" radio-endpoint-id="ep-9755b3f2b3233933" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",MAGIC Radio [MP3 256]
 https://cast.brg.ua/business_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-megapolis-fm-105-2-ukraine-kryvyi-rih-uk-f6ec8db297693978" radio-endpoint-id="ep-e5eb775be7a18c21" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Gorod FM - 105.2 [MP3]
+#EXTINF:-1 tvg-id="st-megapolis-fm-105-2-ukraine-kryvyi-rih-uk-f6ec8db297693978" radio-endpoint-id="ep-e5eb775be7a18c21" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Gorod FM - 105.2 [MP3 320]
 https://cast.megapolis.fm/listen/kryvyi_rih/radio.mp3
-#EXTINF:-1 tvg-id="st-megapolis-fm-90-9-ukraine-dnipro-uk-f012cffa4e8877a7" radio-endpoint-id="ep-e1959861e9124a52" radio-codec="mp3" tvg-logo="https://radiospinner.com/media/logos/180/49202/logo_bYlpxTnVwB.png" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо &quot;Мегаполіс&quot; [MP3]
+#EXTINF:-1 tvg-id="st-megapolis-fm-90-9-ukraine-dnipro-uk-f012cffa4e8877a7" radio-endpoint-id="ep-e1959861e9124a52" radio-codec="mp3" radio-bitrate="320" tvg-logo="https://radiospinner.com/media/logos/180/49202/logo_bYlpxTnVwB.png" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо \"Мегаполіс\" [MP3 320]
 https://cast.megapolis.fm/listen/dnipro/radio.mp3
-#EXTINF:-1 tvg-id="st-mfm-station-uk-4f49ba4023a498b8" radio-endpoint-id="ep-765b1e8803daf161" group-title="uk" tvg-country="UA" tvg-language="uk",MFM STATION
+#EXTINF:-1 tvg-id="st-mfm-station-uk-4f49ba4023a498b8" radio-endpoint-id="ep-765b1e8803daf161" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",MFM STATION [MP3 320]
 https://radio.mfm.ua/online128
-#EXTINF:-1 tvg-id="st-misto-fm-beats-dance-beats-from-ukraine-uk-155d3544251fb699" radio-endpoint-id="ep-c8731f34d12a4535" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Misto FM Beats - Dance Beats from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-misto-fm-beats-dance-beats-from-ukraine-uk-155d3544251fb699" radio-endpoint-id="ep-c8731f34d12a4535" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Misto FM Beats - Dance Beats from Ukraine [MP3 128]
 https://stream.mistofm.com/listen/misto_fm_beats/radio.mp3
-#EXTINF:-1 tvg-id="st-misto-fm-deep-dance-beats-from-ukraine-uk-5d87e798fd7a07df" radio-endpoint-id="ep-c45275817284ae90" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Misto FM Deep - Dance Beats from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-misto-fm-deep-dance-beats-from-ukraine-uk-5d87e798fd7a07df" radio-endpoint-id="ep-c45275817284ae90" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Misto FM Deep - Dance Beats from Ukraine [MP3 128]
 https://stream.mistofm.com/listen/misto_fm_deep/radio.mp3
-#EXTINF:-1 tvg-id="st-misto-fm-juda-dance-beats-from-ukraine-uk-6adced2b32fe4d73" radio-endpoint-id="ep-57eb7e4180301f91" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Misto FM Juda - Dance Beats from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-misto-fm-juda-dance-beats-from-ukraine-uk-6adced2b32fe4d73" radio-endpoint-id="ep-57eb7e4180301f91" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Misto FM Juda - Dance Beats from Ukraine [MP3 128]
 https://stream.mistofm.com/listen/misto_fm_juda/radio.mp3
 #EXTINF:-1 tvg-id="st-mix-fm-uk-7a5bc4d03a5cb6b1" radio-endpoint-id="ep-44209463c97bb286" radio-codec="aac" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/12232.png" group-title="uk" tvg-country="UA" tvg-language="uk",Mix FM [AAC]
 https://edge.iono.fm/xice/113_medium.aac?p=embed
-#EXTINF:-1 tvg-id="st-mjoy-urban-space-radio-uk-945ae90711f49f12" radio-endpoint-id="ep-344b0b4a73c01cb8" group-title="uk" tvg-country="UA" tvg-language="uk",MJoy Urban Space Radio
+#EXTINF:-1 tvg-id="st-mjoy-urban-space-radio-uk-945ae90711f49f12" radio-endpoint-id="ep-344b0b4a73c01cb8" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",MJoy Urban Space Radio [MP3 128]
 http://stream.urbanspaceradio.com:8000/urban-space-radio-mjoy
+#EXTINF:-1 tvg-id="st-more-fm-uk-b523942985ad457e" radio-endpoint-id="ep-2f8d3c9930132590" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",More FM - Океан Ельзи [MP3 256]
+https://cast.more.fm/oe
+#EXTINF:-1 tvg-id="st-music-radio-uk-c5e472a998149636" radio-endpoint-id="ep-57be01fba5f07a64" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Music Radio [MP3 128]
+https://tavr.tvstitch.com/MusicRadio
 #EXTINF:-1 tvg-id="st-nadom-radio-uk-fbe7300392f7e456" radio-endpoint-id="ep-24516e3871dd1042" radio-codec="mp3" radio-bitrate="112" group-title="uk" tvg-country="UA" tvg-language="uk",Nadom Radio [MP3 112]
 https://s3.free-shoutcast.com/stream/18088
-#EXTINF:-1 tvg-id="st-new-day-101-9-fm-ukraine-kropyvnytskyi-uk-15806db92be925fc" radio-endpoint-id="ep-0909278d73cd4754" group-title="uk" tvg-country="UA" tvg-language="uk",New Day 101.9 FM - Ukraine - Kropyvnytskyi
+#EXTINF:-1 tvg-id="st-new-day-101-9-fm-ukraine-kropyvnytskyi-uk-15806db92be925fc" radio-endpoint-id="ep-0909278d73cd4754" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",New Day 101.9 FM - Ukraine - Kropyvnytskyi [MP3 128]
 https://stream-288.surfernetwork.com/5burvqocukruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1YnVydnFvY3VrcnV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImptRVFQRE9fUUdXb3hQQTJnZ1BIY2ciLCJpYXQiOjE3OTIyNTMwMzgsImV4cCI6MTc5MjI1MzA5OH0.b92pV2TPHy0XtEgwXmhnn_2btWM5J8K0iGYQuNKZYDk
-#EXTINF:-1 tvg-id="st-new-day-101-9-fm-ukraine-kropyvnytskyi-uk-15806db92be925fc" radio-endpoint-id="ep-e485a62a144402bb" group-title="uk" tvg-country="UA" tvg-language="uk",New Day 101.9 FM - Ukraine - Kropyvnytskyi
+#EXTINF:-1 tvg-id="st-new-day-101-9-fm-ukraine-kropyvnytskyi-uk-15806db92be925fc" radio-endpoint-id="ep-e485a62a144402bb" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/49103/logo_Kd5RD8BQjF.png" group-title="uk" tvg-country="UA" tvg-language="uk",Новий День 101\,9 FM Radio [MP3 128]
 https://stream.zeno.fm/5burvqocukruv
 #EXTINF:-1 tvg-id="st-nostalgie-99-0-uk-c19e0c51879abcee" radio-endpoint-id="ep-240127e771d3d0c3" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Nostalgie 99.0 [AAC 128]
 https://lux.radio.tvstitch.com/kyiv/nst_adv_sd
-#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-c7b292fa6e555e0d" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-c7b292fa6e555e0d" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Lada FM 101.6 [MP3 128]
 https://generationfm-underground.ice.infomaniak.ch/generationfm-underground-high.mp3
-#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-92a9335cfc8e4745" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine
+#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-92a9335cfc8e4745" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine [AAC 64]
 https://stream-151.zeno.fm/5ez2dnpgixktv?zs=mAs7hBtNRgOTy0xNB2bcvg
-#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-6707ee64ae5a3e9d" group-title="uk" tvg-country="UA" tvg-language="uk",ORANGE RADIO UKRAINE
+#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-6707ee64ae5a3e9d" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",ORANGE RADIO UKRAINE [AAC 64]
 https://stream-286.surfernetwork.com/5ez2dnpgixktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1ZXoyZG5wZ2l4a3R2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkdPTGViZnJqU1ZxYTJxN2FhLXh2cnciLCJpYXQiOjE3OTI3NDUxNDQsImV4cCI6MTc5Mjc0NTIwNH0.EYlBHxVShq9mmvoxYohFhxG9G-z6argehzViYIY-EyE
-#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-2610aaf86b96cd32" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine
+#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-2610aaf86b96cd32" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine [AAC 64]
 https://stream-286.surfernetwork.com/5ez2dnpgixktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1ZXoyZG5wZ2l4a3R2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkMxU3NKQTFRVENpd3dteF9wQ0NwSlEiLCJpYXQiOjE3OTI3NjY1NDIsImV4cCI6MTc5Mjc2NjYwMn0.X5fZ454BkvPjqMYgzNXJrlDpCmBQYainlMXtxgi_sVI
-#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-b2329615b7d61603" group-title="uk" tvg-country="UA" tvg-language="uk",ORANGE RADIO UKRAINE
+#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-b2329615b7d61603" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",ORANGE RADIO UKRAINE [AAC 64]
 https://stream-286.surfernetwork.com/5ez2dnpgixktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1ZXoyZG5wZ2l4a3R2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkRzeUYtcFNNVEdxdmswX2hBMVRYdFEiLCJpYXQiOjE3OTI3NDYwNjcsImV4cCI6MTc5Mjc0NjEyN30.aFV9HmbhFIrZNLtzBXhaUZPhO9VUlYsYV2kGmuwPR-c
-#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-97089c7c725d2269" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine
+#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-97089c7c725d2269" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine [AAC 64]
 https://stream-286.surfernetwork.com/5ez2dnpgixktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1ZXoyZG5wZ2l4a3R2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlhxdExFT2tVU0FtWHhQWEV3clZ2OEEiLCJpYXQiOjE3OTI2NTI4ODEsImV4cCI6MTc5MjY1Mjk0MX0.35S4y2jdu-TG3WlaioDAgdWRvp3oIGG1xNyFGK0zXUE
-#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-b4d2d4e4132c72d5" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine
+#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-b4d2d4e4132c72d5" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine [AAC 64]
 https://stream-286.surfernetwork.com/5ez2dnpgixktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1ZXoyZG5wZ2l4a3R2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImhmNThGTTNMVFlXWnZjOWR6anpQbmciLCJpYXQiOjE3OTIzNDkxMDAsImV4cCI6MTc5MjM0OTE2MH0.u50G1L_OSAWq-vOMUuCl2FJKewzXYqqhya-Y5fL4fdc
-#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-e503a08a9804bc18" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine
+#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-e503a08a9804bc18" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine [AAC 64]
 https://stream-286.surfernetwork.com/5ez2dnpgixktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1ZXoyZG5wZ2l4a3R2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ind5VzNjZDZJUnoyWUtCT0RIbzFhR0EiLCJpYXQiOjE3OTI1MzQ5MDMsImV4cCI6MTc5MjUzNDk2M30.BVvj-KV8J8THPELM3NIrvmraIuCXlDB9MUTHGCZLbNU
-#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-32e110ecdb556086" tvg-logo="https://radiospinner.com/media/logos/180/49269/logo_2ofWjPAex0.png" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine
+#EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-32e110ecdb556086" radio-codec="aac" radio-bitrate="64" tvg-logo="https://radiospinner.com/media/logos/180/49269/logo_2ofWjPAex0.png" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine [AAC 64]
 https://stream.zeno.fm/5ez2dnpgixktv
-#EXTINF:-1 tvg-id="st-orra-meu-radio-uk-a92eb18e7b58cae4" radio-endpoint-id="ep-4e92d719036b3976" group-title="uk" tvg-country="UA" tvg-language="uk",Orra Meu Radio
+#EXTINF:-1 tvg-id="st-orra-meu-radio-uk-a92eb18e7b58cae4" radio-endpoint-id="ep-4e92d719036b3976" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Orra Meu Radio [MP3 128]
 https://servidor27-1.brlogic.com:7570/live
 #EXTINF:-1 tvg-id="st-pop-hits-from-ukraine-uk-c1444aff198fe2bb" radio-endpoint-id="ep-326cfa1a5e07e832" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",lyuks-fm [HLS]
 https://765211.live.tvstitch.com/stream.m3u8?&m=aHR0cHM6Ly9zdHJlYW12aWRlby5sdXhuZXQudWEvbHV4X2Fkdi9tYXN0ZXIubTN1OA==&u=&channel=luxfm
-#EXTINF:-1 tvg-id="st-pop-hits-from-ukraine-uk-c1444aff198fe2bb" radio-endpoint-id="ep-171c9a9489e93282" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Люкс ФМ - Pop Hits from Ukraine [HLS]
+#EXTINF:-1 tvg-id="st-pop-hits-from-ukraine-uk-c1444aff198fe2bb" radio-endpoint-id="ep-171c9a9489e93282" radio-codec="hls" tvg-logo="https://radiospinner.com/media/logos/180/49249/logo_m2rR1wVhIH.png" group-title="uk" tvg-country="UA" tvg-language="uk",Люкс ФМ Radio [HLS]
 https://streamvideo.luxnet.ua/lux/smil:lux.stream.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="st-pop-hits-from-ukraine-uk-efa9f105f029364c" radio-endpoint-id="ep-13621c6bdca31d1b" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо П'ятниця
+#EXTINF:-1 tvg-id="st-pop-hits-from-ukraine-uk-efa9f105f029364c" radio-endpoint-id="ep-13621c6bdca31d1b" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо П'ятниця [MP3 320]
 https://cast.mediaonline.net.ua/radiopyatnica320
-#EXTINF:-1 tvg-id="st-powerfm-uk-6d3f7a6b6b67d382" radio-endpoint-id="ep-ae6656af78208a2e" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",PowerFM [MP3]
+#EXTINF:-1 tvg-id="st-powerfm-uk-6d3f7a6b6b67d382" radio-endpoint-id="ep-ae6656af78208a2e" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",PowerFM [MP3 256]
 https://cast.brg.ua/powerfm_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-promin-fm-ukraine-kyiv-uk-9182f631c4442436" radio-endpoint-id="ep-4689f97333a190ad" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Промінь [MP3]
+#EXTINF:-1 tvg-id="st-promin-fm-ukraine-kyiv-uk-9182f631c4442436" radio-endpoint-id="ep-4689f97333a190ad" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Промінь [MP3 192]
 https://radio.ukr.radio/ur2-mp3
-#EXTINF:-1 tvg-id="st-ptrk-radio-ukraine-pavlohrad-uk-e409f6d65ace50ea" radio-endpoint-id="ep-f653478571aa0ac3" group-title="uk" tvg-country="UA" tvg-language="uk",ПТРК
+#EXTINF:-1 tvg-id="st-ptrk-radio-ukraine-pavlohrad-uk-e409f6d65ace50ea" radio-endpoint-id="ep-f653478571aa0ac3" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",ПТРК [MP3 192]
 https://radio.ptrk.tv/PTRK
-#EXTINF:-1 tvg-id="st-puls-fm-ukraine-uk-f1340ee1f3b5a2ef" radio-endpoint-id="ep-9673a6a1365c8ffc" group-title="uk" tvg-country="UA" tvg-language="uk",Puls FM Ukraine
+#EXTINF:-1 tvg-id="st-puls-fm-ukraine-uk-f1340ee1f3b5a2ef" radio-endpoint-id="ep-9673a6a1365c8ffc" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Puls FM Ukraine [MP3 192]
 http://stream.pulsfm.se:8908/stream/1/
-#EXTINF:-1 tvg-id="st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988" radio-endpoint-id="ep-dccdaa5a61e3aa57" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Background – Kiev – Kyiv City – UA
+#EXTINF:-1 tvg-id="st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988" radio-endpoint-id="ep-dccdaa5a61e3aa57" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Background – Kiev – Kyiv City – UA [MP3 128]
 https://listen1.myradio24.com/84802
-#EXTINF:-1 tvg-id="st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988" radio-endpoint-id="ep-844c58f62f04d764" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Background – Kiev – Kyiv City – UA
+#EXTINF:-1 tvg-id="st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988" radio-endpoint-id="ep-844c58f62f04d764" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/49079/logo_kZEl9rTFfS.png" group-title="uk" tvg-country="UA" tvg-language="uk",RadioBackground [MP3 128]
 https://myradio24.org/84802
-#EXTINF:-1 tvg-id="st-radio-cern-u-i-ukraine-chernivtsi-uk-5d1eb9571cfb0339" radio-endpoint-id="ep-93601704dd85aa94" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Cernauti
+#EXTINF:-1 tvg-id="st-radio-cern-u-i-ukraine-chernivtsi-uk-5d1eb9571cfb0339" radio-endpoint-id="ep-93601704dd85aa94" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Cernauti [MP3 128]
 https://c4.radioboss.fm:18260/stream
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-8e03c76a606cd759" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-5d423514e8f87cdb" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
+http://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlZMYUI0UDJCUWVHR0RaaXRfSVZxclEiLCJpYXQiOjE3OTI0NDYwOTAsImV4cCI6MTc5MjQ0NjE1MH0.YV3V1uZmGlpVEARVoLj15kYAkUBYAWPDRLqAgrgfokI
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-43e1a65a4066b2df" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
+http://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImVEMThrSTlZVDNDZWotM2xKSlpDT2ciLCJpYXQiOjE3OTI1Njk5MjYsImV4cCI6MTc5MjU2OTk4Nn0.0j3bPAk2y8NXBCu1fFJrJemNmiLVZcGJmp3c-jPP85Y
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-8e03c76a606cd759" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
 https://7rays.stream.laut.fm/7rays?t302=2026-10-26_17-28-34&ref=radiode&uuid=bdf64405-a5d7-2253-7507-8b04bceb0754
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-689ff820f4875990" radio-codec="aac" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [AAC]
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-689ff820f4875990" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [AAC 128]
 https://node-03.zeno.fm/rc7uyhp339duv.aac
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-f6d05edcf416c5d3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-f6d05edcf416c5d3" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
 https://node-28.zeno.fm/rc7uyhp339duv?rj-ttl=5&amprj-tok=AAABflJZWaoAQJTgvEmfeb39EQ
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-0355ce3f59232595" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-0355ce3f59232595" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
 https://node-28.zeno.fm/rc7uyhp339duv?rj-ttl=5&rj-tok=AAABflJZWaoAQJTgvEmfeb39EQ
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-b06888d95f661bb4" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-b06888d95f661bb4" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
 https://stream-179.surfernetwork.com/rc7uyhp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyYzd1eWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjJDSDhadEZHUlktUVhuNjFUbGpCM2ciLCJpYXQiOjE3OTI1MzQ5MTIsImV4cCI6MTc5MjUzNDk3Mn0.5uLTbiZz_krMqc5wh-IU_SjdFFulobdWQkXsYwqr4oM
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-7eca94a8d3421638" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-7eca94a8d3421638" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
 https://stream-179.surfernetwork.com/rc7uyhp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyYzd1eWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkFfVzNMWUlwUjVpYjZFN2lEdkc3ZmciLCJpYXQiOjE3OTI0NDkyNDIsImV4cCI6MTc5MjQ0OTMwMn0.aotxs0YNGe4l41Comf7InewtGq2RtpDwf3edgKnmNlY&rj-ttl=5&amprj-tok=AAABflJZWaoAQJTgvEmfeb39EQ
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-dc507a2526b40e03" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-dc507a2526b40e03" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
 https://stream-179.surfernetwork.com/rc7uyhp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyYzd1eWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Iml4dG5WbkpPUjRDXzRXUjVNMFNoZWciLCJpYXQiOjE3OTI1NzI0MzIsImV4cCI6MTc5MjU3MjQ5Mn0.fQdy6vbTnzHgKWokZ1G4nA1-cx91ScO8H481XyBBwRQ&rj-ttl=5&rj-tok=AAABflJZWaoAQJTgvEmfeb39EQ
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-cd66eee51bfd1fbe" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-cd66eee51bfd1fbe" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
 https://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkNqUDBHRUNvUVMySHVXS3JLa29vYVEiLCJpYXQiOjE3OTIzMzQ3NzksImV4cCI6MTc5MjMzNDgzOX0.mmkezIOAgOA3xYhjC1IUkgkbe9Tqwb-69fXrnZDvxNg
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-aa850a21915352d0" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-aa850a21915352d0" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
 https://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlRzMmI3XzBqUW5lWENsbTBJYnhYMFEiLCJpYXQiOjE3OTIzMTYwNjcsImV4cCI6MTc5MjMxNjEyN30.jG-uXBnZEeaFqVtqvmp2VJ1yTatlXVDbaIo9VS7OaEE
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-5d423514e8f87cdb" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
-https://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlZMYUI0UDJCUWVHR0RaaXRfSVZxclEiLCJpYXQiOjE3OTI0NDYwOTAsImV4cCI6MTc5MjQ0NjE1MH0.YV3V1uZmGlpVEARVoLj15kYAkUBYAWPDRLqAgrgfokI
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-dbfdc79a805d7b35" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-dbfdc79a805d7b35" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
 https://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImRWcUMzOFN5VGJ5VXJCUXc3TzhRcWciLCJpYXQiOjE3OTIzMTYwNjAsImV4cCI6MTc5MjMxNjEyMH0.sqH5MsiCUu4vCBfmgDERI904xwAX38dP46I3tt4efMQ
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-43e1a65a4066b2df" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3]
-https://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImVEMThrSTlZVDNDZWotM2xKSlpDT2ciLCJpYXQiOjE3OTI1Njk5MjYsImV4cCI6MTc5MjU2OTk4Nn0.0j3bPAk2y8NXBCu1fFJrJemNmiLVZcGJmp3c-jPP85Y
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-a7b1fe4df735009e" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-3e1b013daece9681" radio-endpoint-id="ep-a7b1fe4df735009e" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine [MP3 128]
 https://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InZ1aUhkbk43UnJPaHdOaHNjV3BnbmciLCJpYXQiOjE3OTIzMzQ3NzMsImV4cCI6MTc5MjMzNDgzM30.l_HLbbYTSr5TphtxKxHFCAqa3mf4yLuT8ShANX7TmV8
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-c49ffc1df153faae" group-title="uk" tvg-country="GB" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-3a8b865e4b270fdd" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України [MP3 128]
+http://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ilpvc0VOMVpNUWJPZHRoTHFEZ29PcXciLCJpYXQiOjE3OTI3MDY2NTQsImV4cCI6MTc5MjcwNjcxNH0.7jnr-JIKSPXqGgSbl2beVO00Tixeh5CNu_byvhLGb2o
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-c49ffc1df153faae" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="GB" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України [MP3 128]
 https://stream-179.surfernetwork.com/rc7uyhp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyYzd1eWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjNleDQzekF3U0NhWmxjczdsT2xhOHciLCJpYXQiOjE3OTI3ODgwNzUsImV4cCI6MTc5Mjc4ODEzNX0.M3eCSeN1aQhn_tl3Kwl5riMQWHcOhlOhrIa8Xe03EDk
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-e5e26a47cf3b80bc" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-e5e26a47cf3b80bc" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України [MP3 128]
 https://stream-179.surfernetwork.com/rc7uyhp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyYzd1eWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjZ1NlZyZFhZUkxDeDhnbmFrYkV1TmciLCJpYXQiOjE3OTI3NDYwNjcsImV4cCI6MTc5Mjc0NjEyN30.p8EMu7SK65xWTv6sRxb_cZRvtKGsIE5EEZGtu3bMC48
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-76d976691533efd3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-76d976691533efd3" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України [MP3 128]
 https://stream-179.surfernetwork.com/rc7uyhp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyYzd1eWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNsQTk2ek5JU1QySG1jNnJ0NDNsQ3ciLCJpYXQiOjE3OTI3NDUxNDQsImV4cCI6MTc5Mjc0NTIwNH0.XezQe11LN7aF8hsSDAw1fw8DzhN0O6jKExeXLbIseac
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-efb04458fd43dfa0" group-title="uk" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-efb04458fd43dfa0" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України [MP3 128]
 https://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IklSRDFzbUdaUlJDbVVRNG55UnVyTmciLCJpYXQiOjE3OTI0OTIyNDQsImV4cCI6MTc5MjQ5MjMwNH0.y_DT1qHVTY3vJDnGQjp8j5h8UUofOrlxvRACaamue7s
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-3a8b865e4b270fdd" group-title="uk" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України
-https://stream-179.surfernetwork.com/vn4r1hp339duv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ2bjRyMWhwMzM5ZHV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ilpvc0VOMVpNUWJPZHRoTHFEZ29PcXciLCJpYXQiOjE3OTI3MDY2NTQsImV4cCI6MTc5MjcwNjcxNH0.7jnr-JIKSPXqGgSbl2beVO00Tixeh5CNu_byvhLGb2o
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-076362358062aaa6" group-title="uk" tvg-country="GB" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-076362358062aaa6" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="GB" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України [MP3 128]
 https://stream.zeno.fm/rc7uyhp339duv
-#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-8e8652abbff7938b" group-title="uk" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України
+#EXTINF:-1 tvg-id="st-radio-free-ukraine-uk-9b79c628ca5eda2c" radio-endpoint-id="ep-8e8652abbff7938b" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-language="uk",Radio Free Ukraine / Радіо Вільної України [MP3 128]
 https://stream.zeno.fm/vn4r1hp339duv
-#EXTINF:-1 tvg-id="st-radio-independence-uk-ec548d40a10236cf" radio-endpoint-id="ep-c8dd9eb052ae02bc" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Independence
+#EXTINF:-1 tvg-id="st-radio-independence-uk-ec548d40a10236cf" radio-endpoint-id="ep-c8dd9eb052ae02bc" radio-codec="mp3" radio-bitrate="96" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Independence [MP3 96]
 http://rad.radio-n.com:8000/
-#EXTINF:-1 tvg-id="st-radio-lux-fm-ukraine-uk-f220b8ff1953f3da" radio-endpoint-id="ep-4739dd3acbc5cbe9" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Lux FM Ukraine [MP3]
-https://icecastlv.luxnet.ua/lux_mp3
-#EXTINF:-1 tvg-id="st-radio-lux-fm-ukraine-uk-f220b8ff1953f3da" radio-endpoint-id="ep-9b251639d2ff23a7" group-title="uk" tvg-country="UA" tvg-language="uk",Радио ЛюксFM
+#EXTINF:-1 tvg-id="st-radio-lux-fm-ukraine-uk-f220b8ff1953f3da" radio-endpoint-id="ep-4739dd3acbc5cbe9" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Люкс [MP3 320]
+http://icecastlv.luxnet.ua/lux_mp3
+#EXTINF:-1 tvg-id="st-radio-lux-fm-ukraine-uk-f220b8ff1953f3da" radio-endpoint-id="ep-9b251639d2ff23a7" radio-codec="aac" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Радио ЛюксFM [AAC 320]
 https://lux.radio.tvstitch.com/kyiv/lux_adv_hd
+#EXTINF:-1 tvg-id="st-radio-m-uk-2eb3cdfd55edf03c" radio-endpoint-id="ep-b9ca0d5972e2719a" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Radio M [AAC 64]
+https://live.radiom.ua/stream
 #EXTINF:-1 tvg-id="st-radio-m-uk-2eb3cdfd55edf03c" radio-endpoint-id="ep-9b76f003808b6e91" radio-codec="mp3" radio-bitrate="320" tvg-logo="https://radiospinner.com/media/logos/180/49280/logo_cm4g3IM0L0.png" group-title="uk" tvg-country="UA" tvg-language="uk",Radio M [MP3 320]
 https://live.radiom.ua/stream_mp3
-#EXTINF:-1 tvg-id="st-radio-malachi-456-ukrainian-uk-a4e19e36d7608d89" radio-endpoint-id="ep-28b76e5d52944ae3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Malachi 456 Ukrainian
+#EXTINF:-1 tvg-id="st-radio-malachi-456-ukrainian-uk-a4e19e36d7608d89" radio-endpoint-id="ep-28b76e5d52944ae3" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Malachi 456 Ukrainian [MP3 128]
 https://stream-177.surfernetwork.com/dec1bft12yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJkZWMxYmZ0MTJ5enV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik1PN0Nwc2hFVGZxY1hDR2xvUy1TMHciLCJpYXQiOjE3OTI3NDg0NjEsImV4cCI6MTc5Mjc0ODUyMX0.VevochJM6Ww50wPDzGdNcrdtmM-HPz0tCLUXOOkomUg
-#EXTINF:-1 tvg-id="st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be" radio-endpoint-id="ep-0510f8dd6adce35d" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Maximum - Ukraine - Kyiv
+#EXTINF:-1 tvg-id="st-radio-malachi-456-ukrainian-uk-a4e19e36d7608d89" radio-endpoint-id="ep-ecf359a56349e3e9" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Malachi 456 Ukrainian [MP3 128]
+https://stream.zeno.fm/dec1bft12yzuv
+#EXTINF:-1 tvg-id="st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be" radio-endpoint-id="ep-0510f8dd6adce35d" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Maximum - Ukraine - Kyiv [AAC 128]
 https://icecast.luxnet.ua/maximum
-#EXTINF:-1 tvg-id="st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be" radio-endpoint-id="ep-6eb3a524df21e218" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Максимум
+#EXTINF:-1 tvg-id="st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be" radio-endpoint-id="ep-6eb3a524df21e218" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Максимум [AAC 128]
 https://lux.radio.tvstitch.com/kyiv/max_adv_sd
-#EXTINF:-1 tvg-id="st-radio-melody-ukraine-uk-cc2414ff254eef08" radio-endpoint-id="ep-1c51ea66ae5b364f" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Melody Ukraine
+#EXTINF:-1 tvg-id="st-radio-melody-ukraine-uk-cc2414ff254eef08" radio-endpoint-id="ep-1c51ea66ae5b364f" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Melody Ukraine [MP3 128]
 http://178.32.146.187:6126/
 #EXTINF:-1 tvg-id="st-radio-miami-uk-0560d6464d71ee40" radio-endpoint-id="ep-98b23cc46c2ae6df" radio-codec="aac" radio-bitrate="125" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/41865434.jpg" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Miami [AAC 125]
 https://01.solumedia.com.ar:9050/stream
-#EXTINF:-1 tvg-id="st-radio-more-ukraine-uk-a8163cfa0c957491" radio-endpoint-id="ep-9f75e167d26f4620" group-title="uk" tvg-country="UA" tvg-language="uk",Radio More Ukraine
+#EXTINF:-1 tvg-id="st-radio-more-ukraine-uk-a8163cfa0c957491" radio-endpoint-id="ep-9f75e167d26f4620" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Radio More Ukraine [MP3 192]
 https://s9.yesstreaming.net:7080/stream
-#EXTINF:-1 tvg-id="st-radio-palais-royal-ukraine-odesa-uk-ed1bdb15b8c5bbfc" radio-endpoint-id="ep-bcbba1f04fd09484" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Palais Royal - Ukraine - Odesa
+#EXTINF:-1 tvg-id="st-radio-palais-royal-ukraine-odesa-uk-ed1bdb15b8c5bbfc" radio-endpoint-id="ep-bcbba1f04fd09484" radio-codec="mp3" radio-bitrate="96" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Palais Royal - Ukraine - Odesa [MP3 96]
 https://globalic.stream:1150/stream
-#EXTINF:-1 tvg-id="st-radio-power-ua-ukraine-ternopil-uk-1a9f6f05063ab21c" radio-endpoint-id="ep-6dfe69b4bbeb8f63" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Power UA - Ukraine - Ternopil
+#EXTINF:-1 tvg-id="st-radio-power-ua-ukraine-ternopil-uk-1a9f6f05063ab21c" radio-endpoint-id="ep-6dfe69b4bbeb8f63" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Power UA - Ukraine - Ternopil [MP3 128]
 https://stream-177.surfernetwork.com/2nbarxy58gruv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIybmJhcnh5NThncnV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImthR1hMVzRFUXBlMXR5MGVRTDZoREEiLCJpYXQiOjE3OTIyNTUwNzEsImV4cCI6MTc5MjI1NTEzMX0.qdM-HA9TJ6WoV4Hw-3Gnlg_ExTmARAzDu4ostKG-16A
-#EXTINF:-1 tvg-id="st-radio-provinciya-ukraine-derazhnya-uk-e92bc5f025271b2a" radio-endpoint-id="ep-b06cffb3ec1099b5" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Provinciya - Ukraine - Derazhnya
+#EXTINF:-1 tvg-id="st-radio-power-ua-ukraine-ternopil-uk-1a9f6f05063ab21c" radio-endpoint-id="ep-dc598f1277ad7273" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Power UA - Ukraine - Ternopil [MP3 128]
+https://stream.zeno.fm/2nbarxy58gruv
+#EXTINF:-1 tvg-id="st-radio-provinciya-ukraine-derazhnya-uk-e92bc5f025271b2a" radio-endpoint-id="ep-b06cffb3ec1099b5" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Provinciya - Ukraine - Derazhnya [MP3 128]
 https://provinciya.stream.laut.fm/provinciya
-#EXTINF:-1 tvg-id="st-radio-sfera-music-eclectic-mix-from-ukraine-uk-eda6de4f8d68c79b" radio-endpoint-id="ep-b5df38ad74944108" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Sfera Music - Eclectic Mix from Ukraine
+#EXTINF:-1 tvg-id="st-radio-sfera-music-eclectic-mix-from-ukraine-uk-eda6de4f8d68c79b" radio-endpoint-id="ep-b5df38ad74944108" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Sfera Music - Eclectic Mix from Ukraine [MP3 128]
 https://radio.radioshansonplus.com:8005/radio
-#EXTINF:-1 tvg-id="st-radio-shanson-uk-3c635c9687b9fb10" radio-endpoint-id="ep-6dd6ad737edba8c8" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Shanson [MP3]
+#EXTINF:-1 tvg-id="st-radio-shanson-uk-3c635c9687b9fb10" radio-endpoint-id="ep-6dd6ad737edba8c8" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Shanson [MP3 256]
 https://cast.brg.ua/newshanson_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-radio-syaivo-ukraine-kolomyya-uk-46390ced1646d333" radio-endpoint-id="ep-c0b831da1fc20f69" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Сяйво [MP3]
+#EXTINF:-1 tvg-id="st-radio-syaivo-ukraine-kolomyya-uk-46390ced1646d333" radio-endpoint-id="ep-c0b831da1fc20f69" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Сяйво [MP3 320]
 https://stream.ntktv.ua/syaivo.mp3
+#EXTINF:-1 tvg-id="st-radio-ton-ukraine-uk-f3a5116b4f03c508" radio-endpoint-id="ep-bf05c44b4b47add8" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="DE" tvg-language="uk",Radio Ton Ukraine [MP3 192]
+https://radioton.stream24.radiohost.de/radioton-popup2_mp3-192?usid=0-0-H-M-V-02&ref=onlineradioboxcom&upd-meta&upd-scheme=https&_art=dD0xNzkzNDI5MTU3JmQ9YzQ1MWQ3NzViOTRhMmY0NjIyOTg
 #EXTINF:-1 tvg-id="st-radio-ton-ukraine-uk-f3a5116b4f03c508" radio-endpoint-id="ep-2c824febd6cdc8d0" radio-codec="mp3" radio-bitrate="192" tvg-logo="https://radiospinner.com/media/logos/180/32281/logo_RWdHhaxHmK.png" group-title="uk" tvg-country="DE" tvg-language="uk",Radio Ton Ukraine [MP3 192]
 https://radioton.stream27.radiohost.de/radioton-popup2_mp3-192?usid=0-0-H-M-V-02&upd-meta&upd-scheme=https&_art=dD0xNzkzNDI4OTM2JmQ9MGYxYzRkZWJkNTRjYmIwZWUyODc
-#EXTINF:-1 tvg-id="st-radio-tysa-ukraine-uzhhorod-uk-86b5b575cc93e4c4" radio-endpoint-id="ep-b87ac282ae58a70c" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Tysa - Ukraine - Uzhhorod [MP3]
+#EXTINF:-1 tvg-id="st-radio-tysa-ukraine-uzhhorod-uk-86b5b575cc93e4c4" radio-endpoint-id="ep-b87ac282ae58a70c" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Tysa - Ukraine - Uzhhorod [MP3 192]
 https://radio.ukr.radio/tysafm-mp3
+#EXTINF:-1 tvg-id="st-radio-uk-54cd00e3fa6352ba" radio-endpoint-id="ep-304b84c21443270c" radio-codec="mp3" radio-bitrate="96" group-title="uk" tvg-country="UA" tvg-language="uk",Радио Пале-Рояль radio [MP3 96]
+https://globalic.stream:1155/stream
 #EXTINF:-1 tvg-id="st-radio-uk-74ee5d168c324fa8" radio-endpoint-id="ep-d8ef41677acf35dc" radio-codec="aac" radio-bitrate="64" tvg-logo="https://radiospinner.com/media/logos/180/49226/logo_276l2jLAdP.png" group-title="uk" tvg-country="UA" tvg-language="uk",Сфера-ФМ Radio [AAC 64]
 https://cdn-br2.live-tv.cloud/sferarvFM/64k/icecast.audio
-#EXTINF:-1 tvg-id="st-radio-ukraine-first-channel-uk-54d5bbed210efa02" radio-endpoint-id="ep-e6d55427ab19a071" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо [MP3]
+#EXTINF:-1 tvg-id="st-radio-uk-c486739059906e8c" radio-endpoint-id="ep-c41fb4f83085979e" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Свежак radio [MP3 128]
+https://listen2.myradio24.com/78532
+#EXTINF:-1 tvg-id="st-radio-ukraine-first-channel-uk-54d5bbed210efa02" radio-endpoint-id="ep-e6d55427ab19a071" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо [MP3 192]
 http://91.218.213.49:8000/ur1-mp3
-#EXTINF:-1 tvg-id="st-radio-ukraine-international-radio-uk-9916f50b03657e6a" radio-endpoint-id="ep-475e13e5f66cfb54" radio-codec="mp3" tvg-logo="https://radiostationslive.com/uploads/2024/01/127.v14.png" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukraine International [MP3]
+#EXTINF:-1 tvg-id="st-radio-ukraine-international-radio-uk-9916f50b03657e6a" radio-endpoint-id="ep-475e13e5f66cfb54" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiostationslive.com/uploads/2024/01/127.v14.png" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukraine International [MP3 128]
 http://radio.nrcu.gov.ua:8000/ur4-mp3-m
-#EXTINF:-1 tvg-id="st-radio-ukraine-second-channel-uk-f6845c8ef56f0562" radio-endpoint-id="ep-9da9b908862cb29a" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukraine - Second channel [MP3]
+#EXTINF:-1 tvg-id="st-radio-ukraine-second-channel-uk-f6845c8ef56f0562" radio-endpoint-id="ep-9da9b908862cb29a" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukraine - Second channel [MP3 192]
 http://91.218.213.49:8000/ur2-mp3
-#EXTINF:-1 tvg-id="st-radio-ukraine-third-channel-uk-9c34fa59769772a8" radio-endpoint-id="ep-3f4655bad7a05b3d" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukraine - Third channel [MP3]
+#EXTINF:-1 tvg-id="st-radio-ukraine-third-channel-uk-9c34fa59769772a8" radio-endpoint-id="ep-3f4655bad7a05b3d" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Ukraine - Third channel [MP3 192]
 http://91.218.213.49:8000/ur3-mp3
-#EXTINF:-1 tvg-id="st-radio-ukrainian-song-uk-44c7da328396ce8a" radio-endpoint-id="ep-31c89ea1ed1565e1" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Українська Пісня
+#EXTINF:-1 tvg-id="st-radio-ukrainian-song-uk-44c7da328396ce8a" radio-endpoint-id="ep-31c89ea1ed1565e1" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Українська Пісня [MP3 128]
 https://listen6.myradio24.com/50904
-#EXTINF:-1 tvg-id="st-radio-voices-from-ukraine-uk-c5d790869ff05e6d" radio-endpoint-id="ep-6d6de38430ba6246" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Voices from Ukraine [MP3]
+#EXTINF:-1 tvg-id="st-radio-voices-from-ukraine-uk-c5d790869ff05e6d" radio-endpoint-id="ep-6d6de38430ba6246" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Voices from Ukraine [MP3 192]
 https://a4.asurahosting.com:8200/radio.mp3
-#EXTINF:-1 tvg-id="st-radio-wanda-fm-ukraine-ukraine-chernivtsi-uk-f9e7ee571de1b7f2" radio-endpoint-id="ep-9817142ac79820e9" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",RADIO VTSU [MP3]
+#EXTINF:-1 tvg-id="st-radio-wanda-fm-ukraine-ukraine-chernivtsi-uk-f9e7ee571de1b7f2" radio-endpoint-id="ep-9817142ac79820e9" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",RADIO VTSU [MP3 128]
 https://icecast.xtvmedia.pp.ua/radiowandafm_hq.mp3
-#EXTINF:-1 tvg-id="st-radio-x-fm-ukraine-uk-3057a3ecfe024315" radio-endpoint-id="ep-381e5a6c294897f6" group-title="uk" tvg-country="UA" tvg-language="uk",Radio X-FM Ukraine
+#EXTINF:-1 tvg-id="st-radio-x-fm-ukraine-uk-3057a3ecfe024315" radio-endpoint-id="ep-381e5a6c294897f6" radio-codec="mp3" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Radio X-FM Ukraine [MP3 64]
 https://stream-177.surfernetwork.com/e0sn71qrzk0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlMHNuNzFxcnprMHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjdHZzl6MUJZU3JlY2czdTNHM25lUmciLCJpYXQiOjE3OTI3NDg0NTAsImV4cCI6MTc5Mjc0ODUxMH0.1bDTWnlM4oEgl5xtA5HVP6VAc9PTvjFYsJbUK6jdt9k
-#EXTINF:-1 tvg-id="st-radio-zolota-epokha-ukraine-uk-eea40df85249edce" radio-endpoint-id="ep-54c2634266a2c386" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Zolota Epokha Ukraine
+#EXTINF:-1 tvg-id="st-radio-x-fm-ukraine-uk-3057a3ecfe024315" radio-endpoint-id="ep-b01aa880220e077d" radio-codec="mp3" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Radio X-FM Ukraine [MP3 64]
+https://stream.zeno.fm/e0sn71qrzk0uv
+#EXTINF:-1 tvg-id="st-radio-zolota-epokha-ukraine-uk-eea40df85249edce" radio-endpoint-id="ep-54c2634266a2c386" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Zolota Epokha Ukraine [MP3 128]
 https://stream-176.surfernetwork.com/9veaf2c5dtzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5dmVhZjJjNWR0enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im9reWItR3o3UlYycjVvQnNFTjctNUEiLCJpYXQiOjE3OTI3NDc3MDksImV4cCI6MTc5Mjc0Nzc2OX0.mYZbu3BcbAID0OGln57rTTdx8H25caIbdZPjXi9m4Lo
-#EXTINF:-1 tvg-id="st-radio-zolota-epokha-ukraine-uk-eea40df85249edce" radio-endpoint-id="ep-0908f39b8395dc4a" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Zolota Epokha Ukraine
+#EXTINF:-1 tvg-id="st-radio-zolota-epokha-ukraine-uk-eea40df85249edce" radio-endpoint-id="ep-0908f39b8395dc4a" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radio Zolota Epokha Ukraine [MP3 128]
 https://stream-176.surfernetwork.com/9veaf2c5dtzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5dmVhZjJjNWR0enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InhnVUp3VjVzU3ctRmNUVzRqSzdaUHciLCJpYXQiOjE3OTI3NDUxNDQsImV4cCI6MTc5Mjc0NTIwNH0.04ZPOuL3fb01RAsLj9dGyW3XH30X7ceG0h8Ua0US76E
+#EXTINF:-1 tvg-id="st-radiolla-uk-70cbf9d1737e140c" radio-endpoint-id="ep-c3d06b8f37031896" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Radiolla [MP3 128]
+https://air.radiolla.com/radiolla.128k.mp3?type=.mp3
 #EXTINF:-1 tvg-id="st-radiolla-uk-70cbf9d1737e140c" radio-endpoint-id="ep-89cb5c36bcd30f33" radio-codec="mp3" radio-bitrate="192" tvg-logo="https://radio.streamitter.com/images/logos/3F1NG7.png" group-title="uk" tvg-country="UA" tvg-language="uk",Radiolla [MP3 192]
 https://air.radiolla.com/radiolla.192k.mp3
-#EXTINF:-1 tvg-id="st-relax-101-5-uk-fb9dcc15bd12f630" radio-endpoint-id="ep-8852b662ce089a5d" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Relax 101.5
+#EXTINF:-1 tvg-id="st-relax-101-5-uk-fb9dcc15bd12f630" radio-endpoint-id="ep-8852b662ce089a5d" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Relax 101.5 [MP3 128]
 https://online.radiorelax.ua/RadioRelax
-#EXTINF:-1 tvg-id="st-relife-0-ukraine-information-local-news-music-po-b7526882cdb65a57" radio-endpoint-id="ep-6cac619a48b95eb0" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",ReLIFE (Решетилівка) - 0 - Ukraine - information - local news - music - pop [MP3]
+#EXTINF:-1 tvg-id="st-relife-0-ukraine-information-local-news-music-po-b7526882cdb65a57" radio-endpoint-id="ep-6cac619a48b95eb0" radio-codec="mp3" radio-bitrate="96" group-title="uk" tvg-country="UA" tvg-language="uk",ReLIFE (Решетилівка) - 0 - Ukraine - information - local news - music - pop [MP3 96]
 https://rfiukraine.ice.infomaniak.ch/rfiukraine-96.mp3
+#EXTINF:-1 tvg-id="st-rock-uk-840ebb26939eb754" radio-endpoint-id="ep-624d1f13d0dcb934" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Rock [AAC 128]
+https://stream-286.surfernetwork.com/r6o4xljca6cvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyNm80eGxqY2E2Y3Z2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkRia3RTSnN1UkpDaUtrN0FjS1VCQmciLCJpYXQiOjE3OTIzMzc2MDQsImV4cCI6MTc5MjMzNzY2NH0.w7_t3nhBCW4MWodv7loDSJK9ZDpoZ3VCq2mBub7-6Go
 #EXTINF:-1 tvg-id="st-rock-uk-840ebb26939eb754" radio-endpoint-id="ep-27db04fd326251a0" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Rock [AAC 128]
 https://stream-286.surfernetwork.com/r6o4xljca6cvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyNm80eGxqY2E2Y3Z2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Il94UV9lSUctUkJHWThHZUhMQm0xLUEiLCJpYXQiOjE3OTIyNTY4ODIsImV4cCI6MTc5MjI1Njk0Mn0.kmvVJRdIbfcvFvJu26zfwi-xIS4-cofAYc_9FtGpV9E
-#EXTINF:-1 tvg-id="st-roks-103-6-uk-c0f11a8891d43000" radio-endpoint-id="ep-c79318291377979c" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо ROKS 103.6
+#EXTINF:-1 tvg-id="st-roks-103-6-uk-c0f11a8891d43000" radio-endpoint-id="ep-c79318291377979c" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо ROKS 103.6 [MP3 128]
 https://online.radioroks.ua/RadioROKS
-#EXTINF:-1 tvg-id="st-rui-radio-ukraine-international-kiev-kyiv-city-u-62cdd87742c3142e" radio-endpoint-id="ep-0564ef465c9ad553" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Україна – Всесвітня служба (RUI – Radio Ukraine International) – Kiev – Kyiv City – UA [MP3]
+#EXTINF:-1 tvg-id="st-rui-radio-ukraine-international-kiev-kyiv-city-u-62cdd87742c3142e" radio-endpoint-id="ep-0564ef465c9ad553" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Україна – Всесвітня служба (RUI – Radio Ukraine International) – Kiev – Kyiv City – UA [MP3 192]
 http://91.218.213.49:8000/ur4-mp3
+#EXTINF:-1 tvg-id="st-s1lhoutte-phonk-fm-uk-cd05c9ce7d62547a" radio-endpoint-id="ep-44f84712388691fa" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",S1lhoutte Phonk FM [MP3 128]
+http://stream-288.surfernetwork.com/71ntub27u18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3MW50dWIyN3UxOHV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im40MVJDQUxIUVpDX0Y0Tmgxa1pVMkEiLCJpYXQiOjE3OTI1NzY2MTMsImV4cCI6MTc5MjU3NjY3M30.ZPahzrbF5grJ6hHAP7mJ1q4TW0NL97ja4hJiB6KiWFs
 #EXTINF:-1 tvg-id="st-s1lhoutte-phonk-fm-uk-cd05c9ce7d62547a" radio-endpoint-id="ep-a192901dca00fbc4" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",S1lhoutte Phonk FM [MP3 128]
-https://stream-288.surfernetwork.com/71ntub27u18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3MW50dWIyN3UxOHV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNHbFVKRGhJUzR1WDFmdy1QQVJBcmciLCJpYXQiOjE3OTIyNTY4ODksImV4cCI6MTc5MjI1Njk0OX0.UFwm-v0x4WsOlKrTyViUm44GjZH-cla6ItSWBu5Lu68
+http://stream-288.surfernetwork.com/71ntub27u18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3MW50dWIyN3UxOHV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNHbFVKRGhJUzR1WDFmdy1QQVJBcmciLCJpYXQiOjE3OTIyNTY4ODksImV4cCI6MTc5MjI1Njk0OX0.UFwm-v0x4WsOlKrTyViUm44GjZH-cla6ItSWBu5Lu68
 #EXTINF:-1 tvg-id="st-smart-zeros-uk-6f629a08b2ee8cee" radio-endpoint-id="ep-ab8330ba47227ae2" radio-codec="mp3" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Smart Zeros [MP3 64]
 https://s61.radiolize.com//radio//8000//radio.mp3
-#EXTINF:-1 tvg-id="st-soulful-chanson-from-ukraine-uk-7c2b4d6cfe070b51" radio-endpoint-id="ep-a224dd58c737d02c" tvg-logo="https://radiospinner.com/media/logos/180/49244/logo_geAGUcJ5Ya.png" group-title="uk" tvg-country="UA" tvg-language="uk",&quot;Шансон Плюс&quot; Radio
+#EXTINF:-1 tvg-id="st-smart-zeros-uk-6f629a08b2ee8cee" radio-endpoint-id="ep-ea7aad4a7e2d8c96" radio-codec="mp3" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Smart Zeros [MP3 64]
+https://s61.radiolize.com/radio/8000/radio.mp3
+#EXTINF:-1 tvg-id="st-soulful-chanson-from-ukraine-uk-7c2b4d6cfe070b51" radio-endpoint-id="ep-a224dd58c737d02c" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/49244/logo_geAGUcJ5Ya.png" group-title="uk" tvg-country="UA" tvg-language="uk",\"Шансон Плюс\" Radio [MP3 128]
 https://radio.radioshansonplus.com:8055/radio
 #EXTINF:-1 tvg-id="st-star-fm-104-0-fm-uk-98d6cd7680c085d6" radio-endpoint-id="ep-8aec64eec90273a4" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Star FM 104.0 FM [AAC 48]
 https://23153.live.streamtheworld.com/STARFM_AAC48.aac
-#EXTINF:-1 tvg-id="st-sun-fm-gold-uk-e60f2a03211305d5" radio-endpoint-id="ep-8ed5bf0ec7d02096" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM Gold
+#EXTINF:-1 tvg-id="st-sun-fm-gold-uk-e60f2a03211305d5" radio-endpoint-id="ep-582ef7eef66c9384" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM Gold [AAC 64]
+https://ec5.yesstreaming.net:2590/stream
+#EXTINF:-1 tvg-id="st-sun-fm-gold-uk-e60f2a03211305d5" radio-endpoint-id="ep-8ed5bf0ec7d02096" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM Gold [AAC 64]
 https://stream.sunfmua.com:8000/gold
-#EXTINF:-1 tvg-id="st-sun-fm-rock-kiev-kyiv-city-ua-uk-e792a691cc4e2b00" radio-endpoint-id="ep-edc207262928cd7d" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM Rock – Kiev – Kyiv City – UA
+#EXTINF:-1 tvg-id="st-sun-fm-rock-kiev-kyiv-city-ua-uk-e792a691cc4e2b00" radio-endpoint-id="ep-edc207262928cd7d" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM Rock – Kiev – Kyiv City – UA [AAC 64]
 https://stream.sunfmua.com:8000/rock
-#EXTINF:-1 tvg-id="st-sun-fm-ukraine-uk-30e1455c9bde657e" radio-endpoint-id="ep-8c0109469185c003" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM UKRAINE
+#EXTINF:-1 tvg-id="st-sun-fm-ukraine-uk-30e1455c9bde657e" radio-endpoint-id="ep-8c0109469185c003" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM UKRAINE [AAC 64]
 https://ec5.yesstreaming.net:2225/stream
-#EXTINF:-1 tvg-id="st-sun-fm-ukraine-uk-30e1455c9bde657e" radio-endpoint-id="ep-a9fb0f9a272eab17" group-title="uk" tvg-country="UA" tvg-language="uk",SUN FM Ukraine
+#EXTINF:-1 tvg-id="st-sun-fm-ukraine-uk-30e1455c9bde657e" radio-endpoint-id="ep-a9fb0f9a272eab17" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Sun FM [AAC 64]
 https://stream.sunfmua.com/live
-#EXTINF:-1 tvg-id="st-sunfm-rock-uk-59282c659c3f866f" radio-endpoint-id="ep-57cc2aa1762732fc" group-title="uk" tvg-country="UA" tvg-language="uk",Южное радио - SunFM Rock
+#EXTINF:-1 tvg-id="st-sunfm-rock-uk-59282c659c3f866f" radio-endpoint-id="ep-57cc2aa1762732fc" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Южное радио - SunFM Rock [AAC 64]
 https://ec5.yesstreaming.net:3650/stream
-#EXTINF:-1 tvg-id="st-sunfm-ukraine-uk-d30de2bb06e5e41e" radio-endpoint-id="ep-113e18b9238f6c47" group-title="uk" tvg-country="UA" tvg-language="uk",SunFM Ukraine
+#EXTINF:-1 tvg-id="st-sunfm-ukraine-uk-d30de2bb06e5e41e" radio-endpoint-id="ep-113e18b9238f6c47" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",SunFM Ukraine [AAC 64]
 https://stream.sunfmua.com:8000/sunfm
 #EXTINF:-1 tvg-id="st-svitle-uk-6de48b3c6d1e4b6e" radio-endpoint-id="ep-6c1f80f14730cef2" radio-codec="hls" group-title="uk" tvg-country="UA" tvg-language="uk",Svitle [HLS]
 https://online.svitle.org/hls/svitle/default.m3u8
-#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-f3d537c38bf7f2bd" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN
+#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-f3d537c38bf7f2bd" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN [MP3 128]
 https://laut.fm/topradio
-#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-e392932c3eadbc48" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN
+#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-e392932c3eadbc48" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN [MP3 128]
 https://topradio.stream.laut.fm/topradio?t302=2026-10-18_20-12-45&uuid=44e09993-b5c4-df08-6ff2-77e5f548c04d
-#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-8f4c11581f5de49b" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN
+#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-8f4c11581f5de49b" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN [MP3 128]
 https://topradio.stream.laut.fm/topradio?t302=2026-10-27_01-13-59&uuid=6701604a-4657-e114-3e1e-72bd134a6cee
-#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-99e4891225ac1aac" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN
+#EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-99e4891225ac1aac" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN [MP3 128]
 https://topradio.stream.laut.fm/topradio?uuid=55a1b245-b311-e7ac-dd02-033398db1684&t302=2026-10-21_11-01-42
-#EXTINF:-1 tvg-id="st-trance-is-star-radio-uk-846a64cdc2ea5074" radio-endpoint-id="ep-9017beb8057dd58f" group-title="uk" tvg-country="UA" tvg-language="uk",TRANCE IS STAR RADIO
+#EXTINF:-1 tvg-id="st-trance-is-star-radio-uk-846a64cdc2ea5074" radio-endpoint-id="ep-9017beb8057dd58f" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",TRANCE IS STAR RADIO [MP3 320]
 https://listen2.myradio24.com/tisradio
-#EXTINF:-1 tvg-id="st-trans-world-radio-ukraine-192-ukraine-uk-9bd0d19150cf2a20" radio-endpoint-id="ep-40f403ad2bb010b9" group-title="uk" tvg-country="UA" tvg-language="uk",Trans World Radio Ukraine - 192 - Ukraine -
+#EXTINF:-1 tvg-id="st-trans-world-radio-ukraine-192-ukraine-uk-9bd0d19150cf2a20" radio-endpoint-id="ep-40f403ad2bb010b9" group-title="uk" tvg-country="UA" tvg-language="uk",Trans World Radio Ukraine - 192 - Ukraine
 https://eclipse-radio.eclipse-streaming.co.za/public/transworldradioukraine/playlist.pls
-#EXTINF:-1 tvg-id="st-true-black-metal-radio-ukraine-kharkiv-uk-b6a08d7a096286c8" radio-endpoint-id="ep-618194971f6700be" group-title="uk" tvg-country="UA" tvg-language="uk",True Black Metal Radio - Ukraine - Kharkiv
+#EXTINF:-1 tvg-id="st-true-black-metal-radio-ukraine-kharkiv-uk-b6a08d7a096286c8" radio-endpoint-id="ep-618194971f6700be" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",True Black Metal Radio - Ukraine - Kharkiv [MP3 128]
 https://trueblackmetalradio.com:666/radio
-#EXTINF:-1 tvg-id="st-tunemofm-dance-beats-from-ukraine-uk-f3f969bd0f8ca99d" radio-endpoint-id="ep-f5822f5902ce07c3" group-title="uk" tvg-country="UA" tvg-language="uk",Radio TunemoFM
+#EXTINF:-1 tvg-id="st-tunemofm-dance-beats-from-ukraine-uk-f3f969bd0f8ca99d" radio-endpoint-id="ep-f5822f5902ce07c3" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",Radio TunemoFM [MP3 256]
 https://listen1.myradio24.com/tunemofm
-#EXTINF:-1 tvg-id="st-tunemofm-dance-beats-from-ukraine-uk-f3f969bd0f8ca99d" radio-endpoint-id="ep-7615987664e7bf5f" group-title="uk" tvg-country="UA" tvg-language="uk",TunemoFM - Dance Beats from Ukraine
+#EXTINF:-1 tvg-id="st-tunemofm-dance-beats-from-ukraine-uk-f3f969bd0f8ca99d" radio-endpoint-id="ep-7615987664e7bf5f" radio-codec="mp3" radio-bitrate="256" tvg-logo="https://radiospinner.com/media/logos/180/49225/logo_FmuiRO9nvk.png" group-title="uk" tvg-country="UA" tvg-language="uk",TunemoFM Radio [MP3 256]
 https://myradio24.org/tunemofm
-#EXTINF:-1 tvg-id="st-ua-bukovina-91-8-fm-ukraine-chernivtsi-uk-9c379b67ddcc587e" radio-endpoint-id="ep-91afbfe3de9b886b" radio-codec="mp3" tvg-logo="https://radiospinner.com/media/logos/180/49015/logo_oLrcUAZuG7.png" group-title="uk" tvg-country="UA" tvg-language="uk",UA: Українське радіо. Буковина [MP3]
+#EXTINF:-1 tvg-id="st-ua-bukovina-91-8-fm-ukraine-chernivtsi-uk-9c379b67ddcc587e" radio-endpoint-id="ep-91afbfe3de9b886b" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/49015/logo_oLrcUAZuG7.png" group-title="uk" tvg-country="UA" tvg-language="uk",UA: Українське радіо. Буковина [MP3 128]
 https://radio.ukr.radio/ur1-cv-mp3-m
-#EXTINF:-1 tvg-id="st-ua-odesa-70-52-fm-ukraine-odesa-uk-30a99d5a571b675a" radio-endpoint-id="ep-da62eb263f20e65c" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",UA:Odesa 70.52 FM - Ukraine - Odesa [MP3]
+#EXTINF:-1 tvg-id="st-ua-odesa-70-52-fm-ukraine-odesa-uk-30a99d5a571b675a" radio-endpoint-id="ep-da62eb263f20e65c" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",UA:Odesa 70.52 FM - Ukraine - Odesa [MP3 128]
 https://radio.ukr.radio/ur1-od-mp3-m
-#EXTINF:-1 tvg-id="st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118" radio-endpoint-id="ep-93a17a180a6f7c3f" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо [MP3]
+#EXTINF:-1 tvg-id="st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118" radio-endpoint-id="ep-93a17a180a6f7c3f" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо [MP3 192]
 https://radio.ukr.radio/ur1-mp3
-#EXTINF:-1 tvg-id="st-ua-radio-ukraine-international-ur4-uk-2d0612246322f309" radio-endpoint-id="ep-b9de4a9789c24abc" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",UA: Radio Ukraine International – UR4 [MP3]
+#EXTINF:-1 tvg-id="st-ua-radio-ukraine-international-ur4-uk-2d0612246322f309" radio-endpoint-id="ep-b9de4a9789c24abc" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",UA: Radio Ukraine International – UR4 [MP3 192]
 http://radio.nrcu.gov.ua:8000/ur4-mp3
-#EXTINF:-1 tvg-id="st-ua-radio-voice-of-kyiv-ukraine-kyiv-uk-977cc67f13eafd37" radio-endpoint-id="ep-a2da563eba537d66" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",UA Radio Voice of Kyiv - Ukraine - Kyiv [MP3]
+#EXTINF:-1 tvg-id="st-ua-radio-voice-of-kyiv-ukraine-kyiv-uk-977cc67f13eafd37" radio-endpoint-id="ep-a2da563eba537d66" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",UA Radio Voice of Kyiv - Ukraine - Kyiv [MP3 192]
 https://radio.ukr.radio/ur1-kyiv-mp3
+#EXTINF:-1 tvg-id="st-ua-uk-ad801e667b899b38" radio-endpoint-id="ep-4ac897bccde97d54" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Інді.UA [MP3 128]
+https://768260.radio.tvstitch.com/radio.mp3?station=radioindieua&source=aHR0cDovL29ubGluZS5yYWRpb3BsYXllci51YS9SYWRpb0luZGllVUE%3D
 #EXTINF:-1 tvg-id="st-ua-uk-dcb26abdbb810f7a" radio-endpoint-id="ep-9eb5b71fa71fbe44" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/49040/logo_m4EF6YOHu7.png" group-title="uk" tvg-country="UA" tvg-language="uk",UA: Українське радіо. Тернопіль [MP3 128]
 https://radio.ukr.radio/ur1-te-mp3-m
-#EXTINF:-1 tvg-id="st-ua-vinnytsia-88-6-fm-ukraine-vinnytsia-uk-e345878af4cce03f" radio-endpoint-id="ep-e9ba718be946cd0f" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",UA:Vinnytsia 88.6 FM - Ukraine - Vinnytsia [MP3]
+#EXTINF:-1 tvg-id="st-ua-vinnytsia-88-6-fm-ukraine-vinnytsia-uk-e345878af4cce03f" radio-endpoint-id="ep-e9ba718be946cd0f" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",UA:Vinnytsia 88.6 FM - Ukraine - Vinnytsia [MP3 128]
 https://radio.ukr.radio/ur1-vn-mp3-m
-#EXTINF:-1 tvg-id="st-uk-12ceea2d13ab9180" radio-endpoint-id="ep-e3a3be920afd64d3" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiostationslive.com/uploads/2024/01/126.v12.png" group-title="uk" tvg-country="UA" tvg-language="uk",Третій канал \"Культура\" [MP3 128]
+#EXTINF:-1 tvg-id="st-uk-027570475b6b3299" radio-endpoint-id="ep-aff9e1b4185e6463" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо Тернопіль [AAC 48]
+https://radio.ukr.radio/ur1-te-aacplus
+#EXTINF:-1 tvg-id="st-uk-03307d3908fecee4" radio-endpoint-id="ep-2b9896a73eb9e777" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",РАДІОПІХОТА [AAC 64]
+https://online.pihota.fm/listen/radio/aac64
+#EXTINF:-1 tvg-id="st-uk-06b40095340f0bcb" radio-endpoint-id="ep-cf9fdd056e45635f" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо Харків [AAC 48]
+https://radio.ukr.radio/ur1-kh-aacplus
+#EXTINF:-1 tvg-id="st-uk-12ceea2d13ab9180" radio-endpoint-id="ep-b16ec0eeb4ca1dc5" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Третій канал \"Культура\" [MP3 128]
+http://radio.nrcu.gov.ua:8000/ur3-mp3-m
+#EXTINF:-1 tvg-id="st-uk-12ceea2d13ab9180" radio-endpoint-id="ep-e3a3be920afd64d3" radio-codec="mp3" tvg-logo="https://radiostationslive.com/uploads/2024/01/126.v12.png" group-title="uk" tvg-country="UA" tvg-language="uk",Третій канал \"Культура\" [MP3]
 https://radio3.ukr.radio/ur3-mp3-m
+#EXTINF:-1 tvg-id="st-uk-1923aa450fe516b2" radio-endpoint-id="ep-3ef0d4b3cae8eae3" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Перше міське радіо [MP3 128]
+https://tavr.tvstitch.com/RadioIndieUA
+#EXTINF:-1 tvg-id="st-uk-1cf312c1b1fbb1f8" radio-endpoint-id="ep-6ff8375da030abe7" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Люкс ФМ – Золоті хіти [AAC 128]
+https://lux.radio.tvstitch.com/zoloti-hiti-sd
+#EXTINF:-1 tvg-id="st-uk-1e72e971535202d1" radio-endpoint-id="ep-2be4126ac0ff2be8" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо Миколаїв [AAC 48]
+https://radio.ukr.radio/ur1-mk-aacplus
 #EXTINF:-1 tvg-id="st-uk-3ad157e79a8b0776" radio-endpoint-id="ep-3c4964dcac2ed6c0" radio-codec="aac" radio-bitrate="64" tvg-logo="https://radiostationslive.com/uploads/2024/01/128065.v6.png" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо «Сільпо» [AAC 64]
 https://stream.radio.silpo.ua/silpo
-#EXTINF:-1 tvg-id="st-uk-6865093f60cec6e3" radio-endpoint-id="ep-85ed921ba4b4aa4e" group-title="uk" tvg-country="UA" tvg-language="uk",Хіт ФМ Українські хіти
+#EXTINF:-1 tvg-id="st-uk-4e59c1a9c2a7984e" radio-endpoint-id="ep-ef4c041365fd67cd" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Українська Пісня [MP3 128]
+https://listen2.myradio24.com/50904
+#EXTINF:-1 tvg-id="st-uk-52acc3c44bf42139" radio-endpoint-id="ep-7e70ea9890879b99" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Гуляй Радіо [MP3 128]
+https://768260.radio.tvstitch.com/radio.mp3?station=guliayradio&source=aHR0cDovL29ubGluZS5yYWRpb3BsYXllci51YS9HdWxpYXlSYWRpbw%3D%3D
+#EXTINF:-1 tvg-id="st-uk-564259f34bd03c9d" radio-endpoint-id="ep-47b7df8ace4c3805" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо Рось [AAC 48]
+https://radio.ukr.radio/ur1-ck-aacplus
+#EXTINF:-1 tvg-id="st-uk-5ae22db4270a4be2" radio-endpoint-id="ep-25d4faf93678303b" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Радио СВЕТ [AAC 64]
+https://s4.radio.co/s052c88338/low
+#EXTINF:-1 tvg-id="st-uk-5b9265651ae837fd" radio-endpoint-id="ep-349a0c51bfdef3fc" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Всемирное Одесское радио [MP3 128]
+https://listen1.myradio24.com/odesradio
+#EXTINF:-1 tvg-id="st-uk-5b9265651ae837fd" radio-endpoint-id="ep-4abbce4505600b1a" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Всемирное Одесское радио [MP3 128]
+https://listen6.myradio24.com/odesradio
+#EXTINF:-1 tvg-id="st-uk-6865093f60cec6e3" radio-endpoint-id="ep-85ed921ba4b4aa4e" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Хіт ФМ Українські хіти [MP3 128]
 https://online.hitfm.ua/HitFM_Ukr
+#EXTINF:-1 tvg-id="st-uk-6d264eb5b5b3d4a4" radio-endpoint-id="ep-7bd0d4b9497615d2" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Ретро [MP3 192]
+https://listen1.myradio24.com/5967
+#EXTINF:-1 tvg-id="st-uk-6e25025bb68f0a6f" radio-endpoint-id="ep-94a984972027694a" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо Лтава [AAC 48]
+https://radio.ukr.radio/ur1-pl-aacplus
+#EXTINF:-1 tvg-id="st-uk-88e0fa182070ed43" radio-endpoint-id="ep-72fbb4d66e34ab4d" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",навала [MP3 320]
+https://listen1.myradio24.com/9857
 #EXTINF:-1 tvg-id="st-uk-88e0fa182070ed43" radio-endpoint-id="ep-352c65d89226bbbc" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",навала [MP3 320]
 https://listen5.myradio24.com/9857
+#EXTINF:-1 tvg-id="st-uk-89cd80ae7a667eb7" radio-endpoint-id="ep-5b7ac752f95844d5" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо Ужгород [AAC 48]
+https://radio.ukr.radio/ur1-uz-aacplus
 #EXTINF:-1 tvg-id="st-uk-8af9415f0703e892" radio-endpoint-id="ep-7278cb339f1e7d54" radio-codec="mp3" radio-bitrate="192" tvg-logo="https://radiostationslive.com/uploads/2024/01/129862.png" group-title="uk" tvg-country="UA" tvg-language="uk",Голос надії [MP3 192]
 https://s4.radio.co/s052c88338/listen
-#EXTINF:-1 tvg-id="st-uk-94af1d9d0337e829" radio-endpoint-id="ep-de4a9e63d976435a" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо КРИВБАС
+#EXTINF:-1 tvg-id="st-uk-94af1d9d0337e829" radio-endpoint-id="ep-de4a9e63d976435a" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо КРИВБАС [MP3 320]
 https://onair.kryvbas.fm/RadioKryvbas
+#EXTINF:-1 tvg-id="st-uk-9784ac60a11a3bdf" radio-endpoint-id="ep-9de44bf9e3944f2a" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо «РЕЙД» [MP3 192]
+https://a9.asurahosting.com:7390/radio.mp3
+#EXTINF:-1 tvg-id="st-uk-9c98d8ec168a46d6" radio-endpoint-id="ep-f28265012a8b10c8" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Люкс ФМ – Українські хіти [AAC 128]
+https://lux.radio.tvstitch.com/ukrayinski-hiti-sd
 #EXTINF:-1 tvg-id="st-uk-9e0126389d05a861" radio-endpoint-id="ep-711ebfe298d0d2dc" radio-codec="mp3" radio-bitrate="192" tvg-logo="https://d371i8ihhgym7w.cloudfront.net/60602835.png" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Лампа [MP3 192]
 https://cast.gossdhosting.com/listen/radio_lampa/radio.mp3
-#EXTINF:-1 tvg-id="st-uk-a0c5a97f217256e1" radio-endpoint-id="ep-1f528c666f77b4bc" group-title="uk" tvg-country="UA" tvg-language="uk",Твоє радіо
+#EXTINF:-1 tvg-id="st-uk-9fe0153ecfb1dbef" radio-endpoint-id="ep-60b2cf5dbee1acb5" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Люкс ФМ – Сучасні хіти [AAC 128]
+https://lux.radio.tvstitch.com/suchasni-hiti-sd
+#EXTINF:-1 tvg-id="st-uk-a0c5a97f217256e1" radio-endpoint-id="ep-1f528c666f77b4bc" radio-codec="aac" radio-bitrate="80" group-title="uk" tvg-country="UA" tvg-language="uk",Твоє радіо [AAC 80]
 https://complex.in.ua/tvoeRadio
-#EXTINF:-1 tvg-id="st-uk-a36bb7eb2e228ed1" radio-endpoint-id="ep-63c78dea9d0c5c23" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Байрактар
+#EXTINF:-1 tvg-id="st-uk-a36bb7eb2e228ed1" radio-endpoint-id="ep-63c78dea9d0c5c23" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Байрактар [MP3 128]
 https://online.radiobayraktar.ua/RadioBayraktar
-#EXTINF:-1 tvg-id="st-uk-a5432665fe938ec1" radio-endpoint-id="ep-267defe443151780" group-title="uk" tvg-country="UA" tvg-language="uk",Респект
+#EXTINF:-1 tvg-id="st-uk-a36bb7eb2e228ed1" radio-endpoint-id="ep-58ad69e023de2188" radio-codec="aac" radio-bitrate="112" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Байрактар [AAC 112]
+https://stream-287.surfernetwork.com/hp982vcpsuhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJocDk4MnZjcHN1aHZ2IiwiaG9zdCI6InN0cmVhbS0yODcuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im9sQTMyWFVrVHBxN2V5QnRtM2E3N2ciLCJpYXQiOjE3OTI3NDUxNDMsImV4cCI6MTc5Mjc0NTIwM30.aYgwqvuO036Bk_-41GRqKtO8teiYpL68hBjRMM8St4Y
+#EXTINF:-1 tvg-id="st-uk-a5432665fe938ec1" radio-endpoint-id="ep-267defe443151780" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Респект [MP3 320]
 https://listen6.myradio24.com/95451
-#EXTINF:-1 tvg-id="st-uk-c1cc3e492670f1f8" radio-endpoint-id="ep-96f618751007c54f" radio-codec="mp3" radio-bitrate="256" tvg-logo="https://radiospinner.com/media/logos/180/48960/logo_I18ut1uyBr.png" group-title="uk" tvg-country="UA" tvg-language="uk",Улюблене радіо [MP3 256]
+#EXTINF:-1 tvg-id="st-uk-c1cc3e492670f1f8" radio-endpoint-id="ep-132aa1c197182e0a" radio-codec="mp3" radio-bitrate="320" tvg-logo="https://radiospinner.com/media/logos/180/49061/logo_he6KvtOvHZ.png" group-title="uk" tvg-country="UA" tvg-language="uk",Улюблене радіо [MP3 320]
+https://listen1.myradio24.com/ulyublene
+#EXTINF:-1 tvg-id="st-uk-c1cc3e492670f1f8" radio-endpoint-id="ep-96f618751007c54f" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/48960/logo_I18ut1uyBr.png" group-title="uk" tvg-country="UA" tvg-language="uk",Улюблене радіо [MP3 128]
 https://listen2.myradio24.com/ulyublene2
-#EXTINF:-1 tvg-id="st-uk-e1ae1f6b9311ea45" radio-endpoint-id="ep-b04d0558c642f351" group-title="uk" tvg-country="UA" tvg-language="uk",Звичайне україномовне радіо
+#EXTINF:-1 tvg-id="st-uk-cd3eefdaf7bad960" radio-endpoint-id="ep-88913a0d0a470feb" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Рибалка [MP3 128]
+https://listen1.myradio24.com/rybalkafm
+#EXTINF:-1 tvg-id="st-uk-d2ae184988e3d4af" radio-endpoint-id="ep-3649374de71ca5cb" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Радио Барабан [MP3 192]
+https://c15.radioboss.fm:18306/stream
+#EXTINF:-1 tvg-id="st-uk-e1ae1f6b9311ea45" radio-endpoint-id="ep-b04d0558c642f351" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Звичайне україномовне радіо [MP3 128]
 https://whsh4u-panel.com/proxy/yvlxzzdx?mp=/stream
-#EXTINF:-1 tvg-id="st-uk-e84260e7d115ef3b" radio-endpoint-id="ep-a87917d930666687" group-title="uk" tvg-country="UA" tvg-language="uk",Буковинська Хвиля
+#EXTINF:-1 tvg-id="st-uk-e1be1d7fef3c72b4" radio-endpoint-id="ep-aa2172f9d8c93f1a" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо ПТРК [MP3 192]
+https://service.ptrk.tv:8443/PTRK
+#EXTINF:-1 tvg-id="st-uk-e84260e7d115ef3b" radio-endpoint-id="ep-9521f6cdb70432e3" radio-codec="ogg" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Буковинська Хвиля [OGG 128]
+http://100.cv.ua:8000/stream
+#EXTINF:-1 tvg-id="st-uk-e84260e7d115ef3b" radio-endpoint-id="ep-a87917d930666687" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Буковинська Хвиля [MP3 128]
 https://100.cv.ua:8443/play
-#EXTINF:-1 tvg-id="st-uk-e991b9153821d207" radio-endpoint-id="ep-1b2d5e08e99bdd1e" group-title="uk" tvg-country="UA" tvg-language="uk",Єдині новини
+#EXTINF:-1 tvg-id="st-uk-e991b9153821d207" radio-endpoint-id="ep-1b2d5e08e99bdd1e" radio-codec="mp3" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Єдині новини [MP3 64]
 https://online-news.radioplayer.ua/RadioNews
-#EXTINF:-1 tvg-id="st-uk-f1a9ddab1926aac5" radio-endpoint-id="ep-c809abfb993cc6f4" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Бізнес Радіо [MP3]
+#EXTINF:-1 tvg-id="st-uk-f1a9ddab1926aac5" radio-endpoint-id="ep-c809abfb993cc6f4" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",Бізнес Радіо [MP3 256]
 https://cast.brg.ua/businessradio_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-uk-f79e91b1e2fe2044" radio-endpoint-id="ep-9d585a96ac30fecc" group-title="uk" tvg-country="UA" tvg-language="uk",Вежа
+#EXTINF:-1 tvg-id="st-uk-f1a9ddab1926aac5" radio-endpoint-id="ep-7e7dd143030faf31" radio-codec="mp3" radio-bitrate="160" group-title="uk" tvg-country="UA" tvg-language="uk",Бізнес Радіо [MP3 160]
+https://cast.fex.net/bfm_l
+#EXTINF:-1 tvg-id="st-uk-f79e91b1e2fe2044" radio-endpoint-id="ep-9d585a96ac30fecc" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Вежа [MP3 320]
 https://listen6.myradio24.com/69829
-#EXTINF:-1 tvg-id="st-ukraine-kharkiv-uk-d84526fbdb632e2e" radio-endpoint-id="ep-007130d772853f3f" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Накипіло / Radio Nakypilo
+#EXTINF:-1 tvg-id="st-uk-fa354b10d2fb8728" radio-endpoint-id="ep-a92edc87e137b002" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Культура [MP3 192]
+https://radio.ukr.radio/ur3-mp3
+#EXTINF:-1 tvg-id="st-ukraine-kharkiv-uk-d84526fbdb632e2e" radio-endpoint-id="ep-007130d772853f3f" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Накипіло / Radio Nakypilo [MP3 320]
 https://radiostream.nakypilo.ua/full
-#EXTINF:-1 tvg-id="st-ukraine-vinnytsia-uk-9627bf214620e5d0" radio-endpoint-id="ep-75fe628a440a35d9" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо - Ukraine - Vinnytsia [MP3]
+#EXTINF:-1 tvg-id="st-ukraine-vinnytsia-uk-9627bf214620e5d0" radio-endpoint-id="ep-75fe628a440a35d9" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо - Ukraine - Vinnytsia [MP3 192]
 https://radio.ukr.radio/ur1-vn-mp3
-#EXTINF:-1 tvg-id="st-ukrainian-radio-ltava-uk-b48feb1174a3c4db" radio-endpoint-id="ep-6d25331156999950" radio-codec="aac" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian radio Ltava [AAC]
+#EXTINF:-1 tvg-id="st-ukrainian-radio-ltava-uk-b48feb1174a3c4db" radio-endpoint-id="ep-6d25331156999950" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian radio Ltava [AAC 48]
 http://radio.nrcu.gov.ua:8000/ur1-pl-aacplus
-#EXTINF:-1 tvg-id="st-ukrainian-radio-ltava-uk-b48feb1174a3c4db" radio-endpoint-id="ep-a759f9e97d7ddc65" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian radio Ltava [MP3]
+#EXTINF:-1 tvg-id="st-ukrainian-radio-ltava-uk-b48feb1174a3c4db" radio-endpoint-id="ep-a759f9e97d7ddc65" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian radio Ltava [MP3 192]
 http://radio.nrcu.gov.ua:8000/ur1-pl-mp3
-#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-b4207e81bf04a195" radio-codec="mp3" tvg-logo="https://radiostationslive.com/uploads/2024/01/129503.v1.png" group-title="uk" tvg-country="UA" tvg-language="uk",Радіоточка [MP3]
+#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-b4207e81bf04a195" radio-codec="mp3" radio-bitrate="192" tvg-logo="https://radiostationslive.com/uploads/2024/01/129503.v1.png" group-title="uk" tvg-country="UA" tvg-language="uk",Радіоточка [MP3 192]
 https://radio.ukr.radio/ur5-mp3
-#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-02456ff412506388" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian Radio
+#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-02456ff412506388" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian Radio [AAC 48]
 https://stream.rcast.net/251686
-#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-298d3239b544b856" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian Radio
+#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-298d3239b544b856" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian Radio [MP3 192]
 https://stream.rcast.net/254011
-#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-3fd0a765865230c8" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian Radio
+#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-3fd0a765865230c8" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian Radio [MP3 192]
 https://stream.rcast.net/254949
-#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-cebce743abf4bcaa" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian Radio
+#EXTINF:-1 tvg-id="st-ukrainian-radio-uk-3d21bb72079c8252" radio-endpoint-id="ep-cebce743abf4bcaa" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Ukrainian Radio [MP3 128]
 https://stream.zeno.fm/4xv9znrycg0uv
-#EXTINF:-1 tvg-id="st-ur4-radio-ukraine-international-uk-a5506c57169bf0ff" radio-endpoint-id="ep-4e4811179a5d221d" group-title="uk" tvg-country="UA" tvg-language="uk",UR4 - Radio Ukraine International
+#EXTINF:-1 tvg-id="st-ur4-radio-ukraine-international-uk-a5506c57169bf0ff" radio-endpoint-id="ep-4e4811179a5d221d" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",UR4 - Radio Ukraine International [MP3 128]
 http://stream.urbanspaceradio.com:8000/urban-space-radio
-#EXTINF:-1 tvg-id="st-vintage-radio-ukraine-uk-ac711bbea037512e" radio-endpoint-id="ep-420d95480a1afa0f" group-title="uk" tvg-country="UA" tvg-language="uk",Vintage Radio Ukraine
+#EXTINF:-1 tvg-id="st-vintage-radio-ukraine-uk-ac711bbea037512e" radio-endpoint-id="ep-420d95480a1afa0f" radio-codec="mp3" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Vintage Radio Ukraine [MP3 64]
 https://stream-178.surfernetwork.com/xghp3v1ugpeuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4Z2hwM3YxdWdwZXV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlZVQjRkbFdhVEQ2dEhoZWVIa2VwY3ciLCJpYXQiOjE3OTI0NDkyMzksImV4cCI6MTc5MjQ0OTI5OX0.ZoxWEvox2kWElqHTr-aQNe22tV4TF4gJ8lEvpgyve3s
-#EXTINF:-1 tvg-id="st-vintage-radio-ukraine-uk-ac711bbea037512e" radio-endpoint-id="ep-6c5ac20a0deeb23d" group-title="uk" tvg-country="UA" tvg-language="uk",Vintage Radio Ukraine
+#EXTINF:-1 tvg-id="st-vintage-radio-ukraine-uk-ac711bbea037512e" radio-endpoint-id="ep-6c5ac20a0deeb23d" radio-codec="mp3" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Vintage Radio Ukraine [MP3 64]
 https://stream-178.surfernetwork.com/xghp3v1ugpeuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4Z2hwM3YxdWdwZXV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImhfZVNIM0RzVDl5RnZRUzFJc2Y4RHciLCJpYXQiOjE3OTI1Nzg2MDQsImV4cCI6MTc5MjU3ODY2NH0.HOxbZ716ZpSYpAxVX-b3afmn25Fwfldt6JgGjvfWNCE
-#EXTINF:-1 tvg-id="st-zakar-pattya-101-9-fm-101-9-fm-kharkiv-kharkivs--92c83b7816c2779d" radio-endpoint-id="ep-e90892348efae27c" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Zakar Pattya 101.9 FM – 101.9 FM – Kharkiv – Kharkivs’ka Oblast’ – UA [MP3]
+#EXTINF:-1 tvg-id="st-yuppi-uk-051ff2e9cd5e3533" radio-endpoint-id="ep-36e15880955e4fc6" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Информатор ФМ - Yuppi! [MP3 128]
+https://main.inf.fm:8103/;
+#EXTINF:-1 tvg-id="st-zakar-pattya-101-9-fm-101-9-fm-kharkiv-kharkivs--92c83b7816c2779d" radio-endpoint-id="ep-e90892348efae27c" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Zakar Pattya 101.9 FM – 101.9 FM – Kharkiv – Kharkivs’ka Oblast’ – UA [MP3 128]
 http://195.234.148.51:8000/stream.mp3?18
 #EXTINF:-1 tvg-id="st-zakarpattya-fm-101-9-uk-6ecd87feb6e0537c" radio-endpoint-id="ep-3652de6775881304" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Zakarpattya FM 101.9 [MP3 128]
 http://195.234.148.51:8000/stream
-#EXTINF:-1 tvg-id="st-zhytomyrska-hvylia-ukraine-zhytomyr-uk-d2992d3d1b453f5b" radio-endpoint-id="ep-ef13c6f9f7d82f25" radio-codec="mp3" group-title="uk" tvg-country="UA" tvg-language="uk",Zhytomyrska Hvylia - Ukraine - Zhytomyr [MP3]
+#EXTINF:-1 tvg-id="st-zhytomyrska-hvylia-ukraine-zhytomyr-uk-d2992d3d1b453f5b" radio-endpoint-id="ep-ef13c6f9f7d82f25" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Zhytomyrska Hvylia - Ukraine - Zhytomyr [MP3 128]
 https://radio.ukr.radio/ur1-zt-mp3-m

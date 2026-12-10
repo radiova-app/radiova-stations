@@ -523,6 +523,78 @@
       ]
     },
     {
+      "canonicalId": "st-94-9-power-fm-nowra-94-9-fm-aac-en-cdee2aa80537eede",
+      "memberIds": [
+        "st-94-9-power-fm-nowra-94-9-fm-mp3-en-7c0d9ac5fa6e2c85"
+      ],
+      "displayName": "94.9 Power FM - Nowra - 94.9 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"94.9 Power FM - Nowra - 94.9 FM\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/nowpowerfm"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-96-5-inner-fm-melbourne-96-5-fm-aac-en-b468eab1e10a5e9b",
+      "memberIds": [
+        "st-96-5-inner-fm-melbourne-96-5-fm-mp3-en-12ca82b6c8e2ee67"
+      ],
+      "displayName": "96.5 Inner FM - Melbourne - 96.5 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"96.5 Inner FM - Melbourne - 96.5 FM\" in the same country and language; codecs aac and mp3 from one provider"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-96three-fm-geelong-melbourne-96-3-fm-aac-en-32f4469c78a89a5c",
+      "memberIds": [
+        "st-96three-fm-geelong-melbourne-96-3-fm-mp3-en-964937a4dbdf31cc"
+      ],
+      "displayName": "96three FM - Geelong, Melbourne - 96.3 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"96three FM - Geelong, Melbourne - 96.3 FM\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/3ggr"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-98-1-power-fm-muswellbrook-98-1-fm-aac-en-6a84e04863a74311",
+      "memberIds": [
+        "st-98-1-power-fm-muswellbrook-98-1-fm-mp3-en-de46e49eb5df3a6b"
+      ],
+      "displayName": "98.1 Power FM - Muswellbrook - 98.1 FM",
+      "aliases": [],
+      "origin": "confirmed-rule",
+      "evidence": [
+        {
+          "rule": "codec-variant",
+          "detail": "same name \"98.1 Power FM - Muswellbrook - 98.1 FM\" in the same country and language; codecs aac and mp3 from one provider"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamtheworld.com/muspowerfm"
+        }
+      ]
+    },
+    {
       "canonicalId": "st-bible-radio-network-english-channel-en-981f8b8d2f65962e",
       "memberIds": [
         "st-brn-radio-english-channel-en-ed70775a6377cdaf"

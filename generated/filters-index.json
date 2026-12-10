@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "stations": 637,
+  "stations": 740,
   "languages": [
     {
       "id": "en",
-      "count": 238
+      "count": 267
     },
     {
       "id": "uk",
-      "count": 169
+      "count": 243
     },
     {
       "id": "de",
@@ -18,7 +18,7 @@
   "countries": [
     {
       "id": "UA",
-      "count": 167
+      "count": 241
     },
     {
       "id": "DE",
@@ -26,15 +26,15 @@
     },
     {
       "id": "AU",
-      "count": 88
+      "count": 103
     },
     {
       "id": "GB",
-      "count": 44
+      "count": 48
     },
     {
       "id": "CA",
-      "count": 32
+      "count": 39
     },
     {
       "id": "US",
@@ -76,15 +76,19 @@
   "codecs": [
     {
       "id": "mp3",
-      "count": 341
+      "count": 542
     },
     {
       "id": "aac",
-      "count": 81
+      "count": 165
     },
     {
       "id": "hls",
-      "count": 11
+      "count": 19
+    },
+    {
+      "id": "ogg",
+      "count": 1
     }
   ]
 }

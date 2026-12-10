@@ -2499,6 +2499,19 @@
     ]
   },
   {
+    "id": "st-1-uk-b88f4ca8ce99f1d7",
+    "name": "1] Авторадіо",
+    "streamUrl": "https://cast.mediaonline.net.ua/avtoradio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "413",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-10-fm-103-2-ukraine-chernivtsi-uk-d481f484b7484056",
     "name": "Радіо 10 FM 103.2 - Ukraine - Chernivtsi",
     "streamUrl": "https://stream.chv.ua:8443/acc.mp3",
@@ -2771,6 +2784,19 @@
     "enabled": true,
     "languageCodes": [
       "de"
+    ]
+  },
+  {
+    "id": "st-1000-hits-80s-uk-515c3cf2041e0837",
+    "name": "1000 HITS 80s",
+    "streamUrl": "https://c2.auracast.net:8048/stream",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "346",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
     ]
   },
   {
@@ -3192,6 +3218,19 @@
       "en"
     ],
     "groupId": "st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57"
+  },
+  {
+    "id": "st-2000s-online-radio-website-uk-9b047d022d063471",
+    "name": "2000S ONLINE RADIO | WEBSITE",
+    "streamUrl": "https://2000er.stream.laut.fm/2000er",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "546",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
   },
   {
     "id": "st-20ft-radio-ukraine-kyiv-uk-711da3dc01ec1684",
@@ -4690,6 +4729,19 @@
     ]
   },
   {
+    "id": "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a",
+    "name": "7 Rays Radio Listen live",
+    "streamUrl": "https://7rays.stream.laut.fm/7rays?t302=2026-10-27_01-04-01&ref=radiode&uuid=0147e63b-b7c6-1700-f135-65477e5d999e",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "159",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-7-rays-radio-uk-4a57e519967887fb",
     "name": "7 Rays Radio",
     "streamUrl": "https://7rays.stream.laut.fm/7rays",
@@ -5155,6 +5207,19 @@
     "groupId": "st-94-1-fm-gold-coast-94-1-fm-aac-en-73132dd04e8d632f"
   },
   {
+    "id": "st-94-1-juice-fm-en-7482fd7ffeaaa5d8",
+    "name": "94.1 Juice FM",
+    "streamUrl": "https://vistaradio.streamb.live/SB00087?=&&___cb=750829174267127",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/canada.m3u",
+    "sourceEntryId": "755",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
     "id": "st-94-2-uk-626270800ab05b45",
     "name": "Радіо Максимум 94.2",
     "streamUrl": "https://lux.radio.tvstitch.com/kyiv/max_adv_sd",
@@ -5168,6 +5233,222 @@
     ]
   },
   {
+    "id": "st-94-9-power-fm-nowra-94-9-fm-aac-en-cdee2aa80537eede",
+    "name": "94.9 Power FM - Nowra - 94.9 FM",
+    "streamUrl": "https://18193.live.streamtheworld.com/NOW_POWER_FMAAC.aac",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "385",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ],
+    "groupId": "st-94-9-power-fm-nowra-94-9-fm-aac-en-cdee2aa80537eede"
+  },
+  {
+    "id": "st-94-9-power-fm-nowra-94-9-fm-mp3-en-7c0d9ac5fa6e2c85",
+    "name": "94.9 Power FM - Nowra - 94.9 FM",
+    "streamUrl": "https://16643.live.streamtheworld.com/NOW_POWER_FM.mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "359",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ],
+    "groupId": "st-94-9-power-fm-nowra-94-9-fm-aac-en-cdee2aa80537eede"
+  },
+  {
+    "id": "st-94-9-the-wave-ckpe-fm-en-f8bc1d871b1b3f4f",
+    "name": "94.9 The Wave - CKPE-FM",
+    "streamUrl": "https://mbsradio.leanstream.co/CKPEFM-MP3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/canada.m3u",
+    "sourceEntryId": "596",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-95-6-b-radio-en-684c672d19145b63",
+    "name": "95.6 B Radio",
+    "streamUrl": "https://stream-02.aiir.com/t4k624qg11kuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0NGs2MjRxZzExa3V2IiwiaG9zdCI6InN0cmVhbS0wMi5haWlyLmNvbSIsInRtIjpmYWxzZSwicnR0bCI6NSwianRpIjoiMDd0LUppMGxRZGVCb2ZqWkVSeVRZQSIsImlhdCI6MTc5MjI2NTAzMSwiZXhwIjoxNzkyMjY1MDkxfQ.Tyq4ts5thYDHu2VSSiS3tOGYHnxIBaBVq0twyd4ibFk&_=802765",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/united-kingdom.m3u",
+    "sourceEntryId": "788",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-95-7-cruz-fm-edmonton-en-dec0077a8a6b5eda",
+    "name": "95.7 Cruz FM Edmonton",
+    "streamUrl": "https://ais-sa1.streamon.fm/7263_64k.mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/canada.m3u",
+    "sourceEntryId": "342",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-96-3-seahaven-fm-en-ae7de2ff70c91d0f",
+    "name": "96.3 Seahaven FM",
+    "streamUrl": "https://stream1.hippynet.co.uk:8107/stream?_=526570",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/united-kingdom.m3u",
+    "sourceEntryId": "850",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-96-5-inner-fm-melbourne-96-5-fm-aac-en-b468eab1e10a5e9b",
+    "name": "96.5 Inner FM - Melbourne - 96.5 FM",
+    "streamUrl": "https://14533.live.streamtheworld.com/3NRAAC.aac",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "547",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ],
+    "groupId": "st-96-5-inner-fm-melbourne-96-5-fm-aac-en-b468eab1e10a5e9b"
+  },
+  {
+    "id": "st-96-5-inner-fm-melbourne-96-5-fm-mp3-en-12ca82b6c8e2ee67",
+    "name": "96.5 Inner FM - Melbourne - 96.5 FM",
+    "streamUrl": "https://23163.live.streamtheworld.com/3NR.mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "447",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ],
+    "groupId": "st-96-5-inner-fm-melbourne-96-5-fm-aac-en-b468eab1e10a5e9b"
+  },
+  {
+    "id": "st-96five-brisbane-en-377d33815ad10d8f",
+    "name": "96five Brisbane",
+    "streamUrl": "https://23093.live.streamtheworld.com/4FRBAAC.aac",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "231",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-96fm-perth-96-1-fm-aac-en-7c4d36644f87564f",
+    "name": "96FM - Perth - 96.1 FM",
+    "streamUrl": "https://23153.live.streamtheworld.com/ARN_96FMAAC.aac",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "72",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-96three-fm-geelong-melbourne-96-3-fm-aac-en-32f4469c78a89a5c",
+    "name": "96three FM - Geelong, Melbourne - 96.3 FM",
+    "streamUrl": "https://23093.live.streamtheworld.com/3GGRAAC.aac",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "458",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ],
+    "groupId": "st-96three-fm-geelong-melbourne-96-3-fm-aac-en-32f4469c78a89a5c"
+  },
+  {
+    "id": "st-96three-fm-geelong-melbourne-96-3-fm-mp3-en-964937a4dbdf31cc",
+    "name": "96three FM - Geelong, Melbourne - 96.3 FM",
+    "streamUrl": "https://14533.live.streamtheworld.com/3GGR.mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "305",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ],
+    "groupId": "st-96three-fm-geelong-melbourne-96-3-fm-aac-en-32f4469c78a89a5c"
+  },
+  {
+    "id": "st-97-3fm-brisbane-en-ef5320b22c33d27e",
+    "name": "97.3fm Brisbane",
+    "streamUrl": "https://23093.live.streamtheworld.com/ARN_973FMAAC.aac",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "28",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-97-country-fm-en-6dbd701c453108c9",
+    "name": "97 Country FM",
+    "streamUrl": "https://vistaradio.streamb.live/SB00040?=&&___cb=491767877535127",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/united-kingdom.m3u",
+    "sourceEntryId": "437",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-98-1-power-fm-muswellbrook-98-1-fm-aac-en-6a84e04863a74311",
+    "name": "98.1 Power FM - Muswellbrook - 98.1 FM",
+    "streamUrl": "https://18193.live.streamtheworld.com/MUS_POWER_FMAAC.aac",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "355",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ],
+    "groupId": "st-98-1-power-fm-muswellbrook-98-1-fm-aac-en-6a84e04863a74311"
+  },
+  {
+    "id": "st-98-1-power-fm-muswellbrook-98-1-fm-mp3-en-de46e49eb5df3a6b",
+    "name": "98.1 Power FM - Muswellbrook - 98.1 FM",
+    "streamUrl": "https://18193.live.streamtheworld.com/MUS_POWER_FM.mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "292",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ],
+    "groupId": "st-98-1-power-fm-muswellbrook-98-1-fm-aac-en-6a84e04863a74311"
+  },
+  {
     "id": "st-98-fm-uk-033165d2b60f01df",
     "name": "РАДІО КИЇВ – 98 FM",
     "streamUrl": "https://cdn.vsnw.net:8943/kyiv_fm_128k",
@@ -5178,6 +5459,84 @@
     "enabled": true,
     "languageCodes": [
       "uk"
+    ]
+  },
+  {
+    "id": "st-98fm-dance-en-0a41181839a6751b",
+    "name": "98fm Dance",
+    "streamUrl": "https://live.audioxi.com/98DANCE",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/ireland.m3u",
+    "sourceEntryId": "39",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-98fm-throwback-en-035640e866c9ea54",
+    "name": "98FM Throwback",
+    "streamUrl": "https://live-bauerie.sharp-stream.com/98",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/ireland.m3u",
+    "sourceEntryId": "86",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-99-7-bridge-fm-redcliffe-99-7-fm-aac-en-b552636079b6b769",
+    "name": "99.7 Bridge FM - Redcliffe - 99.7 FM",
+    "streamUrl": "https://14533.live.streamtheworld.com/997BRIDGEFMAAC.aac",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "297",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-99-7-sound-of-the-shire-en-971cf40c80a8b6fa",
+    "name": "99.7 Sound of the Shire",
+    "streamUrl": "https://radio12.shoutcast.net.au:8000/stream",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "578",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-a9radio-en-c607652eef853143",
+    "name": "A9RADIO",
+    "streamUrl": "https://a9radio1-a9media.radioca.st/stream",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/canada.m3u",
+    "sourceEntryId": "289",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-abc-local-radio-91-7-gold-coast-qld-mp3-en-83ff887c46086f36",
+    "name": "ABC Local Radio 91.7 Gold Coast, QLD",
+    "streamUrl": "https://abc.streamguys1.com/live/localgoldcoast/icecast.audio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "14",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
     ]
   },
   {
@@ -5233,6 +5592,71 @@
     ]
   },
   {
+    "id": "st-abc-radio-hobart-en-8565cbe228614c62",
+    "name": "ABC Radio Hobart",
+    "streamUrl": "https://abc.streamguys1.com/live/localhobart/icecast.audio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "240",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-abc-radio-national-aac-en-bead15e6722fcc70",
+    "name": "ABC Radio National AAC+",
+    "streamUrl": "https://abc.streamguys1.com/live/rnnsw/icecast.audio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "1",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-abc-radio-south-east-nsw-en-a22166fbf6b304ec",
+    "name": "ABC Radio South East NSW",
+    "streamUrl": "https://abc.streamguys1.com/live/localsoutheastnsw/icecast.audio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "207",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-abc-radio-south-west-wa-en-59e08c56689fafb9",
+    "name": "ABC Radio South West WA",
+    "streamUrl": "https://abc.streamguys1.com/live/localsouthwestwa/icecast.audio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "77",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-abc-riverina-en-b2759cb731fda354",
+    "name": "ABC Riverina",
+    "streamUrl": "https://abc.streamguys1.com/live/localriverina/icecast.audio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/australia.m3u",
+    "sourceEntryId": "119",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
     "id": "st-abdulbasit-abdulsamad-de-e1e32f4e79df8705",
     "name": ". Abdulbasit Abdulsamad",
     "streamUrl": "https://radio.mp3islam.com/listen/abdulbasit/radio.mp3",
@@ -5265,6 +5689,58 @@
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
     "sourceEntryId": "429",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-actual-radio-en-43b8eef0d7490bc3",
+    "name": "Actual Radio",
+    "streamUrl": "https://securestreams.autopo.st:1174/",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/united-kingdom.m3u",
+    "sourceEntryId": "199",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-adrenaline-radio-en-53d3b4b85bdb742b",
+    "name": "ADRENALINE RADIO",
+    "streamUrl": "https://streamer.radio.co/sa77aa975e/listen",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/canada.m3u",
+    "sourceEntryId": "821",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-afterhours-ah-fm-en-030ee862542f4187",
+    "name": "AFTERHOURS | AH.FM",
+    "streamUrl": "https://fr.ah.fm/mobile",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/canada.m3u",
+    "sourceEntryId": "452",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "st-agriculture-online-radio-eric-jones-uk-accc03b80be92e18",
+    "name": "AGRICULTURE ONLINE RADIO | ERIC JONES",
+    "streamUrl": "https://radio-lakeside.stream.laut.fm/radio-lakeside",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "545",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -5308,6 +5784,32 @@
     "enabled": true,
     "languageCodes": [
       "en"
+    ]
+  },
+  {
+    "id": "st-alt-rock-metal-radioband-listen-live-uk-d2adbfaff9eb8610",
+    "name": "Alt Rock Metal-Radioband Listen live",
+    "streamUrl": "https://altrockmetal-radioband.stream.laut.fm/altrockmetal-radioband?t302=2026-10-27_01-04-01&ref=radiode&uuid=1d317c3a-1399-4116-7404-2b61738b307f",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "160",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-alt-rock-metal-radiogirls-listen-live-uk-18195782fa3280bf",
+    "name": "Alt Rock Metal-Radiogirls Listen live",
+    "streamUrl": "https://altrockmetal-radiogirls.stream.laut.fm/altrockmetal-radiogirls?t302=2026-10-27_01-04-01&ref=radiode&uuid=3b9fdf5f-5bdb-01b9-bd60-a229edd29bd3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "161",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
     ]
   },
   {
@@ -5363,6 +5865,19 @@
     ]
   },
   {
+    "id": "st-antenne-h-ckeswagen-listen-live-uk-c37ff17914ee4ee7",
+    "name": "Antenne Hückeswagen Listen live",
+    "streamUrl": "https://antenne-hueckeswagen.stream.laut.fm/antenne-hueckeswagen?uuid=854bab1f-423a-024c-439a-b508da167fad&t302=2026-10-27_01-04-06",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "170",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-atos420-english-en-b2f52f2b70523997",
     "name": "Atos420 English",
     "streamUrl": "https://free.rcast.net/1450",
@@ -5395,6 +5910,19 @@
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/ukraine.m3u",
     "sourceEntryId": "17",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-background-uk-1942f68a17993bbc",
+    "name": "Background",
+    "streamUrl": "https://listen4.myradio24.com/84802",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/r/radio_ukraine.m3u",
+    "sourceEntryId": "14",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -5729,6 +6257,19 @@
     ]
   },
   {
+    "id": "st-chill-and-relax-uk-e9fe806d9b394ba6",
+    "name": "Люкс ФМ – Chill and Relax",
+    "streamUrl": "https://lux.radio.tvstitch.com/chill-sd",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "510",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-christian-live-uk-90bfb51e48f027c4",
     "name": "Christian Live",
     "streamUrl": "https://pcr.streamguys1.com/pcrnational-96k.aac",
@@ -5937,6 +6478,19 @@
     ]
   },
   {
+    "id": "st-dj-makellos-uk-486dbf0805b6eed5",
+    "name": "DJ Makellos",
+    "streamUrl": "https://air.radiolla.com/equalyza.128k.mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "186",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-djfm-dance-dance-beats-from-ukraine-uk-5c8f05cd76991e5b",
     "name": "DJFM DANCE - Dance Beats from Ukraine",
     "streamUrl": "https://cast.brg.ua/djfmdance_main_public_mp3_hq",
@@ -5956,6 +6510,19 @@
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/ukraine.m3u",
     "sourceEntryId": "136",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-dogfm-uk-a05f61c3bf48c0ec",
+    "name": "DogFM",
+    "streamUrl": "https://azurahosting.xtvmedia.pp.ua/listen/dogfm/DogFM.mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "519",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -5999,6 +6566,19 @@
     "enabled": true,
     "languageCodes": [
       "uk"
+    ]
+  },
+  {
+    "id": "st-en-8feab7d903fe123f",
+    "name": "Мегаполис Торонто",
+    "streamUrl": "https://c25.radioboss.fm:8297/stream",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "zin_music/checked/canada.m3u",
+    "sourceEntryId": "587",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
     ]
   },
   {
@@ -6210,12 +6790,64 @@
     ]
   },
   {
+    "id": "st-eqve-radio-uk-13b5542f240496d8",
+    "name": "EQVE Radio",
+    "streamUrl": "https://listen1.myradio24.com/nazarik",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "533",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-eurobeat-fm-listen-live-uk-0aef0b91c609ce25",
+    "name": "Eurobeat FM Listen live",
+    "streamUrl": "https://eurobeat.stream.laut.fm/eurobeat?t302=2026-10-27_01-04-05&uuid=01026244-f57b-2333-c08d-749153c375b4",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "167",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-europa-plus-ukraine-uk-d7f83a56f1c80970",
     "name": "Europa Plus Ukraine",
     "streamUrl": "https://s5.radioforge.com:7908/live",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
     "sourceEntryId": "197",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-exclusively-jonas-brothers-listen-live-uk-f05f60caf0e04771",
+    "name": "Exclusively Jonas Brothers Listen live",
+    "streamUrl": "https://streaming.exclusive.radio/er/jonasbrothers/icecast.audio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "181",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-exclusively-prince-listen-live-uk-1a15c2ab656c1dc3",
+    "name": "Exclusively Prince Listen live",
+    "streamUrl": "https://streaming.exclusive.radio/er/prince/icecast.audio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "162",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -6236,12 +6868,38 @@
     ]
   },
   {
+    "id": "st-fm-100-0-uk-88f417562a946bbe",
+    "name": "Країна FM 100.0",
+    "streamUrl": "https://main.inf.fm:8101/;?type=http",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "522",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-fm-104-4-ukraine-kamianske-uk-4b624313c7d6df04",
     "name": "Топ Радіо FM 104.4 - Ukraine - Kamianske",
     "streamUrl": "https://stream.topradio.in.ua/topradio.mp3",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "radio-world.fm/Ukraine.m3u",
     "sourceEntryId": "134",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-fm-104-8-fm-uk-0e502ec999e925e2",
+    "name": "Фреш FM (Стрий, 104.8 FM)",
+    "streamUrl": "https://stream.nikopolnews.net/listen/radio_nikopol/high",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "538",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -6288,6 +6946,32 @@
     ]
   },
   {
+    "id": "st-fm-disco-uk-72c9beccb03e1236",
+    "name": "Мелодія FM Disco",
+    "streamUrl": "https://768260.radio.tvstitch.com/radio.mp3?station=melodiadisco&source=aHR0cDovL29ubGluZS5tZWxvZGlhZm0udWEvTWVsb2RpYUZNX0Rpc2Nv",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "460",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-fm-international-uk-335b50717a361dd1",
+    "name": "Мелодія FM International",
+    "streamUrl": "https://768260.radio.tvstitch.com/radio.mp3?station=melodiaint&source=aHR0cDovL29ubGluZS5tZWxvZGlhZm0udWEvTWVsb2RpYUZNX0ludA%3D%3D",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "471",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-fm-pop-hits-from-ukraine-uk-04c4b5bf2ad70a41",
     "name": "Закарпаття FM - Pop Hits from Ukraine",
     "streamUrl": "https://worldradio.online/proxy/?q=http://195.234.148.51:8000/stream.mp3",
@@ -6327,12 +7011,51 @@
     ]
   },
   {
+    "id": "st-fm-romantic-uk-44744dc994147bab",
+    "name": "Мелодія FM Romantic",
+    "streamUrl": "https://768260.radio.tvstitch.com/radio.mp3?station=melodiaromantic&source=aHR0cDovL29ubGluZS5tZWxvZGlhZm0udWEvTWVsb2RpYUZNX1JvbWFudGlj",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "472",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-fm-uk-087859e642b74c59",
     "name": "Рекорд FM",
     "streamUrl": "https://nrf1.newradio.it:10058/stream",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
     "sourceEntryId": "224",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-fm-uk-4ccebe6e981514c2",
+    "name": "Бліц-FM (Умань)",
+    "streamUrl": "https://stream.nikopolnews.net/listen/radio_nikopol/nikopolnews.mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "542",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-fm-uk-5147578673f98c47",
+    "name": "Бессарабия FM",
+    "streamUrl": "https://listen2.myradio24.com/bessarab",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "252",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -6424,6 +7147,19 @@
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
     "sourceEntryId": "254",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-fm-uk-e0e8202a0f683f8b",
+    "name": "Тиса FM",
+    "streamUrl": "https://radio.ukr.radio/tysafm-aacplus",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "219",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -6561,6 +7297,19 @@
     ]
   },
   {
+    "id": "st-gbsradio-listen-live-uk-5b91cd21e215e2b3",
+    "name": "GBSRadio Listen live",
+    "streamUrl": "https://listen.radioking.com/radio/132484/stream/172396",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "165",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-goldies-by-rautemusik-rm-fm-de-bef553b5e922f5ef",
     "name": "__GOLDIES__ by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream17.radiohost.de/goldies?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzcwJmQ9ODk1ZTg5NmE4Nzc3OWE5MDUzYWM",
@@ -6665,12 +7414,38 @@
     ]
   },
   {
+    "id": "st-hitradio-leipzig-uk-2bea7fb235b8cb91",
+    "name": "Hitradio-Leipzig",
+    "streamUrl": "https://hitradio-leipzig.stream.laut.fm/hitradio-leipzig?t302=2023-04-25_20-34-27&uuid=587ae6b5-3464-4b18-be41-950b7481df80",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukrainian.m3u",
+    "sourceEntryId": "186",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-hits-60s-uk-3d1531526c766d65",
     "name": "HITS 60s",
     "streamUrl": "https://c4.auracast.net:8020/stream",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
     "sourceEntryId": "347",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-hits-70s-uk-ed8fba17703504be",
+    "name": "HITS 70s",
+    "streamUrl": "https://c4.auracast.net:8040/stream",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "341",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -6688,6 +7463,19 @@
     "enabled": true,
     "languageCodes": [
       "en"
+    ]
+  },
+  {
+    "id": "st-hotswinki-uk-9dd999e5fdb30f56",
+    "name": "Hotswinki",
+    "streamUrl": "https://hotswinki.stream.laut.fm/hotswinki?t302=2026-10-27_01-14-29&uuid=0ad58d53-c86a-c9f8-9ba0-a3fe3c947336",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "483",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
     ]
   },
   {
@@ -6756,12 +7544,64 @@
     ]
   },
   {
+    "id": "st-informator-fm-uk-baaf9b523527ed62",
+    "name": "Informator FM",
+    "streamUrl": "https://main.inf.fm:8101/?type=http&nocache=221893",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "408",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-informator-rock-radio-uk-3ae79ab5f902037a",
     "name": "Informator Rock Radio",
     "streamUrl": "https://main.inf.fm:8102/",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
     "sourceEntryId": "398",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-informator-rock-uk-99a28fac8eabaaec",
+    "name": "Informator Rock",
+    "streamUrl": "https://main.inf.fm:8102/;",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "325",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-instrumental-orchestra-hits-listen-live-uk-2cea3c22be80179c",
+    "name": "Instrumental orchestra HITS Listen live",
+    "streamUrl": "https://instrumental-orchestral-hits.stream.laut.fm/instrumental-orchestral-hits?t302=2026-10-27_01-04-02&ref=radiode&uuid=a9360f85-e3d1-19e5-35f8-c7f3f0ab61f5",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "163",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-instrumental-orchestral-hits-uk-242735605ed60cfa",
+    "name": "Instrumental & Orchestral Hits",
+    "streamUrl": "https://instrumental-orchestral-hits.stream.laut.fm/instrumental-orchestral-hits",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "238",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -6818,6 +7658,32 @@
     "enabled": true,
     "languageCodes": [
       "en"
+    ]
+  },
+  {
+    "id": "st-k-pop-24-uk-b3e0b9f580ab428b",
+    "name": "K-Pop 24",
+    "streamUrl": "https://lux.radio.tvstitch.com/k-pop-sd",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "511",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-k-pop-radio-uk-30e907807b7297b7",
+    "name": "K-POP Radio",
+    "streamUrl": "https://tavr.tvstitch.com/KpopRadio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "518",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
     ]
   },
   {
@@ -6886,6 +7752,19 @@
     ]
   },
   {
+    "id": "st-keks-radio-uk-d23ca939200db149",
+    "name": "KEKS Radio",
+    "streamUrl": "https://listen6.myradio24.com/5390",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "201",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-kexxx-fm-dance-beats-from-ukraine-uk-3816c27050cd7c8f",
     "name": "KEXXX FM - Dance Beats from Ukraine",
     "streamUrl": "https://listen1.myradio24.com/82192",
@@ -6918,6 +7797,19 @@
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
     "sourceEntryId": "2",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-kexxx-light-uk-b92f293299a923bb",
+    "name": "KEXXX Light",
+    "streamUrl": "https://listen6.myradio24.com/78387",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "123",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -7016,6 +7908,32 @@
     ]
   },
   {
+    "id": "st-khvylia-shchastia-uk-7d3e26c3ce90f604",
+    "name": "Волна счастья Khvylia Shchastia",
+    "streamUrl": "https://listen.radioking.com/radio/562580/stream/622265",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "532",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-kiev-fm-rock-uk-d0f1504c9cbc809b",
+    "name": "KIEV FM Rock",
+    "streamUrl": "https://cdn.vsnw.net:8943/kyiv_fm_rock_192k",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukrainian.m3u",
+    "sourceEntryId": "111",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-kiev-kyiv-city-ua-uk-2b2c08d5515e33de",
     "name": "Радио Респект – Kiev – Kyiv City – UA",
     "streamUrl": "https://listen6.myradio24.com/95451",
@@ -7035,6 +7953,32 @@
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
     "sourceEntryId": "262",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-kiss-fm-deep-uk-4dc8f56e35ae213c",
+    "name": "Kiss FM Deep",
+    "streamUrl": "https://768260.radio.tvstitch.com/radio.mp3?station=kiss_fm_deep&source=aHR0cDovL29ubGluZS5raXNzZm0udWEvS2lzc0ZNX0RlZXA%3D",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "463",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-kiss-fm-digital-uk-a97f9714d82447b6",
+    "name": "Kiss FM Digital",
+    "streamUrl": "https://768260.radio.tvstitch.com/radio.mp3?station=kiss_fm_digital&source=aHR0cDovL29ubGluZS5raXNzZm0udWEvS2lzc0ZNX0RpZ2l0YWw%3D",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "459",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -7172,6 +8116,32 @@
     ]
   },
   {
+    "id": "st-lisfm-radio-uk-e3b631908d136c62",
+    "name": "LisFm radio",
+    "streamUrl": "https://globalic.stream:1970/stream",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "297",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-lokalsport-duesseldorf-listen-live-uk-aca2cff539e09b58",
+    "name": "lokalsport-duesseldorf Listen live",
+    "streamUrl": "https://lokalsport-duesseldorf.stream.laut.fm/lokalsport-duesseldorf?t302=2026-10-27_01-04-12&ref=radiode&uuid=d3e87383-93db-818c-b968-1340090db837",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "184",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef",
     "name": "__LOUNGE__ by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream17.radiohost.de/lounge?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzU0JmQ9NTE4MjUzZjk3MTUzY2EwOWQzYjI",
@@ -7182,6 +8152,32 @@
     "enabled": true,
     "languageCodes": [
       "de"
+    ]
+  },
+  {
+    "id": "st-lounge-fm-kiev-uk-97a6ad68502c069b",
+    "name": "Lounge FM KIEV",
+    "streamUrl": "https://cast.mediaonline.net.ua/loungefm",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukrainian.m3u",
+    "sourceEntryId": "194",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-lounge-fm-uk-ca6b1e4804599e53",
+    "name": "Радио Lounge FM",
+    "streamUrl": "https://main.inf.fm:8101/",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukrainian.m3u",
+    "sourceEntryId": "205",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
     ]
   },
   {
@@ -7224,6 +8220,19 @@
     ]
   },
   {
+    "id": "st-luna-fm-brasil-uk-2ffb2160f4385815",
+    "name": "LUNA FM - Brasil",
+    "streamUrl": "https://stream.lunafm.net/listen/lunabrasil/radio.aac",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukrainian.m3u",
+    "sourceEntryId": "156",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-lux-fm-lviv-104-7-ukraine-lviv-uk-4f8fd8312fc60e52",
     "name": "Lux FM Lviv 104.7 - Ukraine - Lviv",
     "streamUrl": "https://icecast.luxnet.ua/luxlviv",
@@ -7250,6 +8259,19 @@
     ]
   },
   {
+    "id": "st-lux-fm-uk-508509e449a13bba",
+    "name": "Радио Lux FM",
+    "streamUrl": "https://icecast.luxfm.kz/luxfm",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukrainian.m3u",
+    "sourceEntryId": "201",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766",
     "name": "Lux FM - Ukraine - Kyiv",
     "streamUrl": "https://lux.radio.tvstitch.com/kyiv/lux_adv_sd",
@@ -7269,6 +8291,19 @@
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/ukraine.m3u",
     "sourceEntryId": "6",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-m1radio-listen-live-uk-3f00db240edc07ce",
+    "name": "M1radio Listen live",
+    "streamUrl": "https://sonic.portalfoxmix.cl/9836/server",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "183",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -7510,6 +8545,19 @@
     ]
   },
   {
+    "id": "st-more-fm-uk-b523942985ad457e",
+    "name": "More FM - Океан Ельзи",
+    "streamUrl": "https://cast.more.fm/oe",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukrainian_music.m3u",
+    "sourceEntryId": "5",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-morocco-english-radio-en-a01be4b67fd218d8",
     "name": "Morocco English Radio",
     "streamUrl": "https://streamer.radio.co/s6cba51492/listen",
@@ -7520,6 +8568,19 @@
     "enabled": true,
     "languageCodes": [
       "en"
+    ]
+  },
+  {
+    "id": "st-music-radio-uk-c5e472a998149636",
+    "name": "Music Radio",
+    "streamUrl": "https://tavr.tvstitch.com/MusicRadio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "517",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
     ]
   },
   {
@@ -8316,12 +9377,38 @@
     ]
   },
   {
+    "id": "st-radio-uk-54cd00e3fa6352ba",
+    "name": "Радио Пале-Рояль radio",
+    "streamUrl": "https://globalic.stream:1155/stream",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "298",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-radio-uk-74ee5d168c324fa8",
     "name": "Сфера-ФМ Radio",
     "streamUrl": "https://cdn-br2.live-tv.cloud/sferarvFM/64k/icecast.audio",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
     "sourceEntryId": "403",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-radio-uk-c486739059906e8c",
+    "name": "Свежак radio",
+    "streamUrl": "https://listen2.myradio24.com/78532",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "294",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -9460,6 +10547,19 @@
     ]
   },
   {
+    "id": "st-ua-uk-ad801e667b899b38",
+    "name": "Радіо Інді.UA",
+    "streamUrl": "https://768260.radio.tvstitch.com/radio.mp3?station=radioindieua&source=aHR0cDovL29ubGluZS5yYWRpb3BsYXllci51YS9SYWRpb0luZGllVUE%3D",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "475",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-ua-uk-dcb26abdbb810f7a",
     "name": "UA: Українське радіо. Тернопіль",
     "streamUrl": "https://radio.ukr.radio/ur1-te-mp3-m",
@@ -9486,12 +10586,90 @@
     ]
   },
   {
+    "id": "st-uk-027570475b6b3299",
+    "name": "Українське радіо Тернопіль",
+    "streamUrl": "https://radio.ukr.radio/ur1-te-aacplus",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "210",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-03307d3908fecee4",
+    "name": "РАДІОПІХОТА",
+    "streamUrl": "https://online.pihota.fm/listen/radio/aac64",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "508",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-06b40095340f0bcb",
+    "name": "Українське радіо Харків",
+    "streamUrl": "https://radio.ukr.radio/ur1-kh-aacplus",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "199",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-uk-12ceea2d13ab9180",
     "name": "Третій канал \"Культура\"",
     "streamUrl": "https://radio3.ukr.radio/ur3-mp3-m",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
     "sourceEntryId": "389",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-1923aa450fe516b2",
+    "name": "Перше міське радіо",
+    "streamUrl": "https://tavr.tvstitch.com/RadioIndieUA",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukrainian.m3u",
+    "sourceEntryId": "286",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-1cf312c1b1fbb1f8",
+    "name": "Люкс ФМ – Золоті хіти",
+    "streamUrl": "https://lux.radio.tvstitch.com/zoloti-hiti-sd",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "512",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-1e72e971535202d1",
+    "name": "Українське радіо Миколаїв",
+    "streamUrl": "https://radio.ukr.radio/ur1-mk-aacplus",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "221",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -9512,6 +10690,71 @@
     ]
   },
   {
+    "id": "st-uk-4e59c1a9c2a7984e",
+    "name": "Українська Пісня",
+    "streamUrl": "https://listen2.myradio24.com/50904",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/r/radio_ukraine.m3u",
+    "sourceEntryId": "15",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-52acc3c44bf42139",
+    "name": "Гуляй Радіо",
+    "streamUrl": "https://768260.radio.tvstitch.com/radio.mp3?station=guliayradio&source=aHR0cDovL29ubGluZS5yYWRpb3BsYXllci51YS9HdWxpYXlSYWRpbw%3D%3D",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "470",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-564259f34bd03c9d",
+    "name": "Українське радіо Рось",
+    "streamUrl": "https://radio.ukr.radio/ur1-ck-aacplus",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "222",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-5ae22db4270a4be2",
+    "name": "Радио СВЕТ",
+    "streamUrl": "https://s4.radio.co/s052c88338/low",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukrainian.m3u",
+    "sourceEntryId": "323",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-5b9265651ae837fd",
+    "name": "Всемирное Одесское радио",
+    "streamUrl": "https://listen1.myradio24.com/odesradio",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/r/radio_ukraine.m3u",
+    "sourceEntryId": "6",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-uk-6865093f60cec6e3",
     "name": "Хіт ФМ Українські хіти",
     "streamUrl": "https://online.hitfm.ua/HitFM_Ukr",
@@ -9525,12 +10768,51 @@
     ]
   },
   {
+    "id": "st-uk-6d264eb5b5b3d4a4",
+    "name": "Ретро",
+    "streamUrl": "https://listen1.myradio24.com/5967",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "412",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-6e25025bb68f0a6f",
+    "name": "Українське радіо Лтава",
+    "streamUrl": "https://radio.ukr.radio/ur1-pl-aacplus",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "198",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-uk-88e0fa182070ed43",
     "name": "навала",
     "streamUrl": "https://listen5.myradio24.com/9857",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/ukraine.m3u",
     "sourceEntryId": "21",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-89cd80ae7a667eb7",
+    "name": "Українське радіо Ужгород",
+    "streamUrl": "https://radio.ukr.radio/ur1-uz-aacplus",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "218",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -9564,12 +10846,51 @@
     ]
   },
   {
+    "id": "st-uk-9784ac60a11a3bdf",
+    "name": "Радіо «РЕЙД»",
+    "streamUrl": "https://a9.asurahosting.com:7390/radio.mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "425",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-9c98d8ec168a46d6",
+    "name": "Люкс ФМ – Українські хіти",
+    "streamUrl": "https://lux.radio.tvstitch.com/ukrayinski-hiti-sd",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "525",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-uk-9e0126389d05a861",
     "name": "Радіо Лампа",
     "streamUrl": "https://cast.gossdhosting.com/listen/radio_lampa/radio.mp3",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukrainian.m3u",
     "sourceEntryId": "221",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-9fe0153ecfb1dbef",
+    "name": "Люкс ФМ – Сучасні хіти",
+    "streamUrl": "https://lux.radio.tvstitch.com/suchasni-hiti-sd",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "539",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -9629,12 +10950,51 @@
     ]
   },
   {
+    "id": "st-uk-cd3eefdaf7bad960",
+    "name": "Радіо Рибалка",
+    "streamUrl": "https://listen1.myradio24.com/rybalkafm",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "208",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-d2ae184988e3d4af",
+    "name": "Радио Барабан",
+    "streamUrl": "https://c15.radioboss.fm:18306/stream",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "348",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "st-uk-e1ae1f6b9311ea45",
     "name": "Звичайне україномовне радіо",
     "streamUrl": "https://whsh4u-panel.com/proxy/yvlxzzdx?mp=/stream",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/ukraine.m3u",
     "sourceEntryId": "170",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-e1be1d7fef3c72b4",
+    "name": "Радіо ПТРК",
+    "streamUrl": "https://service.ptrk.tv:8443/PTRK",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "414",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -9687,6 +11047,19 @@
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/r/radio_ukraine.m3u",
     "sourceEntryId": "0",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
+    "id": "st-uk-fa354b10d2fb8728",
+    "name": "Радіо Культура",
+    "streamUrl": "https://radio.ukr.radio/ur3-mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/r/radio_ukraine.m3u",
+    "sourceEntryId": "7",
     "verified": true,
     "enabled": true,
     "languageCodes": [
@@ -10029,6 +11402,19 @@
     "enabled": true,
     "languageCodes": [
       "en"
+    ]
+  },
+  {
+    "id": "st-yuppi-uk-051ff2e9cd5e3533",
+    "name": "Информатор ФМ - Yuppi!",
+    "streamUrl": "https://main.inf.fm:8103/;",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "+checked+/u/ukraine.m3u",
+    "sourceEntryId": "327",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
     ]
   },
   {

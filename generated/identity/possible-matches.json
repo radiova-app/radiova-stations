@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 154,
+  "count": 189,
   "matches": [
     {
       "stationIds": [
@@ -9,8 +9,8 @@
         "st-2nurfm-en-490d2581602e5272"
       ],
       "names": [
-        "2NUR FM - Newcastle - 103.7 FM (AAC+)",
-        "2NUR FM - Newcastle - 103.7 FM (MP3)",
+        "2NUR FM - Newcastle - 103.7 FM",
+        "2NUR FM - Newcastle - 103.7 FM",
         "2NURFM"
       ],
       "rules": [
@@ -20,7 +20,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"2NUR FM - Newcastle - 103.7 FM (AAC+)\" and \"2NURFM\" start with the same name"
+          "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -28,7 +28,7 @@
         },
         {
           "rule": "name-prefix",
-          "detail": "\"2NUR FM - Newcastle - 103.7 FM (MP3)\" and \"2NURFM\" start with the same name"
+          "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -44,7 +44,7 @@
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"2NUR FM - Newcastle - 103.7 FM (AAC+)\" and \"2NURFM\" start with the same name"
+            "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
@@ -52,7 +52,7 @@
           },
           {
             "rule": "name-prefix",
-            "detail": "\"2NUR FM - Newcastle - 103.7 FM (MP3)\" and \"2NURFM\" start with the same name"
+            "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
@@ -70,8 +70,8 @@
       ],
       "names": [
         "2TripleO",
-        "2TripleO - Sydney - 98.5 FM (AAC)",
-        "2TripleO - Sydney - 98.5 FM (MP3)"
+        "2TripleO - Sydney - 98.5 FM [AAC]",
+        "2TripleO - Sydney - 98.5 FM"
       ],
       "rules": [
         "name-prefix",
@@ -80,7 +80,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM (AAC)\" start with the same name"
+          "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM [AAC]\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -88,7 +88,7 @@
         },
         {
           "rule": "name-prefix",
-          "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM (MP3)\" start with the same name"
+          "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -104,7 +104,7 @@
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM (AAC)\" start with the same name"
+            "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM [AAC]\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
@@ -112,11 +112,52 @@
           },
           {
             "rule": "name-prefix",
-            "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM (MP3)\" start with the same name"
+            "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
             "detail": "both use stream mount streamtheworld.com/2ooo"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a",
+        "st-7-rays-radio-uk-4a57e519967887fb"
+      ],
+      "names": [
+        "7 Rays Radio Listen live",
+        "7 Rays Radio"
+      ],
+      "rules": [
+        "name-prefix",
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"7 Rays Radio Listen live\" and \"7 Rays Radio\" start with the same name"
+        },
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount laut.fm/7rays"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-7-rays-radio-uk-4a57e519967887fb",
+        "memberIds": [
+          "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"7 Rays Radio Listen live\" and \"7 Rays Radio\" start with the same name"
+          },
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount laut.fm/7rays"
           }
         ],
         "status": "proposed"
@@ -187,9 +228,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf",
+        "canonicalId": "st-liqui-radio-uk-8141fef968a6d575",
         "memberIds": [
-          "st-liqui-radio-uk-8141fef968a6d575"
+          "st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf"
         ],
         "evidence": [
           {
@@ -211,9 +252,9 @@
         "st-2bbb-bellingen-en-20864877cf08bcca"
       ],
       "names": [
-        "2 Triple B - Bellingen - 107.3 FM (AAC+)",
-        "2 Triple B - Bellingen - 107.3 FM (MP3)",
-        "2BBB Bellingen"
+        "2 Triple B - Bellingen - 107.3 FM",
+        "2 Triple B - Bellingen - 107.3 FM",
+        "2BBB Bellingen [AAC]"
       ],
       "rules": [
         "shared-provider-mount"
@@ -255,8 +296,8 @@
       ],
       "names": [
         "2BOB Radio 104.7FM",
-        "2BOB Radio - Taree - 104.7 FM (AAC)",
-        "2BOB Radio - Taree - 104.7 FM (MP3)"
+        "2BOB Radio - Taree - 104.7 FM",
+        "2BOB Radio - Taree - 104.7 FM"
       ],
       "rules": [
         "shared-provider-mount"
@@ -416,9 +457,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "candidate-752302d0c66836b696c7",
+        "canonicalId": "st-radio-m-uk-2eb3cdfd55edf03c",
         "memberIds": [
-          "st-radio-m-uk-2eb3cdfd55edf03c"
+          "candidate-752302d0c66836b696c7"
         ],
         "evidence": [
           {
@@ -463,6 +504,38 @@
     },
     {
       "stationIds": [
+        "candidate-c4dcf94dee872041c6ee",
+        "st-breakz-fm-by-rm-fm-rautemusik-de-58e9597e4dfc2735"
+      ],
+      "names": [
+        "I Love Hits History by ilovemusic.de",
+        "__BREAKZ.FM__ by rm.fm (rautemusik)"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount radiohost.de/ilmilovehitshistory"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-breakz-fm-by-rm-fm-rautemusik-de-58e9597e4dfc2735",
+        "memberIds": [
+          "candidate-c4dcf94dee872041c6ee"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount radiohost.de/ilmilovehitshistory"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
         "candidate-f29cc8e8dab7bc47a770",
         "st-rock-uk-840ebb26939eb754"
       ],
@@ -480,9 +553,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "candidate-f29cc8e8dab7bc47a770",
+        "canonicalId": "st-rock-uk-840ebb26939eb754",
         "memberIds": [
-          "st-rock-uk-840ebb26939eb754"
+          "candidate-f29cc8e8dab7bc47a770"
         ],
         "evidence": [
           {
@@ -608,9 +681,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "manual-bbn-radio-english",
+        "canonicalId": "st-w282ae-bbn-english-fm-104-3-en-f540d681d92fe1b6",
         "memberIds": [
-          "st-w282ae-bbn-english-fm-104-3-en-f540d681d92fe1b6"
+          "manual-bbn-radio-english"
         ],
         "evidence": [
           {
@@ -628,7 +701,7 @@
       ],
       "names": [
         "0nlineradio 80s",
-        "0nlineradio 80s ROCK"
+        "0nlineradio 80S ROCK"
       ],
       "rules": [
         "name-prefix"
@@ -636,7 +709,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"0nlineradio 80s\" and \"0nlineradio 80s ROCK\" start with the same name"
+          "detail": "\"0nlineradio 80s\" and \"0nlineradio 80S ROCK\" start with the same name"
         }
       ],
       "proposedMapping": {
@@ -647,7 +720,71 @@
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"0nlineradio 80s\" and \"0nlineradio 80s ROCK\" start with the same name"
+            "detail": "\"0nlineradio 80s\" and \"0nlineradio 80S ROCK\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-1-fm-classic-rock-de-d7a10057eddba1e6",
+        "st-80s-forever-we-keep-the-80s-alive-de-70673d437248d035"
+      ],
+      "names": [
+        "1.fm classic rock",
+        "80s Forever - We Keep The 80s Alive"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount srg-ssr.ch/srgssr"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-1-fm-classic-rock-de-d7a10057eddba1e6",
+        "memberIds": [
+          "st-80s-forever-we-keep-the-80s-alive-de-70673d437248d035"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount srg-ssr.ch/srgssr"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-1000-oldies-laut-fm-de-74413b1b217d1741",
+        "st-trance-by-rautemusik-rm-fm-de-6effe1e7377d19e2"
+      ],
+      "names": [
+        "1000 Oldies - laut.fm",
+        "__TRANCE__ by rautemusik (rm.fm)"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount laut.fm/1000oldies"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-trance-by-rautemusik-rm-fm-de-6effe1e7377d19e2",
+        "memberIds": [
+          "st-1000-oldies-laut-fm-de-74413b1b217d1741"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount laut.fm/1000oldies"
           }
         ],
         "status": "proposed"
@@ -660,7 +797,7 @@
       ],
       "names": [
         "101.9 ROCK",
-        "92 CITI FM"
+        "92 CITI FM [HLS]"
       ],
       "rules": [
         "shared-provider-mount"
@@ -704,9 +841,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-102-3-juice-fm-grand-forks-bc-en-1c1552793f895641",
+        "canonicalId": "st-91-7-icon-radio-en-63abb87dff61de3f",
         "memberIds": [
-          "st-91-7-icon-radio-en-63abb87dff61de3f"
+          "st-102-3-juice-fm-grand-forks-bc-en-1c1552793f895641"
         ],
         "evidence": [
           {
@@ -724,7 +861,39 @@
       ],
       "names": [
         "102.3 Juice FM Grand Forks BC",
-        "93.7 K Country"
+        "93.7 K Country [HLS]"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamb.live/sb00"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-93-7-k-country-en-57c2a16f684d87c8",
+        "memberIds": [
+          "st-102-3-juice-fm-grand-forks-bc-en-1c1552793f895641"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount streamb.live/sb00"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-102-3-juice-fm-grand-forks-bc-en-1c1552793f895641",
+        "st-94-1-juice-fm-en-7482fd7ffeaaa5d8"
+      ],
+      "names": [
+        "102.3 Juice FM Grand Forks BC",
+        "94.1 Juice FM"
       ],
       "rules": [
         "shared-provider-mount"
@@ -738,7 +907,7 @@
       "proposedMapping": {
         "canonicalId": "st-102-3-juice-fm-grand-forks-bc-en-1c1552793f895641",
         "memberIds": [
-          "st-93-7-k-country-en-57c2a16f684d87c8"
+          "st-94-1-juice-fm-en-7482fd7ffeaaa5d8"
         ],
         "evidence": [
           {
@@ -768,9 +937,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-1live-chillout-de-0b569a7f638207b8",
+        "canonicalId": "st-1live-de-bea19131459d1c93",
         "memberIds": [
-          "st-1live-de-bea19131459d1c93"
+          "st-1live-chillout-de-0b569a7f638207b8"
         ],
         "evidence": [
           {
@@ -879,12 +1048,44 @@
     },
     {
       "stationIds": [
+        "st-1live-fiehe-de-762cc8212829483b",
+        "st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9"
+      ],
+      "names": [
+        "1LIVE Fiehe",
+        "__BIGCITYBEATS.FM__ by rautemusik (rm.fm)"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount radiohost.de/0rtrendingcharts"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-1live-fiehe-de-762cc8212829483b",
+        "memberIds": [
+          "st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount radiohost.de/0rtrendingcharts"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
         "st-2st-southern-highlands-102-9-fm-mp3-en-145a9c3f9a4e2623",
         "st-2st-southern-highlands-91-7-fm-aac-en-702ff12dc841526a"
       ],
       "names": [
-        "2ST - Southern Highlands - 102.9 FM (MP3)",
-        "2ST - Southern Highlands - 91.7 FM (AAC)"
+        "2ST - Southern Highlands - 102.9 FM",
+        "2ST - Southern Highlands - 91.7 FM"
       ],
       "rules": [
         "shared-provider-mount"
@@ -928,9 +1129,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-32-uk-75c555ff956336ac",
+        "canonicalId": "st-lviv-wave-radio-uk-54492855190bfbe7",
         "memberIds": [
-          "st-lviv-wave-radio-uk-54492855190bfbe7"
+          "st-32-uk-75c555ff956336ac"
         ],
         "evidence": [
           {
@@ -947,8 +1148,8 @@
         "st-fm-97-6-ukraine-kyiv-uk-1260f86b94eb4332"
       ],
       "names": [
-        "Радіо Культура. (48 кбіт/с) [AAC]",
-        "Радіо Культура FM 97.6 - Ukraine - Kyiv [AAC]"
+        "Радіо Культура. (48 кбіт/с)",
+        "Радіо Культура FM 97.6 - Ukraine - Kyiv"
       ],
       "rules": [
         "shared-provider-mount"
@@ -975,12 +1176,44 @@
     },
     {
       "stationIds": [
+        "st-48-uk-10744ef2c8892d99",
+        "st-uk-fa354b10d2fb8728"
+      ],
+      "names": [
+        "Радіо Культура. (48 кбіт/с)",
+        "Радіо Культура"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Радіо Культура. (48 кбіт/с)\" and \"Радіо Культура\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-48-uk-10744ef2c8892d99",
+        "memberIds": [
+          "st-uk-fa354b10d2fb8728"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Радіо Культура. (48 кбіт/с)\" and \"Радіо Культура\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
         "st-4ca-846-am-cairns-online-en-e671057bb12f12f8",
         "st-4ca-cairns-846-am-mp3-en-7611f9ced4b8a80a"
       ],
       "names": [
         "4CA 846 AM CAIRNS ONLINE",
-        "4CA - Cairns - 846 AM (MP3)"
+        "4CA - Cairns - 846 AM"
       ],
       "rules": [
         "shared-provider-mount"
@@ -1012,7 +1245,7 @@
       ],
       "names": [
         "4MK 1026 AM Mackay",
-        "4MK - Mackay - 1026 AM (MP3)"
+        "4MK - Mackay - 1026 AM"
       ],
       "rules": [
         "shared-provider-mount"
@@ -1044,7 +1277,7 @@
       ],
       "names": [
         "4RO 990 AM Rockhampton",
-        "4RO - Rockhampton - 990 AM (MP3)"
+        "4RO - Rockhampton - 990 AM"
       ],
       "rules": [
         "shared-provider-mount"
@@ -1075,8 +1308,8 @@
         "st-4rr-fm-charleville-105-7-fm-sd-mp3-en-c077588cdf582636"
       ],
       "names": [
-        "4RR FM - Charleville - 105.7 FM (HD) (MP3)",
-        "4RR FM - Charleville - 105.7 FM (SD) (MP3)"
+        "4RR FM - Charleville - 105.7 FM",
+        "4RR FM - Charleville - 105.7 FM"
       ],
       "rules": [
         "same-name"
@@ -1084,7 +1317,7 @@
       "evidence": [
         {
           "rule": "same-name",
-          "detail": "same name \"4RR FM - Charleville - 105.7 FM (HD) (MP3)\" without enough proof of one station (same or unknown codec)"
+          "detail": "same name \"4RR FM - Charleville - 105.7 FM\" without enough proof of one station (same or unknown codec)"
         }
       ],
       "proposedMapping": {
@@ -1095,7 +1328,39 @@
         "evidence": [
           {
             "rule": "same-name",
-            "detail": "same name \"4RR FM - Charleville - 105.7 FM (HD) (MP3)\" without enough proof of one station (same or unknown codec)"
+            "detail": "same name \"4RR FM - Charleville - 105.7 FM\" without enough proof of one station (same or unknown codec)"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a",
+        "st-radio-free-ukraine-uk-3e1b013daece9681"
+      ],
+      "names": [
+        "7 Rays Radio Listen live",
+        "Radio Free Ukraine"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount laut.fm/7rays"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-radio-free-ukraine-uk-3e1b013daece9681",
+        "memberIds": [
+          "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount laut.fm/7rays"
           }
         ],
         "status": "proposed"
@@ -1140,7 +1405,7 @@
       ],
       "names": [
         "91.7 ICON Radio",
-        "93.7 K Country"
+        "93.7 K Country [HLS]"
       ],
       "rules": [
         "shared-provider-mount"
@@ -1155,6 +1420,70 @@
         "canonicalId": "st-91-7-icon-radio-en-63abb87dff61de3f",
         "memberIds": [
           "st-93-7-k-country-en-57c2a16f684d87c8"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount streamb.live/sb00"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-91-7-icon-radio-en-63abb87dff61de3f",
+        "st-94-1-juice-fm-en-7482fd7ffeaaa5d8"
+      ],
+      "names": [
+        "91.7 ICON Radio",
+        "94.1 Juice FM"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamb.live/sb00"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-91-7-icon-radio-en-63abb87dff61de3f",
+        "memberIds": [
+          "st-94-1-juice-fm-en-7482fd7ffeaaa5d8"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount streamb.live/sb00"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-93-7-k-country-en-57c2a16f684d87c8",
+        "st-94-1-juice-fm-en-7482fd7ffeaaa5d8"
+      ],
+      "names": [
+        "93.7 K Country [HLS]",
+        "94.1 Juice FM"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount streamb.live/sb00"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-93-7-k-country-en-57c2a16f684d87c8",
+        "memberIds": [
+          "st-94-1-juice-fm-en-7482fd7ffeaaa5d8"
         ],
         "evidence": [
           {
@@ -1555,7 +1884,7 @@
         "st-al-jazeera-english-en-ac8345f614303298"
       ],
       "names": [
-        "Al Jazeera - English [MP3]",
+        "Al Jazeera - English",
         "Al Jazeera English [HLS]"
       ],
       "rules": [
@@ -1564,7 +1893,7 @@
       "evidence": [
         {
           "rule": "same-name",
-          "detail": "same name \"Al Jazeera - English [MP3]\" without enough proof of one station (different codecs, different providers)"
+          "detail": "same name \"Al Jazeera - English\" without enough proof of one station (different codecs, different providers)"
         }
       ],
       "proposedMapping": {
@@ -1575,7 +1904,39 @@
         "evidence": [
           {
             "rule": "same-name",
-            "detail": "same name \"Al Jazeera - English [MP3]\" without enough proof of one station (different codecs, different providers)"
+            "detail": "same name \"Al Jazeera - English\" without enough proof of one station (different codecs, different providers)"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-background-uk-1942f68a17993bbc",
+        "st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988"
+      ],
+      "names": [
+        "Background",
+        "Radio Background – Kiev – Kyiv City – UA"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount myradio24.com/84802"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-radio-background-kiev-kyiv-city-ua-uk-0356bdba93090988",
+        "memberIds": [
+          "st-background-uk-1942f68a17993bbc"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount myradio24.com/84802"
           }
         ],
         "status": "proposed"
@@ -1780,7 +2141,7 @@
       ],
       "names": [
         "BBN English",
-        "WDBW-LP - BBN 97.3 FM [AAC]"
+        "WDBW-LP - BBN 97.3 FM"
       ],
       "rules": [
         "shared-provider-mount"
@@ -2863,6 +3224,38 @@
     },
     {
       "stationIds": [
+        "st-deutsche-hits-by-rautemusik-rm-fm-de-9821ab86effbc696",
+        "st-trap-by-rautemusik-rm-fm-de-7399ddf214f59cfe"
+      ],
+      "names": [
+        "__DEUTSCHE HITS__ by rautemusik (rm.fm)",
+        "__TRAP__ by rautemusik (rm.fm)"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount radiohost.de/trap"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-deutsche-hits-by-rautemusik-rm-fm-de-9821ab86effbc696",
+        "memberIds": [
+          "st-trap-by-rautemusik-rm-fm-de-7399ddf214f59cfe"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount radiohost.de/trap"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
         "st-dj-club-charts-club-classics-festival-hits-remix-5aee2006596d589e",
         "st-mainstage-charts-your-festival-radio-edm-techno--eb13fb9082005d68"
       ],
@@ -3151,6 +3544,38 @@
     },
     {
       "stationIds": [
+        "st-fm-97-6-ukraine-kyiv-uk-1260f86b94eb4332",
+        "st-uk-fa354b10d2fb8728"
+      ],
+      "names": [
+        "Радіо Культура FM 97.6 - Ukraine - Kyiv",
+        "Радіо Культура"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Радіо Культура FM 97.6 - Ukraine - Kyiv\" and \"Радіо Культура\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-fm-97-6-ukraine-kyiv-uk-1260f86b94eb4332",
+        "memberIds": [
+          "st-uk-fa354b10d2fb8728"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Радіо Культура FM 97.6 - Ukraine - Kyiv\" and \"Радіо Культура\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
         "st-fm-pop-hits-from-ukraine-uk-eeb5b8e5dcd96ce2",
         "st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be"
       ],
@@ -3343,12 +3768,76 @@
     },
     {
       "stationIds": [
+        "st-informator-rock-radio-uk-3ae79ab5f902037a",
+        "st-informator-rock-uk-99a28fac8eabaaec"
+      ],
+      "names": [
+        "Informator Rock Radio",
+        "Informator Rock"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Informator Rock Radio\" and \"Informator Rock\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-informator-rock-radio-uk-3ae79ab5f902037a",
+        "memberIds": [
+          "st-informator-rock-uk-99a28fac8eabaaec"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Informator Rock Radio\" and \"Informator Rock\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-instrumental-orchestra-hits-listen-live-uk-2cea3c22be80179c",
+        "st-instrumental-orchestral-hits-uk-242735605ed60cfa"
+      ],
+      "names": [
+        "Instrumental orchestra HITS Listen live",
+        "Instrumental & Orchestral Hits"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount laut.fm/instrumentalorchestralhits"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-instrumental-orchestra-hits-listen-live-uk-2cea3c22be80179c",
+        "memberIds": [
+          "st-instrumental-orchestral-hits-uk-242735605ed60cfa"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount laut.fm/instrumentalorchestralhits"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
         "st-k217fd-bbn-english-fm-91-3-en-674c0f9a9759991b",
         "st-wyfq-bbn-english-93-5-fm-wadesboro-nc-en-232eb5029c643cf4"
       ],
       "names": [
         "K217FD - BBN English FM - 91.3",
-        "WDBW-LP - BBN 97.3 FM [AAC]"
+        "WDBW-LP - BBN 97.3 FM"
       ],
       "rules": [
         "shared-provider-mount"
@@ -3368,6 +3857,70 @@
           {
             "rule": "shared-provider-mount",
             "detail": "both use stream mount bbnradio.org/english"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-keks-fm-kiev-uk-78fcf59211880cf3",
+        "st-keks-radio-uk-d23ca939200db149"
+      ],
+      "names": [
+        "KEKS FM Kiev",
+        "KEKS Radio"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount myradio24.com/5390"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-keks-fm-kiev-uk-78fcf59211880cf3",
+        "memberIds": [
+          "st-keks-radio-uk-d23ca939200db149"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount myradio24.com/5390"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-keks-fm-kiev-uk-78fcf59211880cf3",
+        "st-kexxx-fm-ukraine-uk-c07c9950417ba1f6"
+      ],
+      "names": [
+        "KEKS FM Kiev",
+        "KEXXX FM Ukraine"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount myradio24.com/4171"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-keks-fm-kiev-uk-78fcf59211880cf3",
+        "memberIds": [
+          "st-kexxx-fm-ukraine-uk-c07c9950417ba1f6"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount myradio24.com/4171"
           }
         ],
         "status": "proposed"
@@ -3407,6 +3960,70 @@
     },
     {
       "stationIds": [
+        "st-kexxx-light-uk-b92f293299a923bb",
+        "st-kexxx-lite-relaxing-tunes-from-ukraine-uk-01a3518f7e57c102"
+      ],
+      "names": [
+        "KEXXX Light",
+        "KEXXX lite - Relaxing Tunes from Ukraine"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount myradio24.com/78387"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-kexxx-lite-relaxing-tunes-from-ukraine-uk-01a3518f7e57c102",
+        "memberIds": [
+          "st-kexxx-light-uk-b92f293299a923bb"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount myradio24.com/78387"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef",
+        "st-top40-by-rautemusik-rm-fm-de-0fc6519f4b423409"
+      ],
+      "names": [
+        "__LOUNGE__ by rautemusik (rm.fm)",
+        "__TOP40__ by rautemusik (rm.fm)"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount radiohost.de/lounge"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef",
+        "memberIds": [
+          "st-top40-by-rautemusik-rm-fm-de-0fc6519f4b423409"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount radiohost.de/lounge"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
         "st-lux-fm-lviv-104-7-ukraine-lviv-uk-4f8fd8312fc60e52",
         "st-lux-fm-p-lviv-104-7-fm-lviv-l-vivs-ka-oblast-ua--5267b069ff2b61f9"
       ],
@@ -3439,11 +4056,43 @@
     },
     {
       "stationIds": [
+        "st-lux-fm-lviv-104-7-ukraine-lviv-uk-4f8fd8312fc60e52",
+        "st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766"
+      ],
+      "names": [
+        "Lux FM Lviv 104.7 - Ukraine - Lviv",
+        "Lux FM"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Lux FM Lviv 104.7 - Ukraine - Lviv\" and \"Lux FM\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766",
+        "memberIds": [
+          "st-lux-fm-lviv-104-7-ukraine-lviv-uk-4f8fd8312fc60e52"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Lux FM Lviv 104.7 - Ukraine - Lviv\" and \"Lux FM\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
         "st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766",
         "st-nostalgie-99-0-uk-c19e0c51879abcee"
       ],
       "names": [
-        "Lux FM - Ukraine - Kyiv",
+        "Lux FM",
         "Радіо Nostalgie 99.0"
       ],
       "rules": [
@@ -3475,8 +4124,8 @@
         "st-radio-lux-fm-ukraine-uk-f220b8ff1953f3da"
       ],
       "names": [
-        "Lux FM - Ukraine - Kyiv",
-        "Radio Lux FM Ukraine [MP3]"
+        "Lux FM",
+        "Радіо Люкс"
       ],
       "rules": [
         "shared-provider-mount"
@@ -3507,7 +4156,7 @@
         "st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be"
       ],
       "names": [
-        "Lux FM - Ukraine - Kyiv",
+        "Lux FM",
         "Radio Maximum - Ukraine - Kyiv"
       ],
       "rules": [
@@ -3763,8 +4412,8 @@
         "st-mixify-english-hits-en-f208cd569b48e466"
       ],
       "names": [
-        "Mixify English Hits - 64 - India - [MP3]",
-        "MixiFy English Hits [MP3]"
+        "Mixify English Hits - 64 - India",
+        "MixiFy English Hits"
       ],
       "rules": [
         "name-prefix"
@@ -3772,7 +4421,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"Mixify English Hits - 64 - India - [MP3]\" and \"MixiFy English Hits [MP3]\" start with the same name"
+          "detail": "\"Mixify English Hits - 64 - India\" and \"MixiFy English Hits\" start with the same name"
         }
       ],
       "proposedMapping": {
@@ -3783,7 +4432,7 @@
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"Mixify English Hits - 64 - India - [MP3]\" and \"MixiFy English Hits [MP3]\" start with the same name"
+            "detail": "\"Mixify English Hits - 64 - India\" and \"MixiFy English Hits\" start with the same name"
           }
         ],
         "status": "proposed"
@@ -3988,7 +4637,7 @@
       ],
       "names": [
         "Радіо Nostalgie 99.0",
-        "Radio Lux FM Ukraine [MP3]"
+        "Радіо Люкс"
       ],
       "rules": [
         "shared-provider-mount"
@@ -4047,11 +4696,43 @@
     },
     {
       "stationIds": [
+        "st-ptrk-radio-ukraine-pavlohrad-uk-e409f6d65ace50ea",
+        "st-uk-e1be1d7fef3c72b4"
+      ],
+      "names": [
+        "ПТРК",
+        "Радіо ПТРК"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount ptrk.tv/ptrk"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-ptrk-radio-ukraine-pavlohrad-uk-e409f6d65ace50ea",
+        "memberIds": [
+          "st-uk-e1be1d7fef3c72b4"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount ptrk.tv/ptrk"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
         "st-radio-lux-fm-ukraine-uk-f220b8ff1953f3da",
         "st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be"
       ],
       "names": [
-        "Radio Lux FM Ukraine [MP3]",
+        "Радіо Люкс",
         "Radio Maximum - Ukraine - Kyiv"
       ],
       "rules": [
@@ -4128,9 +4809,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be",
+        "canonicalId": "st-radio-m-uk-2eb3cdfd55edf03c",
         "memberIds": [
-          "st-radio-m-uk-2eb3cdfd55edf03c"
+          "st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be"
         ],
         "evidence": [
           {
@@ -4243,8 +4924,8 @@
         "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118"
       ],
       "names": [
-        "Українське радіо [MP3]",
-        "Українське радіо [MP3]"
+        "Українське радіо",
+        "Українське радіо"
       ],
       "rules": [
         "same-name"
@@ -4252,7 +4933,7 @@
       "evidence": [
         {
           "rule": "same-name",
-          "detail": "same name \"Українське радіо [MP3]\" without enough proof of one station (same or unknown codec, different providers)"
+          "detail": "same name \"Українське радіо\" without enough proof of one station (same or unknown codec, different providers)"
         }
       ],
       "proposedMapping": {
@@ -4263,7 +4944,199 @@
         "evidence": [
           {
             "rule": "same-name",
-            "detail": "same name \"Українське радіо [MP3]\" without enough proof of one station (same or unknown codec, different providers)"
+            "detail": "same name \"Українське радіо\" without enough proof of one station (same or unknown codec, different providers)"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "st-uk-027570475b6b3299"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Тернопіль"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Тернопіль\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "memberIds": [
+          "st-uk-027570475b6b3299"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Тернопіль\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "st-uk-06b40095340f0bcb"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Харків"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Харків\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "memberIds": [
+          "st-uk-06b40095340f0bcb"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Харків\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "st-uk-1e72e971535202d1"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Миколаїв"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Миколаїв\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "memberIds": [
+          "st-uk-1e72e971535202d1"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Миколаїв\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "st-uk-564259f34bd03c9d"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Рось"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Рось\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "memberIds": [
+          "st-uk-564259f34bd03c9d"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Рось\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "st-uk-6e25025bb68f0a6f"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Лтава"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Лтава\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "memberIds": [
+          "st-uk-6e25025bb68f0a6f"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Лтава\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "st-uk-89cd80ae7a667eb7"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Ужгород"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Ужгород\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-radio-ukraine-first-channel-uk-54d5bbed210efa02",
+        "memberIds": [
+          "st-uk-89cd80ae7a667eb7"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Ужгород\" start with the same name"
           }
         ],
         "status": "proposed"
@@ -4275,8 +5148,8 @@
         "st-ukraine-vinnytsia-uk-9627bf214620e5d0"
       ],
       "names": [
-        "Українське радіо [MP3]",
-        "Українське радіо - Ukraine - Vinnytsia [MP3]"
+        "Українське радіо",
+        "Українське радіо - Ukraine - Vinnytsia"
       ],
       "rules": [
         "name-prefix"
@@ -4284,7 +5157,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"Українське радіо [MP3]\" and \"Українське радіо - Ukraine - Vinnytsia [MP3]\" start with the same name"
+          "detail": "\"Українське радіо\" and \"Українське радіо - Ukraine - Vinnytsia\" start with the same name"
         }
       ],
       "proposedMapping": {
@@ -4295,7 +5168,39 @@
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"Українське радіо [MP3]\" and \"Українське радіо - Ukraine - Vinnytsia [MP3]\" start with the same name"
+            "detail": "\"Українське радіо\" and \"Українське радіо - Ukraine - Vinnytsia\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-radio-ukrainian-song-uk-44c7da328396ce8a",
+        "st-uk-4e59c1a9c2a7984e"
+      ],
+      "names": [
+        "Радіо Українська Пісня",
+        "Українська Пісня"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount myradio24.com/50904"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-radio-ukrainian-song-uk-44c7da328396ce8a",
+        "memberIds": [
+          "st-uk-4e59c1a9c2a7984e"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount myradio24.com/50904"
           }
         ],
         "status": "proposed"
@@ -4976,11 +5881,11 @@
     {
       "stationIds": [
         "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
-        "st-ukraine-vinnytsia-uk-9627bf214620e5d0"
+        "st-uk-027570475b6b3299"
       ],
       "names": [
-        "Українське радіо [MP3]",
-        "Українське радіо - Ukraine - Vinnytsia [MP3]"
+        "Українське радіо",
+        "Українське радіо Тернопіль"
       ],
       "rules": [
         "name-prefix"
@@ -4988,7 +5893,199 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"Українське радіо [MP3]\" and \"Українське радіо - Ukraine - Vinnytsia [MP3]\" start with the same name"
+          "detail": "\"Українське радіо\" and \"Українське радіо Тернопіль\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "memberIds": [
+          "st-uk-027570475b6b3299"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Тернопіль\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "st-uk-06b40095340f0bcb"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Харків"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Харків\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "memberIds": [
+          "st-uk-06b40095340f0bcb"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Харків\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "st-uk-1e72e971535202d1"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Миколаїв"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Миколаїв\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "memberIds": [
+          "st-uk-1e72e971535202d1"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Миколаїв\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "st-uk-564259f34bd03c9d"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Рось"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Рось\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "memberIds": [
+          "st-uk-564259f34bd03c9d"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Рось\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "st-uk-6e25025bb68f0a6f"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Лтава"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Лтава\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "memberIds": [
+          "st-uk-6e25025bb68f0a6f"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Лтава\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "st-uk-89cd80ae7a667eb7"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо Ужгород"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо Ужгород\" start with the same name"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "memberIds": [
+          "st-uk-89cd80ae7a667eb7"
+        ],
+        "evidence": [
+          {
+            "rule": "name-prefix",
+            "detail": "\"Українське радіо\" and \"Українське радіо Ужгород\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-ua-radio-1-ukraine-kyiv-uk-65a40d586284a118",
+        "st-ukraine-vinnytsia-uk-9627bf214620e5d0"
+      ],
+      "names": [
+        "Українське радіо",
+        "Українське радіо - Ukraine - Vinnytsia"
+      ],
+      "rules": [
+        "name-prefix"
+      ],
+      "evidence": [
+        {
+          "rule": "name-prefix",
+          "detail": "\"Українське радіо\" and \"Українське радіо - Ukraine - Vinnytsia\" start with the same name"
         }
       ],
       "proposedMapping": {
@@ -4999,7 +6096,39 @@
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"Українське радіо [MP3]\" and \"Українське радіо - Ukraine - Vinnytsia [MP3]\" start with the same name"
+            "detail": "\"Українське радіо\" and \"Українське радіо - Ukraine - Vinnytsia\" start with the same name"
+          }
+        ],
+        "status": "proposed"
+      }
+    },
+    {
+      "stationIds": [
+        "st-uk-5ae22db4270a4be2",
+        "st-uk-8af9415f0703e892"
+      ],
+      "names": [
+        "Радио СВЕТ",
+        "Голос надії"
+      ],
+      "rules": [
+        "shared-provider-mount"
+      ],
+      "evidence": [
+        {
+          "rule": "shared-provider-mount",
+          "detail": "both use stream mount radio.co/s052c"
+        }
+      ],
+      "proposedMapping": {
+        "canonicalId": "st-uk-5ae22db4270a4be2",
+        "memberIds": [
+          "st-uk-8af9415f0703e892"
+        ],
+        "evidence": [
+          {
+            "rule": "shared-provider-mount",
+            "detail": "both use stream mount radio.co/s052c"
           }
         ],
         "status": "proposed"
@@ -5024,9 +6153,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-w249ch-bbn-english-97-7-en-87036edc778be9cd",
+        "canonicalId": "st-w282ae-bbn-english-fm-104-3-en-f540d681d92fe1b6",
         "memberIds": [
-          "st-w282ae-bbn-english-fm-104-3-en-f540d681d92fe1b6"
+          "st-w249ch-bbn-english-97-7-en-87036edc778be9cd"
         ],
         "evidence": [
           {
