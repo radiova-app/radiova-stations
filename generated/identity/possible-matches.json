@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 185,
+  "count": 184,
   "matches": [
     {
       "stationIds": [
@@ -70,7 +70,7 @@
       ],
       "names": [
         "2TripleO",
-        "2TripleO - Sydney - 98.5 FM [AAC]",
+        "2TripleO - Sydney - 98.5 FM",
         "2TripleO - Sydney - 98.5 FM"
       ],
       "rules": [
@@ -80,7 +80,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM [AAC]\" start with the same name"
+          "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -104,7 +104,7 @@
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM [AAC]\" start with the same name"
+            "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
@@ -3928,43 +3928,11 @@
     },
     {
       "stationIds": [
-        "st-lux-fm-lviv-104-7-ukraine-lviv-uk-4f8fd8312fc60e52",
-        "st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766"
-      ],
-      "names": [
-        "Lux FM Lviv 104.7 - Ukraine - Lviv",
-        "Lux FM"
-      ],
-      "rules": [
-        "name-prefix"
-      ],
-      "evidence": [
-        {
-          "rule": "name-prefix",
-          "detail": "\"Lux FM Lviv 104.7 - Ukraine - Lviv\" and \"Lux FM\" start with the same name"
-        }
-      ],
-      "proposedMapping": {
-        "canonicalId": "st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766",
-        "memberIds": [
-          "st-lux-fm-lviv-104-7-ukraine-lviv-uk-4f8fd8312fc60e52"
-        ],
-        "evidence": [
-          {
-            "rule": "name-prefix",
-            "detail": "\"Lux FM Lviv 104.7 - Ukraine - Lviv\" and \"Lux FM\" start with the same name"
-          }
-        ],
-        "status": "proposed"
-      }
-    },
-    {
-      "stationIds": [
         "st-lux-fm-ukraine-kyiv-uk-f1aaeeb6f9367766",
         "st-nostalgie-99-0-uk-c19e0c51879abcee"
       ],
       "names": [
-        "Lux FM",
+        "Lux FM - Ukraine - Kyiv",
         "Радіо Nostalgie 99.0"
       ],
       "rules": [
@@ -3996,8 +3964,8 @@
         "st-radio-lux-fm-ukraine-uk-f220b8ff1953f3da"
       ],
       "names": [
-        "Lux FM",
-        "Радіо Люкс"
+        "Lux FM - Ukraine - Kyiv",
+        "Radio Lux FM Ukraine"
       ],
       "rules": [
         "shared-provider-mount"
@@ -4028,7 +3996,7 @@
         "st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be"
       ],
       "names": [
-        "Lux FM",
+        "Lux FM - Ukraine - Kyiv",
         "Radio Maximum - Ukraine - Kyiv"
       ],
       "rules": [
@@ -4509,7 +4477,7 @@
       ],
       "names": [
         "Радіо Nostalgie 99.0",
-        "Радіо Люкс"
+        "Radio Lux FM Ukraine"
       ],
       "rules": [
         "shared-provider-mount"
@@ -4604,7 +4572,7 @@
         "st-radio-maximum-ukraine-kyiv-uk-528c21c1e1b588be"
       ],
       "names": [
-        "Радіо Люкс",
+        "Radio Lux FM Ukraine",
         "Radio Maximum - Ukraine - Kyiv"
       ],
       "rules": [

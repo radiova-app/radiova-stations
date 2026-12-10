@@ -260,15 +260,11 @@ https://rautemusik.stream25.radiohost.de/12punks?ref=radiobrowser&upd-meta&upd-s
 #EXTINF:-1 tvg-id="st-1live-chillout-de-0b569a7f638207b8" radio-endpoint-id="ep-4a7e738f5d0c8c69" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE Chillout [MP3 128]
 https://f121.rndfnk.com/ard/wdr/1live/chillout/mp3/128/stream.mp3?cid=01GRBW9YMFF3AKBC3JQ513E69J&sid=3Kpsd2TzD6d7uiMzvpZaQ5VxNLh&token=CCBfRzwAoX5UmWD56Bcn64XXO7iJE5YA5zfLyBvUd8s&tvf=VsX_pQJ83xhmMTIxLnJuZGZuay5jb20
 #EXTINF:-1 tvg-id="st-1live-de-bea19131459d1c93" radio-endpoint-id="ep-70ce5199f2a7ca3b" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE [MP3 128]
-http://d131.rndfnk.com/ard/wdr/1live/live/mp3/128/stream.mp3?cid=01FBRZTS1K1TCD4KA2YZ1ND8X3&sid=3KpStNSIv2WsqBz4GCW4IJuFWEm&token=0m2eq_N3BiDXbzT7DCIeobU4SO3gVOtewOI1ou8INbE&tvf=-vwAE3Zw3xhkMTMxLnJuZGZuay5jb20
-#EXTINF:-1 tvg-id="st-1live-de-bea19131459d1c93" radio-endpoint-id="ep-70ce5199f2a7ca3b" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE [MP3 128]
 https://d131.rndfnk.com/ard/wdr/1live/live/mp3/128/stream.mp3?cid=01FBRZTS1K1TCD4KA2YZ1ND8X3&sid=3KpStNSIv2WsqBz4GCW4IJuFWEm&token=0m2eq_N3BiDXbzT7DCIeobU4SO3gVOtewOI1ou8INbE&tvf=-vwAE3Zw3xhkMTMxLnJuZGZuay5jb20
 #EXTINF:-1 tvg-id="st-1live-de-bea19131459d1c93" radio-endpoint-id="ep-554b543865bb60c8" radio-codec="hls" group-title="de" tvg-country="DE" tvg-language="de",1LIVE [HLS]
 https://wdrhf.akamaized.net/hls/live/2027955/1live/192/seglist.m3u8
 #EXTINF:-1 tvg-id="st-1live-diggi-https-de-3bb61a19efb5c3e7" radio-endpoint-id="ep-dc3c355c29525dd4" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE DIGGI -- (https) [MP3 128]
 https://d111.rndfnk.com/ard/wdr/1live/diggi/mp3/128/stream.mp3?cid=01FBS02KK2TSYGZSY19X8ZJ3RK&sid=3KpoQLrEk7Dnt6NXnG4yfOi5qr5&token=MqMjbBg6h9exeDsfpfD_FVHmk3084DCPtHJkD9ntDBM&tvf=v4innR963xhkMTExLnJuZGZuay5jb20
-#EXTINF:-1 tvg-id="st-1live-fiehe-de-762cc8212829483b" radio-endpoint-id="ep-fd86479c20be9887" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE Fiehe [MP3 128]
-http://f131.rndfnk.com/ard/wdr/1live/chillout/mp3/128/stream.mp3?cid=01GRBW9YMFF3AKBC3JQ513E69J&sid=3KprNnO5DkO1RoNxIiAi1rUQSkM&token=veu9jPDRfHYvlLIsRq3sbJF6Ze5csFf9wtlHm08Z_zM&tvf=4QrOdHN73xhmMTMxLnJuZGZuay5jb20
 #EXTINF:-1 tvg-id="st-1live-fiehe-de-762cc8212829483b" radio-endpoint-id="ep-17ebff5e1990dcbb" radio-codec="mp3" radio-bitrate="192" tvg-logo="https://radio.streamitter.com/images/logos/GBUSJP.png" group-title="de" tvg-country="DE" tvg-language="de",1LIVE Fiehe [MP3 192]
 https://0nlineradio.stream13.radiohost.de/0r-trending-charts?ref=tiny&path=addrad.io%2F4WRMKB&upd-meta&upd-scheme=https&_art=dD0xNzkzNDI4NTc0JmQ9OGZkZTQzNzYwOGVjNjBkNTA1ODc
 #EXTINF:-1 tvg-id="st-1live-fiehe-de-762cc8212829483b" radio-endpoint-id="ep-fd86479c20be9887" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE Fiehe [MP3 128]

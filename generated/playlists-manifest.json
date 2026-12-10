@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T18:54:27.693Z",
+  "generatedAt": "2026-12-10T20:16:40.630Z",
   "source": "manual+automatic",
   "playlists": [
     {
       "path": "playlists/all.m3u",
       "stationCount": 773,
-      "endpointCount": 946,
-      "sha256": "c8df3d53635a3e2b69f22b2bbfeee518ca6586a94548a602acb510e7ce240ffa",
-      "generatedAt": "2026-12-10T18:54:27.693Z",
+      "endpointCount": 949,
+      "sha256": "fa47f988b4ea724fb4c9329fbf8e8a9c8ae89e503bb40c406e37fb20c5c85145",
+      "generatedAt": "2026-12-10T20:16:40.630Z",
       "source": "manual+automatic"
     },
     {
       "path": "playlists/de.m3u",
       "stationCount": 184,
-      "endpointCount": 217,
-      "sha256": "c59bde150b6c9cd1929b3ed92f3ae2847c711e4cdffc93c7a54bcf56812f3546",
-      "generatedAt": "2026-12-10T18:54:27.693Z",
+      "endpointCount": 215,
+      "sha256": "540adb539bb688efe9f6b72b14c01a2bdb9f6410642db88abf9a4f9c35cf298d",
+      "generatedAt": "2026-12-10T20:16:40.630Z",
       "source": "manual+automatic"
     },
     {
       "path": "playlists/en.m3u",
       "stationCount": 299,
-      "endpointCount": 362,
-      "sha256": "bd9b76b3e57e4b163f846b9de314f307b8fbd1661b66e41c09cc89d350c81e9d",
-      "generatedAt": "2026-12-10T18:54:27.693Z",
+      "endpointCount": 366,
+      "sha256": "fc3e692ae407030f5ba939233f0684d1149870d983f80d7b5632234e12e38887",
+      "generatedAt": "2026-12-10T20:16:40.630Z",
       "source": "manual+automatic"
     },
     {
@@ -32,15 +32,15 @@
       "stationCount": 47,
       "endpointCount": 47,
       "sha256": "c9da77f1b0a0a2405e8cde3ef8d5ed0d13d17b4d3ee0f3dbf01eda98039f524b",
-      "generatedAt": "2026-12-10T18:54:27.693Z",
+      "generatedAt": "2026-12-10T20:16:40.630Z",
       "source": "manual+automatic"
     },
     {
       "path": "playlists/uk.m3u",
       "stationCount": 246,
-      "endpointCount": 327,
-      "sha256": "c00fd18eb3974bde342af7570879285190ff3c90184eff2fdda75e6a7f42891f",
-      "generatedAt": "2026-12-10T18:54:27.693Z",
+      "endpointCount": 328,
+      "sha256": "e54b59a95a689feb0beed50c866da2e774666bbc2975ac7b5621b2299ffecfd6",
+      "generatedAt": "2026-12-10T20:16:40.630Z",
       "source": "manual+automatic"
     }
   ]
