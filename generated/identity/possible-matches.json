@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 189,
+  "count": 185,
   "matches": [
     {
       "stationIds": [
@@ -36,10 +36,10 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad",
+        "canonicalId": "st-2nurfm-en-490d2581602e5272",
         "memberIds": [
-          "st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07",
-          "st-2nurfm-en-490d2581602e5272"
+          "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad",
+          "st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07"
         ],
         "evidence": [
           {
@@ -96,9 +96,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-2tripleo-en-039e38bdf5e6f9d1",
+        "canonicalId": "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f",
         "memberIds": [
-          "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f",
+          "st-2tripleo-en-039e38bdf5e6f9d1",
           "st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e"
         ],
         "evidence": [
@@ -146,9 +146,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-7-rays-radio-uk-4a57e519967887fb",
+        "canonicalId": "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a",
         "memberIds": [
-          "st-7-rays-radio-listen-live-uk-3e35d84be0ebad8a"
+          "st-7-rays-radio-uk-4a57e519967887fb"
         ],
         "evidence": [
           {
@@ -228,9 +228,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-liqui-radio-uk-8141fef968a6d575",
+        "canonicalId": "st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf",
         "memberIds": [
-          "st-liqui-radio-ukraine-kyiv-uk-0cbdaf59c2d17fbf"
+          "st-liqui-radio-uk-8141fef968a6d575"
         ],
         "evidence": [
           {
@@ -270,10 +270,10 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57",
+        "canonicalId": "st-2bbb-bellingen-en-20864877cf08bcca",
         "memberIds": [
-          "st-2-triple-b-bellingen-107-3-fm-mp3-en-527dc0f26735ca40",
-          "st-2bbb-bellingen-en-20864877cf08bcca"
+          "st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57",
+          "st-2-triple-b-bellingen-107-3-fm-mp3-en-527dc0f26735ca40"
         ],
         "evidence": [
           {
@@ -504,38 +504,6 @@
     },
     {
       "stationIds": [
-        "candidate-c4dcf94dee872041c6ee",
-        "st-breakz-fm-by-rm-fm-rautemusik-de-58e9597e4dfc2735"
-      ],
-      "names": [
-        "I Love Hits History by ilovemusic.de",
-        "__BREAKZ.FM__ by rm.fm (rautemusik)"
-      ],
-      "rules": [
-        "shared-provider-mount"
-      ],
-      "evidence": [
-        {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount radiohost.de/ilmilovehitshistory"
-        }
-      ],
-      "proposedMapping": {
-        "canonicalId": "st-breakz-fm-by-rm-fm-rautemusik-de-58e9597e4dfc2735",
-        "memberIds": [
-          "candidate-c4dcf94dee872041c6ee"
-        ],
-        "evidence": [
-          {
-            "rule": "shared-provider-mount",
-            "detail": "both use stream mount radiohost.de/ilmilovehitshistory"
-          }
-        ],
-        "status": "proposed"
-      }
-    },
-    {
-      "stationIds": [
         "candidate-f29cc8e8dab7bc47a770",
         "st-rock-uk-840ebb26939eb754"
       ],
@@ -553,9 +521,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-rock-uk-840ebb26939eb754",
+        "canonicalId": "candidate-f29cc8e8dab7bc47a770",
         "memberIds": [
-          "candidate-f29cc8e8dab7bc47a770"
+          "st-rock-uk-840ebb26939eb754"
         ],
         "evidence": [
           {
@@ -681,9 +649,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-w282ae-bbn-english-fm-104-3-en-f540d681d92fe1b6",
+        "canonicalId": "manual-bbn-radio-english",
         "memberIds": [
-          "manual-bbn-radio-english"
+          "st-w282ae-bbn-english-fm-104-3-en-f540d681d92fe1b6"
         ],
         "evidence": [
           {
@@ -701,7 +669,7 @@
       ],
       "names": [
         "0nlineradio 80s",
-        "0nlineradio 80S ROCK"
+        "0nlineradio 80s ROCK"
       ],
       "rules": [
         "name-prefix"
@@ -709,7 +677,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"0nlineradio 80s\" and \"0nlineradio 80S ROCK\" start with the same name"
+          "detail": "\"0nlineradio 80s\" and \"0nlineradio 80s ROCK\" start with the same name"
         }
       ],
       "proposedMapping": {
@@ -720,7 +688,7 @@
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"0nlineradio 80s\" and \"0nlineradio 80S ROCK\" start with the same name"
+            "detail": "\"0nlineradio 80s\" and \"0nlineradio 80s ROCK\" start with the same name"
           }
         ],
         "status": "proposed"
@@ -1048,38 +1016,6 @@
     },
     {
       "stationIds": [
-        "st-1live-fiehe-de-762cc8212829483b",
-        "st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9"
-      ],
-      "names": [
-        "1LIVE Fiehe",
-        "__BIGCITYBEATS.FM__ by rautemusik (rm.fm)"
-      ],
-      "rules": [
-        "shared-provider-mount"
-      ],
-      "evidence": [
-        {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount radiohost.de/0rtrendingcharts"
-        }
-      ],
-      "proposedMapping": {
-        "canonicalId": "st-1live-fiehe-de-762cc8212829483b",
-        "memberIds": [
-          "st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9"
-        ],
-        "evidence": [
-          {
-            "rule": "shared-provider-mount",
-            "detail": "both use stream mount radiohost.de/0rtrendingcharts"
-          }
-        ],
-        "status": "proposed"
-      }
-    },
-    {
-      "stationIds": [
         "st-2st-southern-highlands-102-9-fm-mp3-en-145a9c3f9a4e2623",
         "st-2st-southern-highlands-91-7-fm-aac-en-702ff12dc841526a"
       ],
@@ -1129,9 +1065,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-lviv-wave-radio-uk-54492855190bfbe7",
+        "canonicalId": "st-32-uk-75c555ff956336ac",
         "memberIds": [
-          "st-32-uk-75c555ff956336ac"
+          "st-lviv-wave-radio-uk-54492855190bfbe7"
         ],
         "evidence": [
           {
@@ -1673,9 +1609,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-aktuelle-hits-24h-non-stop-music-dance-dj-mix-ra-e75de8602bf3672b",
+        "canonicalId": "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e",
         "memberIds": [
-          "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e"
+          "st-aktuelle-hits-24h-non-stop-music-dance-dj-mix-ra-e75de8602bf3672b"
         ],
         "evidence": [
           {
@@ -2409,9 +2345,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-breakz-fm-by-rm-fm-rautemusik-de-58e9597e4dfc2735",
+        "canonicalId": "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e",
         "memberIds": [
-          "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e"
+          "st-breakz-fm-by-rm-fm-rautemusik-de-58e9597e4dfc2735"
         ],
         "evidence": [
           {
@@ -2729,9 +2665,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-charts-3-einfach-dein-lieblingsradio-3-best-of-r-78541e0efa1a9dc6",
+        "canonicalId": "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e",
         "memberIds": [
-          "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e"
+          "st-charts-3-einfach-dein-lieblingsradio-3-best-of-r-78541e0efa1a9dc6"
         ],
         "evidence": [
           {
@@ -3017,9 +2953,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-club-radio-dein-dj-home-dj-remix-charts-electron-8b4568e484096f26",
+        "canonicalId": "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e",
         "memberIds": [
-          "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e"
+          "st-club-radio-dein-dj-home-dj-remix-charts-electron-8b4568e484096f26"
         ],
         "evidence": [
           {
@@ -3224,38 +3160,6 @@
     },
     {
       "stationIds": [
-        "st-deutsche-hits-by-rautemusik-rm-fm-de-9821ab86effbc696",
-        "st-trap-by-rautemusik-rm-fm-de-7399ddf214f59cfe"
-      ],
-      "names": [
-        "__DEUTSCHE HITS__ by rautemusik (rm.fm)",
-        "__TRAP__ by rautemusik (rm.fm)"
-      ],
-      "rules": [
-        "shared-provider-mount"
-      ],
-      "evidence": [
-        {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount radiohost.de/trap"
-        }
-      ],
-      "proposedMapping": {
-        "canonicalId": "st-deutsche-hits-by-rautemusik-rm-fm-de-9821ab86effbc696",
-        "memberIds": [
-          "st-trap-by-rautemusik-rm-fm-de-7399ddf214f59cfe"
-        ],
-        "evidence": [
-          {
-            "rule": "shared-provider-mount",
-            "detail": "both use stream mount radiohost.de/trap"
-          }
-        ],
-        "status": "proposed"
-      }
-    },
-    {
-      "stationIds": [
         "st-dj-club-charts-club-classics-festival-hits-remix-5aee2006596d589e",
         "st-mainstage-charts-your-festival-radio-edm-techno--eb13fb9082005d68"
       ],
@@ -3305,9 +3209,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-dj-club-charts-club-classics-festival-hits-remix-5aee2006596d589e",
+        "canonicalId": "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e",
         "memberIds": [
-          "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e"
+          "st-dj-club-charts-club-classics-festival-hits-remix-5aee2006596d589e"
         ],
         "evidence": [
           {
@@ -3992,38 +3896,6 @@
     },
     {
       "stationIds": [
-        "st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef",
-        "st-top40-by-rautemusik-rm-fm-de-0fc6519f4b423409"
-      ],
-      "names": [
-        "__LOUNGE__ by rautemusik (rm.fm)",
-        "__TOP40__ by rautemusik (rm.fm)"
-      ],
-      "rules": [
-        "shared-provider-mount"
-      ],
-      "evidence": [
-        {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount radiohost.de/lounge"
-        }
-      ],
-      "proposedMapping": {
-        "canonicalId": "st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef",
-        "memberIds": [
-          "st-top40-by-rautemusik-rm-fm-de-0fc6519f4b423409"
-        ],
-        "evidence": [
-          {
-            "rule": "shared-provider-mount",
-            "detail": "both use stream mount radiohost.de/lounge"
-          }
-        ],
-        "status": "proposed"
-      }
-    },
-    {
-      "stationIds": [
         "st-lux-fm-lviv-104-7-ukraine-lviv-uk-4f8fd8312fc60e52",
         "st-lux-fm-p-lviv-104-7-fm-lviv-l-vivs-ka-oblast-ua--5267b069ff2b61f9"
       ],
@@ -4201,9 +4073,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-mainstage-charts-your-festival-radio-edm-techno--eb13fb9082005d68",
+        "canonicalId": "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e",
         "memberIds": [
-          "st-neuerscheinungen-radio-charts-dj-charts-club-cha-7556f487e351845e"
+          "st-mainstage-charts-your-festival-radio-edm-techno--eb13fb9082005d68"
         ],
         "evidence": [
           {
@@ -6153,9 +6025,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-w282ae-bbn-english-fm-104-3-en-f540d681d92fe1b6",
+        "canonicalId": "st-w249ch-bbn-english-97-7-en-87036edc778be9cd",
         "memberIds": [
-          "st-w249ch-bbn-english-97-7-en-87036edc778be9cd"
+          "st-w282ae-bbn-english-fm-104-3-en-f540d681d92fe1b6"
         ],
         "evidence": [
           {
