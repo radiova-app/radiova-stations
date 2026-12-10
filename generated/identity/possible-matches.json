@@ -11,7 +11,7 @@
       "names": [
         "2NUR FM - Newcastle - 103.7 FM",
         "2NUR FM - Newcastle - 103.7 FM",
-        "2NURFM"
+        "2NURFM [MP3]"
       ],
       "rules": [
         "name-prefix",
@@ -20,7 +20,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
+          "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM [MP3]\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -28,7 +28,7 @@
         },
         {
           "rule": "name-prefix",
-          "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
+          "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM [MP3]\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -36,15 +36,15 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-2nurfm-en-490d2581602e5272",
+        "canonicalId": "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad",
         "memberIds": [
-          "st-2nur-fm-newcastle-103-7-fm-aac-en-e9c9be718d7ed4ad",
-          "st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07"
+          "st-2nur-fm-newcastle-103-7-fm-mp3-en-96dda1ebe5cd9e07",
+          "st-2nurfm-en-490d2581602e5272"
         ],
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
+            "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM [MP3]\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
@@ -52,7 +52,7 @@
           },
           {
             "rule": "name-prefix",
-            "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
+            "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM [MP3]\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
@@ -70,7 +70,7 @@
       ],
       "names": [
         "2TripleO",
-        "2TripleO - Sydney - 98.5 FM",
+        "2TripleO - Sydney - 98.5 FM [AAC]",
         "2TripleO - Sydney - 98.5 FM"
       ],
       "rules": [
@@ -80,7 +80,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM\" start with the same name"
+          "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM [AAC]\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -96,15 +96,15 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f",
+        "canonicalId": "st-2tripleo-en-039e38bdf5e6f9d1",
         "memberIds": [
-          "st-2tripleo-en-039e38bdf5e6f9d1",
+          "st-2tripleo-sydney-98-5-fm-aac-en-55b16dd0fc1edb4f",
           "st-2tripleo-sydney-98-5-fm-mp3-en-17cf6f4888918f8e"
         ],
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM\" start with the same name"
+            "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM [AAC]\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
@@ -270,10 +270,10 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-2bbb-bellingen-en-20864877cf08bcca",
+        "canonicalId": "st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57",
         "memberIds": [
-          "st-2-triple-b-bellingen-107-3-fm-aac-en-a703ca14f0550b57",
-          "st-2-triple-b-bellingen-107-3-fm-mp3-en-527dc0f26735ca40"
+          "st-2-triple-b-bellingen-107-3-fm-mp3-en-527dc0f26735ca40",
+          "st-2bbb-bellingen-en-20864877cf08bcca"
         ],
         "evidence": [
           {
@@ -1129,9 +1129,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-48-uk-10744ef2c8892d99",
+        "canonicalId": "st-uk-fa354b10d2fb8728",
         "memberIds": [
-          "st-uk-fa354b10d2fb8728"
+          "st-48-uk-10744ef2c8892d99"
         ],
         "evidence": [
           {
@@ -3465,9 +3465,9 @@
         }
       ],
       "proposedMapping": {
-        "canonicalId": "st-fm-97-6-ukraine-kyiv-uk-1260f86b94eb4332",
+        "canonicalId": "st-uk-fa354b10d2fb8728",
         "memberIds": [
-          "st-uk-fa354b10d2fb8728"
+          "st-fm-97-6-ukraine-kyiv-uk-1260f86b94eb4332"
         ],
         "evidence": [
           {
