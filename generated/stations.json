@@ -4370,6 +4370,10 @@
     "enabled": true,
     "languageCodes": [
       "en"
+    ],
+    "groupId": "st-4ca-846-am-cairns-online-en-e671057bb12f12f8",
+    "aliases": [
+      "4CA - Cairns - 846 AM"
     ]
   },
   {
@@ -4396,7 +4400,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4ca-846-am-cairns-online-en-e671057bb12f12f8"
   },
   {
     "id": "st-4cc-gladstone-927-am-mp3-en-82f9c906b58d4cb6",
@@ -4476,6 +4481,10 @@
     "enabled": true,
     "languageCodes": [
       "en"
+    ],
+    "groupId": "st-4mk-1026-am-mackay-en-e8bf1336129e49d3",
+    "aliases": [
+      "4MK - Mackay - 1026 AM"
     ]
   },
   {
@@ -4489,7 +4498,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4mk-1026-am-mackay-en-e8bf1336129e49d3"
   },
   {
     "id": "st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d",
@@ -4502,6 +4512,10 @@
     "enabled": true,
     "languageCodes": [
       "en"
+    ],
+    "groupId": "st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d",
+    "aliases": [
+      "4RO - Rockhampton - 990 AM"
     ]
   },
   {
@@ -4515,7 +4529,8 @@
     "enabled": true,
     "languageCodes": [
       "en"
-    ]
+    ],
+    "groupId": "st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d"
   },
   {
     "id": "st-4rph-reading-radio-en-296958c57b9aa544",

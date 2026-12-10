@@ -471,6 +471,31 @@
       ]
     },
     {
+      "canonicalId": "st-4ca-846-am-cairns-online-en-e671057bb12f12f8",
+      "memberIds": [
+        "st-4ca-cairns-846-am-mp3-en-7611f9ced4b8a80a"
+      ],
+      "displayName": "4CA 846 AM CAIRNS ONLINE",
+      "aliases": [
+        "4CA - Cairns - 846 AM"
+      ],
+      "origin": "approved-mapping",
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:cai_4ca"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 846 AM"
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"CAI_4CA\""
+        }
+      ]
+    },
+    {
       "canonicalId": "st-4eb-brisbane-98-1-fm-aac-en-ec5a8dd38053999f",
       "memberIds": [
         "st-4eb-brisbane-98-1-fm-mp3-en-00e4be6911144d81"
@@ -482,6 +507,56 @@
         {
           "rule": "codec-variant",
           "detail": "same name \"4EB - Brisbane - 98.1 FM (AAC+)\" in the same country and language; codecs aac and mp3 from one provider"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-4mk-1026-am-mackay-en-e8bf1336129e49d3",
+      "memberIds": [
+        "st-4mk-mackay-1026-am-mp3-en-8f5aaf86dc4bffb6"
+      ],
+      "displayName": "4MK 1026 AM Mackay",
+      "aliases": [
+        "4MK - Mackay - 1026 AM"
+      ],
+      "origin": "approved-mapping",
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:mac_4mk"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 1026 AM"
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"The Beatles - Get Back\" now"
+        }
+      ]
+    },
+    {
+      "canonicalId": "st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d",
+      "memberIds": [
+        "st-4ro-rockhampton-990-am-mp3-en-b735a2b3fb6c0776"
+      ],
+      "displayName": "4RO 990 AM Rockhampton",
+      "aliases": [
+        "4RO - Rockhampton - 990 AM"
+      ],
+      "origin": "approved-mapping",
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:roc_4ro"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 990 AM"
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"ROC_4RO\""
         }
       ]
     },

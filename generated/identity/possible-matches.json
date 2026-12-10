@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "count": 176,
+  "count": 173,
   "matches": [
     {
       "stationIds": [
@@ -851,102 +851,6 @@
           {
             "rule": "name-prefix",
             "detail": "\"Радіо Культура. (48 кбіт/с)\" and \"Радіо Культура\" start with the same name"
-          }
-        ],
-        "status": "proposed"
-      }
-    },
-    {
-      "stationIds": [
-        "st-4ca-846-am-cairns-online-en-e671057bb12f12f8",
-        "st-4ca-cairns-846-am-mp3-en-7611f9ced4b8a80a"
-      ],
-      "names": [
-        "4CA 846 AM CAIRNS ONLINE",
-        "4CA - Cairns - 846 AM"
-      ],
-      "rules": [
-        "shared-provider-mount"
-      ],
-      "evidence": [
-        {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount streamtheworld.com/cai4ca"
-        }
-      ],
-      "proposedMapping": {
-        "canonicalId": "st-4ca-846-am-cairns-online-en-e671057bb12f12f8",
-        "memberIds": [
-          "st-4ca-cairns-846-am-mp3-en-7611f9ced4b8a80a"
-        ],
-        "evidence": [
-          {
-            "rule": "shared-provider-mount",
-            "detail": "both use stream mount streamtheworld.com/cai4ca"
-          }
-        ],
-        "status": "proposed"
-      }
-    },
-    {
-      "stationIds": [
-        "st-4mk-1026-am-mackay-en-e8bf1336129e49d3",
-        "st-4mk-mackay-1026-am-mp3-en-8f5aaf86dc4bffb6"
-      ],
-      "names": [
-        "4MK 1026 AM Mackay",
-        "4MK - Mackay - 1026 AM"
-      ],
-      "rules": [
-        "shared-provider-mount"
-      ],
-      "evidence": [
-        {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount streamtheworld.com/mac4mk"
-        }
-      ],
-      "proposedMapping": {
-        "canonicalId": "st-4mk-1026-am-mackay-en-e8bf1336129e49d3",
-        "memberIds": [
-          "st-4mk-mackay-1026-am-mp3-en-8f5aaf86dc4bffb6"
-        ],
-        "evidence": [
-          {
-            "rule": "shared-provider-mount",
-            "detail": "both use stream mount streamtheworld.com/mac4mk"
-          }
-        ],
-        "status": "proposed"
-      }
-    },
-    {
-      "stationIds": [
-        "st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d",
-        "st-4ro-rockhampton-990-am-mp3-en-b735a2b3fb6c0776"
-      ],
-      "names": [
-        "4RO 990 AM Rockhampton",
-        "4RO - Rockhampton - 990 AM"
-      ],
-      "rules": [
-        "shared-provider-mount"
-      ],
-      "evidence": [
-        {
-          "rule": "shared-provider-mount",
-          "detail": "both use stream mount streamtheworld.com/roc4ro"
-        }
-      ],
-      "proposedMapping": {
-        "canonicalId": "st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d",
-        "memberIds": [
-          "st-4ro-rockhampton-990-am-mp3-en-b735a2b3fb6c0776"
-        ],
-        "evidence": [
-          {
-            "rule": "shared-provider-mount",
-            "detail": "both use stream mount streamtheworld.com/roc4ro"
           }
         ],
         "status": "proposed"

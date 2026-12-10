@@ -213,13 +213,13 @@ https://14533.live.streamtheworld.com/4BC.mp3
 https://14553.live.streamtheworld.com/BUN_4BUAAC.aac
 #EXTINF:-1 tvg-id="st-4bu-bundaberg-1332-am-mp3-en-bd684a0c5604d66b" radio-endpoint-id="ep-51e116948439aece" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4bu-bundaberg-1332-am-aac-en-98bf18e3b20a541a" radiova-name="4BU - Bundaberg - 1332 AM",4BU - Bundaberg - 1332 AM [MP3 128]
 https://17853.live.streamtheworld.com/BUN_4BU.mp3
-#EXTINF:-1 tvg-id="st-4ca-846-am-cairns-online-en-e671057bb12f12f8" radio-endpoint-id="ep-e6d7e863345f180b" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",4CA 846 AM CAIRNS ONLINE [AAC 64]
+#EXTINF:-1 tvg-id="st-4ca-846-am-cairns-online-en-e671057bb12f12f8" radio-endpoint-id="ep-e6d7e863345f180b" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4ca-846-am-cairns-online-en-e671057bb12f12f8" radiova-name="4CA 846 AM CAIRNS ONLINE" radiova-aliases="4CA - Cairns - 846 AM",4CA 846 AM CAIRNS ONLINE [AAC 64]
 https://14553.live.streamtheworld.com/CAI_4CAAAC.aac
 #EXTINF:-1 tvg-id="st-4ca-846-am-far-north-qld-classic-hits-en-f1ebb788df4ae821" radio-endpoint-id="ep-4f62681c0a7d00c2" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",4CA 846 AM Far North QLD Classic Hits [AAC 64]
 https://14553.live.streamtheworld.com/CAI_4CAAAC_SC
 #EXTINF:-1 tvg-id="st-4ca-846-am-far-north-qld-classic-hits-en-f1ebb788df4ae821" radio-endpoint-id="ep-a1bb4227659284a7" radio-codec="hls" group-title="en" tvg-country="AU" tvg-language="en",4CA 846 AM Far North QLD Classic Hits [HLS]
 https://www.surfmusic.de/m3u/4ca-864-am,18582.m3u
-#EXTINF:-1 tvg-id="st-4ca-cairns-846-am-mp3-en-7611f9ced4b8a80a" radio-endpoint-id="ep-99f08f0a88296810" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4CA - Cairns - 846 AM [MP3 128]
+#EXTINF:-1 tvg-id="st-4ca-cairns-846-am-mp3-en-7611f9ced4b8a80a" radio-endpoint-id="ep-99f08f0a88296810" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4ca-846-am-cairns-online-en-e671057bb12f12f8" radiova-name="4CA 846 AM CAIRNS ONLINE" radiova-aliases="4CA - Cairns - 846 AM",4CA - Cairns - 846 AM [MP3 128]
 https://18433.live.streamtheworld.com/CAI_4CA.mp3
 #EXTINF:-1 tvg-id="st-4cc-gladstone-927-am-mp3-en-82f9c906b58d4cb6" radio-endpoint-id="ep-19b0c6e589e30276" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4CC - Gladstone - 927 AM [MP3 128]
 https://29321.live.streamtheworld.com/GLA_4CC.mp3
@@ -229,13 +229,13 @@ https://14533.live.streamtheworld.com/4EBAAC.aac
 https://28863.live.streamtheworld.com/4EB.mp3
 #EXTINF:-1 tvg-id="st-4lobos-bollywood-radio-en-8db8728728f9f99a" radio-endpoint-id="ep-2bed2d20395a5880" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="CA" tvg-language="en",4lobos bollywood radio [MP3 128]
 https://puma.streemlion.com:4130/stream
-#EXTINF:-1 tvg-id="st-4mk-1026-am-mackay-en-e8bf1336129e49d3" radio-endpoint-id="ep-950515e447f40fd8" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",4MK 1026 AM Mackay [AAC 64]
+#EXTINF:-1 tvg-id="st-4mk-1026-am-mackay-en-e8bf1336129e49d3" radio-endpoint-id="ep-950515e447f40fd8" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4mk-1026-am-mackay-en-e8bf1336129e49d3" radiova-name="4MK 1026 AM Mackay" radiova-aliases="4MK - Mackay - 1026 AM",4MK 1026 AM Mackay [AAC 64]
 https://14013.live.streamtheworld.com/MAC_4MKAAC.aac
-#EXTINF:-1 tvg-id="st-4mk-mackay-1026-am-mp3-en-8f5aaf86dc4bffb6" radio-endpoint-id="ep-4b635cb983db5f1a" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4MK - Mackay - 1026 AM [MP3 128]
+#EXTINF:-1 tvg-id="st-4mk-mackay-1026-am-mp3-en-8f5aaf86dc4bffb6" radio-endpoint-id="ep-4b635cb983db5f1a" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4mk-1026-am-mackay-en-e8bf1336129e49d3" radiova-name="4MK 1026 AM Mackay" radiova-aliases="4MK - Mackay - 1026 AM",4MK - Mackay - 1026 AM [MP3 128]
 https://17853.live.streamtheworld.com/MAC_4MK.mp3
-#EXTINF:-1 tvg-id="st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d" radio-endpoint-id="ep-1ce4e4890dd2880d" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en",4RO 990 AM Rockhampton [AAC 64]
+#EXTINF:-1 tvg-id="st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d" radio-endpoint-id="ep-1ce4e4890dd2880d" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d" radiova-name="4RO 990 AM Rockhampton" radiova-aliases="4RO - Rockhampton - 990 AM",4RO 990 AM Rockhampton [AAC 64]
 https://17853.live.streamtheworld.com/ROC_4ROAAC.aac
-#EXTINF:-1 tvg-id="st-4ro-rockhampton-990-am-mp3-en-b735a2b3fb6c0776" radio-endpoint-id="ep-e13a6e00f9436b9a" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",4RO - Rockhampton - 990 AM [MP3 128]
+#EXTINF:-1 tvg-id="st-4ro-rockhampton-990-am-mp3-en-b735a2b3fb6c0776" radio-endpoint-id="ep-e13a6e00f9436b9a" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en" radiova-group="st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d" radiova-name="4RO 990 AM Rockhampton" radiova-aliases="4RO - Rockhampton - 990 AM",4RO - Rockhampton - 990 AM [MP3 128]
 https://17633.live.streamtheworld.com/ROC_4RO.mp3
 #EXTINF:-1 tvg-id="st-4rph-reading-radio-en-296958c57b9aa544" radio-endpoint-id="ep-66fb63a1270272e9" radio-codec="aac" radio-bitrate="48" group-title="en" tvg-country="AU" tvg-language="en",4RPH Reading Radio [AAC 48]
 https://audio-edge-vqwx4.yyz.g.radiomast.io/2416c895-f32d-4faa-90a6-b2cf9212488d

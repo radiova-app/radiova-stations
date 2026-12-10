@@ -289,6 +289,75 @@
       "status": "approved",
       "approvedBy": "evidence-analysis",
       "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-4ca-846-am-cairns-online-en-e671057bb12f12f8",
+      "memberIds": [
+        "st-4ca-cairns-846-am-mp3-en-7611f9ced4b8a80a"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:cai_4ca"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 846 AM"
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"CAI_4CA\""
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-4mk-1026-am-mackay-en-e8bf1336129e49d3",
+      "memberIds": [
+        "st-4mk-mackay-1026-am-mp3-en-8f5aaf86dc4bffb6"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:mac_4mk"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 1026 AM"
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams play \"The Beatles - Get Back\" now"
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
+    },
+    {
+      "canonicalId": "st-4ro-990-am-rockhampton-en-3d28324eb16b8b0d",
+      "memberIds": [
+        "st-4ro-rockhampton-990-am-mp3-en-b735a2b3fb6c0776"
+      ],
+      "evidence": [
+        {
+          "rule": "evidence-s1",
+          "detail": "same stream identity stw:roc_4ro"
+        },
+        {
+          "rule": "evidence-s4",
+          "detail": "same FM frequency 990 AM"
+        },
+        {
+          "rule": "evidence-s3",
+          "detail": "both streams announce \"ROC_4RO\""
+        }
+      ],
+      "status": "approved",
+      "approvedBy": "evidence-analysis",
+      "approvedAt": "2026-12-10"
     }
   ]
 }
