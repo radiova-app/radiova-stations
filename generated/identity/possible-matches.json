@@ -11,7 +11,7 @@
       "names": [
         "2NUR FM - Newcastle - 103.7 FM",
         "2NUR FM - Newcastle - 103.7 FM",
-        "2NURFM [MP3]"
+        "2NURFM"
       ],
       "rules": [
         "name-prefix",
@@ -20,7 +20,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM [MP3]\" start with the same name"
+          "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -28,7 +28,7 @@
         },
         {
           "rule": "name-prefix",
-          "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM [MP3]\" start with the same name"
+          "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -44,7 +44,7 @@
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM [MP3]\" start with the same name"
+            "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
@@ -52,7 +52,7 @@
           },
           {
             "rule": "name-prefix",
-            "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM [MP3]\" start with the same name"
+            "detail": "\"2NUR FM - Newcastle - 103.7 FM\" and \"2NURFM\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
@@ -70,7 +70,7 @@
       ],
       "names": [
         "2TripleO",
-        "2TripleO - Sydney - 98.5 FM [AAC]",
+        "2TripleO - Sydney - 98.5 FM",
         "2TripleO - Sydney - 98.5 FM"
       ],
       "rules": [
@@ -80,7 +80,7 @@
       "evidence": [
         {
           "rule": "name-prefix",
-          "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM [AAC]\" start with the same name"
+          "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM\" start with the same name"
         },
         {
           "rule": "shared-provider-mount",
@@ -104,7 +104,7 @@
         "evidence": [
           {
             "rule": "name-prefix",
-            "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM [AAC]\" start with the same name"
+            "detail": "\"2TripleO\" and \"2TripleO - Sydney - 98.5 FM\" start with the same name"
           },
           {
             "rule": "shared-provider-mount",
@@ -254,7 +254,7 @@
       "names": [
         "2 Triple B - Bellingen - 107.3 FM",
         "2 Triple B - Bellingen - 107.3 FM",
-        "2BBB Bellingen [AAC]"
+        "2BBB Bellingen"
       ],
       "rules": [
         "shared-provider-mount"

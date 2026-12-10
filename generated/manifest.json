@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "radiova-stations",
-  "generatedAt": "2026-12-10T20:34:06.594Z",
+  "generatedAt": "2026-12-10T20:48:27.872Z",
   "sources": [
     {
       "sourceId": "m3u-radio-music-playlists",
@@ -38,8 +38,8 @@
         "path": "playlists/all.m3u",
         "stationCount": 773,
         "endpointCount": 930,
-        "sha256": "ce41bb303ceaa34242c0ba0b14213f2c4249404465c5e1997770fa42b9173caa",
-        "generatedAt": "2026-12-10T20:34:06.594Z",
+        "sha256": "8687fb5956d4365d2cd355c7c44367c5b71ff7cdf2bc04c15ffb293b4f7860e9",
+        "generatedAt": "2026-12-10T20:48:27.872Z",
         "source": "manual+automatic"
       },
       {
@@ -47,15 +47,15 @@
         "stationCount": 184,
         "endpointCount": 215,
         "sha256": "540adb539bb688efe9f6b72b14c01a2bdb9f6410642db88abf9a4f9c35cf298d",
-        "generatedAt": "2026-12-10T20:34:06.594Z",
+        "generatedAt": "2026-12-10T20:48:27.872Z",
         "source": "manual+automatic"
       },
       {
         "path": "playlists/en.m3u",
         "stationCount": 299,
         "endpointCount": 349,
-        "sha256": "4c3578e2b0f41de249620899e24df9859c505ec0041c8517c93f377d56cac6dd",
-        "generatedAt": "2026-12-10T20:34:06.594Z",
+        "sha256": "8f32a200b0a73cacc7b26d6df71a393c8d3097e416f7c6100373a6e9b4fd9f2b",
+        "generatedAt": "2026-12-10T20:48:27.872Z",
         "source": "manual+automatic"
       },
       {
@@ -63,15 +63,15 @@
         "stationCount": 47,
         "endpointCount": 47,
         "sha256": "c9da77f1b0a0a2405e8cde3ef8d5ed0d13d17b4d3ee0f3dbf01eda98039f524b",
-        "generatedAt": "2026-12-10T20:34:06.594Z",
+        "generatedAt": "2026-12-10T20:48:27.872Z",
         "source": "manual+automatic"
       },
       {
         "path": "playlists/uk.m3u",
         "stationCount": 246,
         "endpointCount": 326,
-        "sha256": "f7bd683779e6669a643e2496d368980afd053a693e4ededfbed48a22d76269b7",
-        "generatedAt": "2026-12-10T20:34:06.594Z",
+        "sha256": "e50fb5411b1175a3a5aad4b8210bac53f15ecd5bedc119508fef7ed752a6f842",
+        "generatedAt": "2026-12-10T20:48:27.872Z",
         "source": "manual+automatic"
       }
     ]

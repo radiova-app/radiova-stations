@@ -541,7 +541,7 @@ https://radio.ukr.radio/ur1-te-aacplus
 https://online.pihota.fm/listen/radio/aac64
 #EXTINF:-1 tvg-id="st-uk-06b40095340f0bcb" radio-endpoint-id="ep-cf9fdd056e45635f" radio-codec="aac" radio-bitrate="48" group-title="uk" tvg-country="UA" tvg-language="uk",Українське радіо Харків [AAC 48]
 https://radio.ukr.radio/ur1-kh-aacplus
-#EXTINF:-1 tvg-id="st-uk-12ceea2d13ab9180" radio-endpoint-id="ep-e3a3be920afd64d3" radio-codec="mp3" tvg-logo="https://radiostationslive.com/uploads/2024/01/126.v12.png" group-title="uk" tvg-country="UA" tvg-language="uk",Третій канал \"Культура\" [MP3]
+#EXTINF:-1 tvg-id="st-uk-12ceea2d13ab9180" radio-endpoint-id="ep-e3a3be920afd64d3" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiostationslive.com/uploads/2024/01/126.v12.png" group-title="uk" tvg-country="UA" tvg-language="uk",Третій канал \"Культура\" [MP3 128]
 https://radio3.ukr.radio/ur3-mp3-m
 #EXTINF:-1 tvg-id="st-uk-1923aa450fe516b2" radio-endpoint-id="ep-3ef0d4b3cae8eae3" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Перше міське радіо [MP3 128]
 https://tavr.tvstitch.com/RadioIndieUA
