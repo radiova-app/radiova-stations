@@ -177,7 +177,7 @@ https://hotswinki.stream.laut.fm/hotswinki?t302=2026-10-27_01-14-29&uuid=0ad58d5
 http://91.218.212.67:8000/stream
 #EXTINF:-1 tvg-id="st-hromadske-radio-ukraine-kyiv-uk-a664c83856ca881c" radio-endpoint-id="ep-9dade7e7b570a838" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Hromadske Radio - Ukraine - Kyiv [MP3 128]
 https://hromadske.radio/radio_https_upstream
-#EXTINF:-1 tvg-id="st-i-i-uk-4b81f87e4f62e9dd" radio-endpoint-id="ep-d7593d85a31b44df" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Радiо Марiя [AAC 64]
+#EXTINF:-1 tvg-id="st-i-i-uk-4b81f87e4f62e9dd" radio-endpoint-id="ep-d7593d85a31b44df" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Марія [AAC 64]
 http://dreamsiteradiocp.com:8022/stream
 #EXTINF:-1 tvg-id="st-informator-fm-uk-baaf9b523527ed62" radio-endpoint-id="ep-6be63e47d6dafbac" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Informator FM [MP3 128]
 https://main.inf.fm:8101/?type=http&nocache=221893

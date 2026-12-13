@@ -407,7 +407,7 @@ https://main.inf.fm:8101/;
 https://stream04.sigile.net/1079life-64-aac
 #EXTINF:-1 tvg-id="st-109fm-uk-60fbb42fbb84c339" radio-endpoint-id="ep-d32afa496565b0b8" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",109FM [MP3 320]
 https://solid48.streamupsolutions.com/proxy/cfujtbgw/109fm
-#EXTINF:-1 tvg-id="st-12punks-fm-by-rautemusik-rm-fm-de-20c426a41cd1c5d7" radio-endpoint-id="ep-2fb09c0b030e7335" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__12PUNKS.FM__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-12punks-fm-by-rautemusik-rm-fm-de-20c426a41cd1c5d7" radio-endpoint-id="ep-2fb09c0b030e7335" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",12PUNKS.FM by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream25.radiohost.de/12punks?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzOTczJmQ9M2JjZjA0OTBkMmE2MjNlMzQ3ODU
 #EXTINF:-1 tvg-id="st-1live-chillout-de-0b569a7f638207b8" radio-endpoint-id="ep-4a7e738f5d0c8c69" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",1LIVE Chillout [MP3 128]
 https://f121.rndfnk.com/ard/wdr/1live/chillout/mp3/128/stream.mp3?cid=01GRBW9YMFF3AKBC3JQ513E69J&sid=3Kpsd2TzD6d7uiMzvpZaQ5VxNLh&token=CCBfRzwAoX5UmWD56Bcn64XXO7iJE5YA5zfLyBvUd8s&tvf=VsX_pQJ83xhmMTIxLnJuZGZuay5jb20
@@ -695,7 +695,7 @@ https://puma.streemlion.com:2910/stream
 https://s4.myradiostream.com:7344/listen.mp3?
 #EXTINF:-1 tvg-id="st-80s-90s-super-pop-hits-en-6de0d2aae3ba29ac" radio-endpoint-id="ep-0dcbf229640e914b" radio-codec="aac" radio-bitrate="192" group-title="en" tvg-language="en",80s 90s super pop hits [AAC 192]
 https://s4.myradiostream.com:7344/stream/1/
-#EXTINF:-1 tvg-id="st-80s-by-rautemusik-rm-fm-de-882654b8a8dd9e33" radio-endpoint-id="ep-8f6e5e85eac66b22" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__80S__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-80s-by-rautemusik-rm-fm-de-882654b8a8dd9e33" radio-endpoint-id="ep-8f6e5e85eac66b22" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",80S by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream48.radiohost.de/rm-80s_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0NTY4JmQ9Y2E1ZmM5MjAyN2E5NDU1YTM4NWM
 #EXTINF:-1 tvg-id="st-80s-forever-we-keep-the-80s-alive-de-70673d437248d035" radio-endpoint-id="ep-d41dfb0eeb552ed1" radio-codec="aac" radio-bitrate="88" group-title="de" tvg-language="de",80s Forever - We Keep The 80s Alive [AAC 88]
 https://livestreaming-node-3.srg-ssr.ch/srgssr/rsc_de/aac/96
@@ -719,9 +719,9 @@ https://28803.live.streamtheworld.com/8CCC.mp3
 http://8radio.serverroom.net/stream.mp3
 #EXTINF:-1 tvg-id="st-8radio-en-512bccc04099c7fa" radio-endpoint-id="ep-235e4a33c7deb716" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-language="en",8radio [MP3 128]
 https://edge4.audioxi.com/8RADIO
-#EXTINF:-1 tvg-id="st-90s-by-rautemusik-rm-fm-de-92b9e43a4a46b78c" radio-endpoint-id="ep-7c5febaef9efc3c3" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",__90S__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-90s-by-rautemusik-rm-fm-de-92b9e43a4a46b78c" radio-endpoint-id="ep-7c5febaef9efc3c3" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",90S by rautemusik (rm.fm) [MP3 128]
 https://mp3.planetradio.de/planetradio/livestream.mp3?aw_0_req.gdpr=true
-#EXTINF:-1 tvg-id="st-90s-by-rautemusik-rm-fm-de-92b9e43a4a46b78c" radio-endpoint-id="ep-6b022905e44e26bd" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__90S__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-90s-by-rautemusik-rm-fm-de-92b9e43a4a46b78c" radio-endpoint-id="ep-6b022905e44e26bd" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",90S by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream38.radiohost.de/90s?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5NzgzJmQ9YThlNjg0MWY0YmQ3MGI2Y2I0ZDI
 #EXTINF:-1 tvg-id="st-90s-hiphop-en-540f0c56918ef182" radio-endpoint-id="ep-d1ba5f653104e7b4" radio-codec="mp3" radio-bitrate="256" group-title="en" tvg-country="GB" tvg-language="en",90s Hiphop [MP3 256]
 https://strm112.1.fm/spanishtophits_mobile_mp3?aw_0_req.gdpr=true
@@ -869,7 +869,7 @@ https://stream.zeno.fm/wn0qer8krvftv
 https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=8880&type=s2&mount=1
 #EXTINF:-1 tvg-id="st-background-uk-1942f68a17993bbc" radio-endpoint-id="ep-10f494ad0addcc61" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Background [MP3 128]
 https://listen4.myradio24.com/84802
-#EXTINF:-1 tvg-id="st-bass-by-rautemusik-rm-fm-de-06984a441d49ccdc" radio-endpoint-id="ep-2d0bc663ec0ba282" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__BASS__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-bass-by-rautemusik-rm-fm-de-06984a441d49ccdc" radio-endpoint-id="ep-2d0bc663ec0ba282" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",BASS by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream37.radiohost.de/rm-bass_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzY3JmQ9N2EwOGI3NjU5OTM3MWQzY2Q5YzU
 #EXTINF:-1 tvg-id="st-bbc-english-east-africa-en-47dffed5bc25a220" radio-endpoint-id="ep-beffe9d9f9f52fcc" radio-codec="mp3" radio-bitrate="56" group-title="en" tvg-country="GB" tvg-language="en",BBC English East Africa [MP3 56]
 https://stream.live.vc.bbcmedia.co.uk/bbc_world_service_east_africa
@@ -901,7 +901,7 @@ https://audio-edge-5r6yd.cdg.o.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f
 https://stream-281.surfernetwork.com/9ep9qg3za6quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI5ZXA5cWczemE2cXV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im1HZllSWUZmVG1LRjBZRHdBekwyZGciLCJpYXQiOjE3OTIyNDg2NTMsImV4cCI6MTc5MjI0ODcxM30.MTAtpDBjzaKQS1OT0aW54ccYTnK_cNImn9Wv_ULgeyU
 #EXTINF:-1 tvg-id="st-best-fm-best-retro-music-in-english-en-2076bf005d978751" radio-endpoint-id="ep-c88f40ec7be5bf64" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-language="en",Best FM - Best Retro Music in English [MP3 128]
 https://stream.zeno.fm/9ep9qg3za6quv
-#EXTINF:-1 tvg-id="st-best-of-schlager-by-rautemusik-rm-fm-de-fc614475b0b8aa9d" radio-endpoint-id="ep-a6723dfe29043f89" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__BEST OF SCHLAGER__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-best-of-schlager-by-rautemusik-rm-fm-de-fc614475b0b8aa9d" radio-endpoint-id="ep-a6723dfe29043f89" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",BEST OF SCHLAGER by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream38.radiohost.de/rm-best-of-schlager_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5Nzk2JmQ9NjI3NGRjODE0NmQyYTg5YzAxMzY
 #EXTINF:-1 tvg-id="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radio-endpoint-id="ep-6f8ec5bd1252d1da" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiostationslive.com/uploads/2024/01/20966.v4.png" group-title="en" tvg-language="en" radiova-group="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radiova-name="BRN Radio - English Channel",BRN Radio - English Channel [MP3 128]
 https://shout2.brnstream.com/proxy/brnradio1?mp=/stream
@@ -909,15 +909,15 @@ https://shout2.brnstream.com/proxy/brnradio1?mp=/stream
 https://stream.rcast.net/2321
 #EXTINF:-1 tvg-id="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radio-endpoint-id="ep-ca42111482c320e6" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-language="en" radiova-group="st-bible-radio-network-english-channel-en-981f8b8d2f65962e" radiova-name="BRN Radio - English Channel",Bible Radio Network - English Channel [MP3 128]
 https://stream.rcast.net/4834
-#EXTINF:-1 tvg-id="st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9" radio-endpoint-id="ep-27b7b06ab5e70287" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__BIGCITYBEATS.FM__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9" radio-endpoint-id="ep-27b7b06ab5e70287" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",BIGCITYBEATS.FM by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/charthits?upd-meta&upd-scheme=https&ref=radiobrowser&amsparams=radiobrowser&_art=dD0xNzkyMjYzNDIxJmQ9OWM0OTIwMzNkZDcyZTg4MzU1ZmU
-#EXTINF:-1 tvg-id="st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9" radio-endpoint-id="ep-2d49ca0e52a2af60" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",__BIGCITYBEATS.FM__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9" radio-endpoint-id="ep-2d49ca0e52a2af60" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",BIGCITYBEATS.FM by rautemusik (rm.fm) [MP3 128]
 https://schattenreich.stream.laut.fm/schattenreich?t302=2026-10-28_18-11-01&uuid=00dd33bb-8a7b-c5b0-242a-93ed0c56ee1d
 #EXTINF:-1 tvg-id="st-blessed-radio-uk-english-en-f81d69e2acd449ed" radio-endpoint-id="ep-4a0758009af55ae9" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en",Blessed Radio UK (English) [MP3 128]
 https://stream.zeno.fm/e5b1fww9n48uv
 #EXTINF:-1 tvg-id="st-blues-rock-radio-uk-2b81e171301e960e" radio-endpoint-id="ep-57dac9dd0d47920a" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Blues & Rock Radio [MP3 128]
 https://bluesrock.stream.laut.fm/bluesrock?uuid=78aaf302-68e4-6537-c94b-d380aa381016&t302=2026-10-17_18-12-57
-#EXTINF:-1 tvg-id="st-breakz-fm-by-rm-fm-rautemusik-de-58e9597e4dfc2735" radio-endpoint-id="ep-d95a0dea5fd423c7" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__BREAKZ.FM__ by rm.fm (rautemusik) [MP3 192]
+#EXTINF:-1 tvg-id="st-breakz-fm-by-rm-fm-rautemusik-de-58e9597e4dfc2735" radio-endpoint-id="ep-d95a0dea5fd423c7" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",BREAKZ.FM by rm.fm (rautemusik) [MP3 192]
 https://rautemusik.stream48.radiohost.de/breakz?ref=radiobrowserinfo&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyMTY3JmQ9OGQ3NzBkOWEyYmJjZjJmYWFkZTU
 #EXTINF:-1 tvg-id="st-brn-radio-english-channel-en-3f3e5875ceca2b77" radio-endpoint-id="ep-a84c5953ecc3bb7b" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-language="en",BRN Radio English Channel [MP3 128]
 http://shout2.brnstream.com:8076/?_=0.13037858027348248
@@ -927,7 +927,7 @@ https://shout2.brnstream.com/proxy/brnradio1?mp=%2Fstream
 https://radio.c4.com.ua:8443/320
 #EXTINF:-1 tvg-id="st-cgtn-english-en-70bdaa6a93739600" radio-endpoint-id="ep-351adfc2ef7077a1" radio-codec="hls" group-title="en" tvg-language="en",CGTN - English [HLS]
 https://english-livetx.cgtn.com/hls/yypdyyctzb_sd.m3u8
-#EXTINF:-1 tvg-id="st-charthits-fm-by-rautemusik-rm-fm-de-f4feec0d1375184e" radio-endpoint-id="ep-be0b03b94e1101a8" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__CHARTHITS.FM__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-charthits-fm-by-rautemusik-rm-fm-de-f4feec0d1375184e" radio-endpoint-id="ep-be0b03b94e1101a8" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",CHARTHITS.FM by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream38.radiohost.de/charthits?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYxNzYxJmQ9YTdkY2QxZDlmYzFlYjQxYjI0YTI
 #EXTINF:-1 tvg-id="st-charts-3-einfach-dein-lieblingsradio-3-best-of-r-78541e0efa1a9dc6" radio-endpoint-id="ep-363cac973798d17f" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",- CHARTS <3 EINFACH....DEIN LIEBLINGSRADIO <3\, BEST OF REMIXES\, CLUB\, DANCE\, HANDSUP\, MASHUP\, REMIX\, DJ / DEEJAY\, LIVE\, TANZMUSIK\, GROOVE\, EDM\, HARD\, RAVE\, DEEP HOUSE\, CHILLOUT\, TOP 100\, TOP 40\, REMIX RADIO\, MIX\, LOUNGE\, SUNSET\, AFRO HOUSE\, HARDSTYLE\, EDM\, BLACK\, RNB\, HIP HOP\, MIX\, DEEP\, SLOW\, SLEEP\, GERMAN DEEJAY RADIO\, MIXED DJ SET\, FESTIVAL\, MAINSTREAM\, DE\, US\, EN RADIO [MP3 192]
 https://rautemusik.stream43.radiohost.de/breakz?ref=radiobrowser-LOVE&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2MDczJmQ9Y2IyMDE0MTA2M2ZmZjZmYmQ4NTU
@@ -937,17 +937,17 @@ https://lux.radio.tvstitch.com/chill-sd
 http://strsrv.mirvokrugnas.in.ua:8017/live
 #EXTINF:-1 tvg-id="st-christian-live-uk-90bfb51e48f027c4" radio-endpoint-id="ep-098d14c76eedaf39" radio-codec="aac" radio-bitrate="56" group-title="uk" tvg-country="UA" tvg-language="uk",Christian Live [AAC 56]
 https://pcr.streamguys1.com/pcrnational-96k.aac
-#EXTINF:-1 tvg-id="st-christmas-chor-by-rautemusik-rm-fm-de-7ea2e4a156e8c7f1" radio-endpoint-id="ep-a4f5d573637a60fe" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__CHRISTMAS CHOR__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-christmas-chor-by-rautemusik-rm-fm-de-7ea2e4a156e8c7f1" radio-endpoint-id="ep-a4f5d573637a60fe" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",CHRISTMAS CHOR by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/rm-christmas-chor_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0Mzc0JmQ9OTZmYjMwOWFkNzJhMDg2N2IzZTg
-#EXTINF:-1 tvg-id="st-christmas-chor-by-rautemusik-rm-fm-de-7ea2e4a156e8c7f1" radio-endpoint-id="ep-33efee80f9cdeefc" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",__CHRISTMAS CHOR__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-christmas-chor-by-rautemusik-rm-fm-de-7ea2e4a156e8c7f1" radio-endpoint-id="ep-33efee80f9cdeefc" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",CHRISTMAS CHOR by rautemusik (rm.fm) [MP3 128]
 https://swingsalon.stream.laut.fm/swingsalon?pl=m3u
-#EXTINF:-1 tvg-id="st-christmas-schlager-by-rautemusik-rm-fm-de-34fac0d75ca0e2d1" radio-endpoint-id="ep-d1904d6e8e348495" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",__CHRISTMAS SCHLAGER__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-christmas-schlager-by-rautemusik-rm-fm-de-34fac0d75ca0e2d1" radio-endpoint-id="ep-d1904d6e8e348495" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",CHRISTMAS SCHLAGER by rautemusik (rm.fm) [MP3 128]
 https://dark-bites.stream.laut.fm/dark-bites?pl=m3u
-#EXTINF:-1 tvg-id="st-christmas-schlager-by-rautemusik-rm-fm-de-34fac0d75ca0e2d1" radio-endpoint-id="ep-f8b14c594c28f3de" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__CHRISTMAS SCHLAGER__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-christmas-schlager-by-rautemusik-rm-fm-de-34fac0d75ca0e2d1" radio-endpoint-id="ep-f8b14c594c28f3de" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",CHRISTMAS SCHLAGER by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream25.radiohost.de/rm-christmas-schlager_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNjk4JmQ9YjEzNGM3YWYwOWNhYmRkODQwNWU
 #EXTINF:-1 tvg-id="st-classic-hits-forest-gold-uk-ecc74cc9d32612e4" radio-endpoint-id="ep-ac3e150c9ded6e29" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Classic Hits Forest Gold [AAC 128]
 https://c2.prostream365.com:8000/live
-#EXTINF:-1 tvg-id="st-club-by-rautemusik-rm-fm-de-dbbc05596ee530c0" radio-endpoint-id="ep-f759781218a61245" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__CLUB__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-club-by-rautemusik-rm-fm-de-dbbc05596ee530c0" radio-endpoint-id="ep-f759781218a61245" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",CLUB by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream17.radiohost.de/club?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU4MTI0JmQ9NDE3ZWExNTM5NWFlZGYzNDdhYjk
 #EXTINF:-1 tvg-id="st-club-radio-dein-dj-home-dj-remix-charts-electron-8b4568e484096f26" radio-endpoint-id="ep-bd23641daf724ead" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",#CLUB RADIO - DEIN DJ @ HOME - - DJ Remix & Charts\, \, Electronic Music\, EDM\, House\, Deep House\, Techno\, Melodic House & Techno\, Top40\, Latin\, Reggaeton\, Urban\, HipHop\, Club & Party Radio [MP3 192]
 https://rautemusik.stream43.radiohost.de/breakz?ref=rb-deindj&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzQxJmQ9MWIxNjdiZTlkZWU0YmQ3NDQzYzA
@@ -955,19 +955,19 @@ https://rautemusik.stream43.radiohost.de/breakz?ref=rb-deindj&upd-meta&upd-schem
 https://stream.radio.co/s4360dbc20/listen
 #EXTINF:-1 tvg-id="st-dclm-online-radio-english-en-6cb4c7001954659d" radio-endpoint-id="ep-483e9a8111a450b4" radio-codec="mp3" radio-bitrate="64" group-title="en" tvg-country="GB" tvg-language="en",DCLM Radio [MP3 64]
 https://airtime.dclm.org/radio/8000/live
-#EXTINF:-1 tvg-id="st-deutsche-hits-by-rautemusik-rm-fm-de-9821ab86effbc696" radio-endpoint-id="ep-714ef68725fdf239" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__DEUTSCHE HITS__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-deutsche-hits-by-rautemusik-rm-fm-de-9821ab86effbc696" radio-endpoint-id="ep-714ef68725fdf239" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",DEUTSCHE HITS by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream37.radiohost.de/rm-deutsche-hits_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzE0JmQ9ZGNkMDliZDBhZjJiZWFiOWMzM2Q
 #EXTINF:-1 tvg-id="st-deutsche-welle-english-en-87fe75520c4fc901" radio-endpoint-id="ep-8194421a1dd8f89d" radio-codec="mp3" radio-bitrate="64" group-title="en" tvg-country="DE" tvg-language="en",Deutsche Welle English [MP3 64]
 https://stream-281.surfernetwork.com/559kz4atuy8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1NTlrejRhdHV5OHV2IiwiaG9zdCI6InN0cmVhbS0yODEuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjdhX2pNbDNIU1NtSFJZM0dtMzlTREEiLCJpYXQiOjE3OTI3NjY0MTYsImV4cCI6MTc5Mjc2NjQ3Nn0.Bqa7f4VJ523smQugfqpxr59NQQRuREC_CVe0mdQw6EE
 #EXTINF:-1 tvg-id="st-deutsche-welle-english-en-87fe75520c4fc901" radio-endpoint-id="ep-d0e2e539e0cb53d4" radio-codec="mp3" radio-bitrate="64" group-title="en" tvg-country="US" tvg-language="en",Deutsche Welle English [MP3 64]
 https://stream.zeno.fm/559kz4atuy8uv
-#EXTINF:-1 tvg-id="st-deutschrap-by-rautemusik-rm-fm-de-4d7c4828b090d982" radio-endpoint-id="ep-80b42f9254ae42e6" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__DEUTSCHRAP__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-deutschrap-by-rautemusik-rm-fm-de-4d7c4828b090d982" radio-endpoint-id="ep-80b42f9254ae42e6" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",DEUTSCHRAP by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream48.radiohost.de/deutschrap?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzMTQ1JmQ9NjRlYjQ3MGQ2NzkyOTBhMTZmMGU
-#EXTINF:-1 tvg-id="st-deutschrap-charts-by-rautemusik-rm-fm-de-ddc6a3f1d2c38f32" radio-endpoint-id="ep-ba4a01e60d328ec5" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__DEUTSCHRAP CHARTS__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-deutschrap-charts-by-rautemusik-rm-fm-de-ddc6a3f1d2c38f32" radio-endpoint-id="ep-ba4a01e60d328ec5" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",DEUTSCHRAP CHARTS by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream48.radiohost.de/rm-deutschrap-charts_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5NzkwJmQ9YzU4YTAzYmE3YjkxMzNlMTcxZDU
-#EXTINF:-1 tvg-id="st-deutschrap-classic-by-rautemusik-rm-fm-de-6c696964e0f5a018" radio-endpoint-id="ep-9824b5eb5392d6b7" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",__DEUTSCHRAP CLASSIC__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-deutschrap-classic-by-rautemusik-rm-fm-de-6c696964e0f5a018" radio-endpoint-id="ep-9824b5eb5392d6b7" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",DEUTSCHRAP CLASSIC by rautemusik (rm.fm) [MP3 128]
 https://rautemusik.stream37.radiohost.de/blackbeats?upd-meta&upd-scheme=https&_art=dD0xNzkzNDI5NjEwJmQ9ODI5YWI1ZjAyZTQwZTllNTcxMTQ
-#EXTINF:-1 tvg-id="st-deutschrap-classic-by-rautemusik-rm-fm-de-6c696964e0f5a018" radio-endpoint-id="ep-6eb31b4c6c35af05" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__DEUTSCHRAP CLASSIC__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-deutschrap-classic-by-rautemusik-rm-fm-de-6c696964e0f5a018" radio-endpoint-id="ep-6eb31b4c6c35af05" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",DEUTSCHRAP CLASSIC by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream48.radiohost.de/rm-deutschrap-classic_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyNTEyJmQ9YmQ2NDMyOTZkYzRkMmI4YmEwNDg
 #EXTINF:-1 tvg-id="st-disco-radio-ukraine-uk-b4250ca6e2e0b9b4" radio-endpoint-id="ep-051d4fd58d9a74ff" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Disco Radio Ukraine [AAC 64]
 https://stream-164.zeno.fm/hvxqsct29x1tv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJodnhxc2N0Mjl4MXR2IiwiaG9zdCI6InN0cmVhbS0xNjQuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlY4TkRQMGhNUWxTei1aMnYzM0c4YlEiLCJpYXQiOjE3MjY1NTU5ODgsImV4cCI6MTcyNjU1NjA0OH0.xzsoaZegP5romFlRWHAgLXMAipno739pCH-otexrVAY
@@ -1105,7 +1105,7 @@ https://stream.zeno.fm/bmb6ihzfbpdtv
 https://rockradioua.online:8433/metal_256
 #EXTINF:-1 tvg-id="st-gbsradio-listen-live-uk-5b91cd21e215e2b3" radio-endpoint-id="ep-547c4150d70888b3" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",GBSRadio Listen live [MP3 128]
 https://listen.radioking.com/radio/132484/stream/172396
-#EXTINF:-1 tvg-id="st-goldies-by-rautemusik-rm-fm-de-bef553b5e922f5ef" radio-endpoint-id="ep-88f278e31d919c57" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__GOLDIES__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-goldies-by-rautemusik-rm-fm-de-bef553b5e922f5ef" radio-endpoint-id="ep-88f278e31d919c57" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",GOLDIES by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream17.radiohost.de/goldies?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzcwJmQ9ODk1ZTg5NmE4Nzc3OWE5MDUzYWM
 #EXTINF:-1 tvg-id="st-good-morning-ukraine-uk-4f8c3a91719598c1" radio-endpoint-id="ep-c82e81bb83ee9045" group-title="uk" tvg-country="UA" tvg-language="uk",Good morning Ukraine
 https://stream-176.surfernetwork.com/hvbt18f2ekhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJodmJ0MThmMmVraHZ2IiwiaG9zdCI6InN0cmVhbS0xNzYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImRmZjFYS2pGUjlLSjFzU0xPTUxYdFEiLCJpYXQiOjE3OTI3NDUxNDQsImV4cCI6MTc5Mjc0NTIwNH0.8Ozcf78FkLCQ_EFCIF2iyZFZCY340HbaZF6hJoHv1pk
@@ -1115,9 +1115,9 @@ https://stream-176.surfernetwork.com/hvbt18f2ekhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 https://stream.zeno.fm/hvbt18f2ekhvv
 #EXTINF:-1 tvg-id="st-gospel-english-en-94a674c76a2647ef" radio-endpoint-id="ep-16220be6b831d142" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="AU" tvg-language="en",GOSPEL ENGLISH [MP3 128]
 https://stream.zeno.fm/pnee1hvb47zuv
-#EXTINF:-1 tvg-id="st-happy-by-rautemusik-rm-fm-de-cb8de790fe0de916" radio-endpoint-id="ep-f52d36be67daf292" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",__HAPPY__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-happy-by-rautemusik-rm-fm-de-cb8de790fe0de916" radio-endpoint-id="ep-f52d36be67daf292" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",HAPPY by rautemusik (rm.fm) [MP3 128]
 https://kinderlieder.stream.laut.fm/kinderlieder?t302=2026-10-28_18-11-17&uuid=8dc2b069-974b-9b65-73a3-026be3f42201
-#EXTINF:-1 tvg-id="st-happy-by-rautemusik-rm-fm-de-cb8de790fe0de916" radio-endpoint-id="ep-eb25c95d709c83a2" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__HAPPY__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-happy-by-rautemusik-rm-fm-de-cb8de790fe0de916" radio-endpoint-id="ep-eb25c95d709c83a2" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",HAPPY by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream37.radiohost.de/happy?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzIyJmQ9NTYyNmMzODFhMzIyYWQ2N2JhZjA
 #EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-498e330c2955b264" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine [AAC 128]
 https://stream-285.surfernetwork.com/nkeaps48xg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJua2VhcHM0OHhnMHV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkQyWnN3V3EwU1p1Yjh1WEdScFZsOFEiLCJpYXQiOjE3OTI1NzA3NTgsImV4cCI6MTc5MjU3MDgxOH0.GUNdIGwB4pit4Y6QUGasv0SDqSmvezyitbmnCrZTtWc
@@ -1129,7 +1129,7 @@ https://stream-285.surfernetwork.com/nkeaps48xg0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 https://stream-38.zeno.fm/nkeaps48xg0uv
 #EXTINF:-1 tvg-id="st-happy-radio-ukraine-uk-f8e2d293c03b5c61" radio-endpoint-id="ep-8552d6824f14611b" radio-codec="aac" radio-bitrate="128" tvg-logo="https://radiostationslive.com/uploads/2024/01/336.v69.png" group-title="uk" tvg-country="UA" tvg-language="uk",Happy Radio Ukraine [AAC 128]
 https://stream.zeno.fm/nkeaps48xg0uv
-#EXTINF:-1 tvg-id="st-harder-by-rautemusik-rm-fm-de-eb8154999eba3ca6" radio-endpoint-id="ep-6c6943cebc7ff3dd" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__HARDER__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-harder-by-rautemusik-rm-fm-de-eb8154999eba3ca6" radio-endpoint-id="ep-6c6943cebc7ff3dd" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",HARDER by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream48.radiohost.de/harder?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzOTU0JmQ9N2E4MmIxMDk5ZWU5MmIwZGIyMmY
 #EXTINF:-1 tvg-id="st-hitradio-leipzig-uk-2bea7fb235b8cb91" radio-endpoint-id="ep-cee66e9b09add731" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Hitradio-Leipzig [MP3 128]
 https://hitradio-leipzig.stream.laut.fm/hitradio-leipzig?t302=2023-04-25_20-34-27&uuid=587ae6b5-3464-4b18-be41-950b7481df80
@@ -1139,7 +1139,7 @@ https://c4.auracast.net:8040/stream
 https://stream.radio.co/s710c308ab/listen
 #EXTINF:-1 tvg-id="st-hotswinki-uk-9dd999e5fdb30f56" radio-endpoint-id="ep-da5aca6ee37f7680" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Hotswinki [MP3 128]
 https://hotswinki.stream.laut.fm/hotswinki?t302=2026-10-27_01-14-29&uuid=0ad58d53-c86a-c9f8-9ba0-a3fe3c947336
-#EXTINF:-1 tvg-id="st-house-by-rautemusik-rm-fm-de-29315ac942861d0b" radio-endpoint-id="ep-fd729c3232b412b6" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__HOUSE__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-house-by-rautemusik-rm-fm-de-29315ac942861d0b" radio-endpoint-id="ep-fd729c3232b412b6" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",HOUSE by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream17.radiohost.de/house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzY4JmQ9ZWU0OTE2ZGI3ZmFjOWE5NzU0YTQ
 #EXTINF:-1 tvg-id="st-hromadske-radio-uk-febf8fd9dbe04c01" radio-endpoint-id="ep-3cc2c339f135743e" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk",Громадське радіо / Hromadske radio [MP3 192]
 http://91.218.212.67:8000/stream
@@ -1147,7 +1147,7 @@ http://91.218.212.67:8000/stream
 https://hromadske.radio/radio_https_upstream
 #EXTINF:-1 tvg-id="st-http-stream-zeno-fm-g5dqqvm28vzuv-radio-int-engl-b9c5de6b9b0f1375" radio-endpoint-id="ep-3248cfad52bcbc93" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="CA" tvg-language="en",http://stream.zeno.fm/g5dqqvm28vzuv radio int English station [MP3 128]
 https://stream.zeno.fm/6x7ahvm28vzuv
-#EXTINF:-1 tvg-id="st-i-i-uk-4b81f87e4f62e9dd" radio-endpoint-id="ep-d7593d85a31b44df" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Радiо Марiя [AAC 64]
+#EXTINF:-1 tvg-id="st-i-i-uk-4b81f87e4f62e9dd" radio-endpoint-id="ep-d7593d85a31b44df" radio-codec="aac" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Радіо Марія [AAC 64]
 http://dreamsiteradiocp.com:8022/stream
 #EXTINF:-1 tvg-id="st-informator-fm-uk-baaf9b523527ed62" radio-endpoint-id="ep-6be63e47d6dafbac" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Informator FM [MP3 128]
 https://main.inf.fm:8101/?type=http&nocache=221893
@@ -1173,7 +1173,7 @@ https://tavr.tvstitch.com/KpopRadio
 https://stream2.bbnradio.org:8443/english?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzODI2OTkyNSwiaXNzIjoidGlzcnYifQ.0wloa2EhJVaP_OXv4yqEd1TzlmiisjrBbm-P5l7VOHQ
 #EXTINF:-1 tvg-id="st-k219db-bbn-english-fm-91-7-en-5b055260e09d0edd" radio-endpoint-id="ep-5c581ebe2529add0" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-language="en",K219DB - BBN English FM - 91.7 [AAC 64]
 https://stream.appradiofm.com/stream?url=http://audio-edge-jfbmv.sin.d.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f
-#EXTINF:-1 tvg-id="st-karneval-by-rautemusik-rm-fm-de-6a8cc0a7ba5ddc64" radio-endpoint-id="ep-3ca84a3c03bd2486" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__KARNEVAL__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-karneval-by-rautemusik-rm-fm-de-6a8cc0a7ba5ddc64" radio-endpoint-id="ep-3ca84a3c03bd2486" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",KARNEVAL by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/rm-karneval_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1NjEwJmQ9YThiZDk0YmM3OTU4ZDI4OTUzNmQ
 #EXTINF:-1 tvg-id="st-kbc-english-service-en-c6db43a7de059902" radio-endpoint-id="ep-08c454568433e522" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en",KBC English Service [MP3 128]
 https://stream-285.surfernetwork.com/573rgyyst5quv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1NzNyZ3l5c3Q1cXV2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InpZVkxYRmZnUkJtTGE0clJpaTlyaWciLCJpYXQiOjE3OTI3ODc5OTIsImV4cCI6MTc5Mjc4ODA1Mn0.bilpnZ9kBlcW-XbyhFmhzgpPvthR2GRp-Qo0eFjSikU
@@ -1237,7 +1237,7 @@ https://online.kissfm.ua/KissFM_Ukr_HD
 https://stream-285.surfernetwork.com/yxrwhtwwhchvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5eHJ3aHR3d2hjaHZ2IiwiaG9zdCI6InN0cmVhbS0yODUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkhYOFFkXzJyUmNPbUVMTHgzZEp5d3ciLCJpYXQiOjE3OTI3NDYwNjcsImV4cCI6MTc5Mjc0NjEyN30.dF6YQDLgC-3WlqDNxdHmadOss31uwrNgFPv7SebgMHU
 #EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-45835982111fb203" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss Fm Ukrainian [MP3 128]
 https://stream.zeno.fm/yxrwhtwwhchvv
-#EXTINF:-1 tvg-id="st-klassik-by-rautemusik-rm-fm-de-53b9c70d3a5515fa" radio-endpoint-id="ep-b9be9ea5ce485d56" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__KLASSIK__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-klassik-by-rautemusik-rm-fm-de-53b9c70d3a5515fa" radio-endpoint-id="ep-b9be9ea5ce485d56" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",KLASSIK by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream37.radiohost.de/klassik?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzI2JmQ9ZmNmNzhjNDYwNGQzMzg1MDQxZWM
 #EXTINF:-1 tvg-id="st-kosmoradio-ukraine-uk-9a07dfab600c207b" radio-endpoint-id="ep-8a415bda36fe436e" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kosmoradio Ukraine [MP3 128]
 https://node-03.zeno.fm/ux0ahwd8p98uv
@@ -1279,17 +1279,17 @@ https://stream.zeno.fm/ug59eq099yzuv
 https://globalic.stream:1970/stream
 #EXTINF:-1 tvg-id="st-lokalsport-duesseldorf-listen-live-uk-aca2cff539e09b58" radio-endpoint-id="ep-bd94711ece3ec29d" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",lokalsport-duesseldorf Listen live [MP3 128]
 https://lokalsport-duesseldorf.stream.laut.fm/lokalsport-duesseldorf?t302=2026-10-27_01-04-12&ref=radiode&uuid=d3e87383-93db-818c-b968-1340090db837
-#EXTINF:-1 tvg-id="st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef" radio-endpoint-id="ep-d8a1c6d5fc63975d" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",__LOUNGE__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef" radio-endpoint-id="ep-d8a1c6d5fc63975d" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",LOUNGE by rautemusik (rm.fm) [MP3 128]
 http://d141.rndfnk.com/ard/mdr/284300/0/mp3/128/stream.mp3?cid=01FBQ0VVNFY9PE18EJE73MJAYC&sid=3JADTIhKQGdZgLGe1VeFkCFOXti&token=o9j1G9TgFL9pgf0fqSrX-TgVaNchDcLDJ9W4Xi-M1go&tvf=sdGoGw441BhkMTQxLnJuZGZuay5jb20
-#EXTINF:-1 tvg-id="st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef" radio-endpoint-id="ep-0b0ee407daa6aaf4" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__LOUNGE__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef" radio-endpoint-id="ep-0b0ee407daa6aaf4" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",LOUNGE by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream17.radiohost.de/lounge?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzU0JmQ9NTE4MjUzZjk3MTUzY2EwOWQzYjI
 #EXTINF:-1 tvg-id="st-lounge-fm-kiev-uk-97a6ad68502c069b" radio-endpoint-id="ep-c2dde46b61a8be43" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Lounge FM KIEV [MP3 128]
 https://cast.mediaonline.net.ua/loungefm
 #EXTINF:-1 tvg-id="st-lounge-fm-uk-ca6b1e4804599e53" radio-endpoint-id="ep-80faef233195bcf5" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Радио Lounge FM [MP3 128]
 https://main.inf.fm:8101/
-#EXTINF:-1 tvg-id="st-lovehits-by-rautemusik-rm-fm-de-8b65ffb9e71127d1" radio-endpoint-id="ep-806b554706de3971" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",__LOVEHITS__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-lovehits-by-rautemusik-rm-fm-de-8b65ffb9e71127d1" radio-endpoint-id="ep-806b554706de3971" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",LOVEHITS by rautemusik (rm.fm) [MP3 128]
 https://edge05.streamonkey.net/mms-radiowmw/stream/mp3?aggregator=Surfmusikde
-#EXTINF:-1 tvg-id="st-lovehits-by-rautemusik-rm-fm-de-8b65ffb9e71127d1" radio-endpoint-id="ep-2d023de56e7ac720" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__LOVEHITS__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-lovehits-by-rautemusik-rm-fm-de-8b65ffb9e71127d1" radio-endpoint-id="ep-2d023de56e7ac720" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",LOVEHITS by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/lovehits?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1ODQ0JmQ9ZTM3MGJkN2I5YjgxNTg2YTg5MWI
 #EXTINF:-1 tvg-id="st-luna-fm-brasil-uk-2ffb2160f4385815" radio-endpoint-id="ep-a8ef0968cfe78888" radio-codec="aac" radio-bitrate="96" group-title="uk" tvg-country="UA" tvg-language="uk",LUNA FM - Brasil [AAC 96]
 https://stream.lunafm.net/listen/lunabrasil/radio.aac
@@ -1311,7 +1311,7 @@ https://sonic.portalfoxmix.cl/9836/server
 https://radio.kyivstar.ua/stream/ukraine/master.m3u8
 #EXTINF:-1 tvg-id="st-magic-radio-uk-32120ca6a911ff92" radio-endpoint-id="ep-9755b3f2b3233933" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",MAGIC Radio [MP3 256]
 https://cast.brg.ua/business_main_public_mp3_hq
-#EXTINF:-1 tvg-id="st-main-by-rautemusik-rm-fm-de-3835896bbcad74ce" radio-endpoint-id="ep-cc13d30b1c8cf8c7" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__MAIN__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-main-by-rautemusik-rm-fm-de-3835896bbcad74ce" radio-endpoint-id="ep-cc13d30b1c8cf8c7" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",MAIN by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/main?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2NDMyJmQ9OGMwYTNjMmUyMTViMDJkZDFkNTE
 #EXTINF:-1 tvg-id="st-mainstage-charts-your-festival-radio-edm-techno--eb13fb9082005d68" radio-endpoint-id="ep-3164e9528773325f" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",# Mainstage Charts - Your FESTIVAL Radio @ EDM - TECHNO - DJ MIXTAPES - RAVE - LATIN - REGGAETON - MOOMBAHTON - RnB - DJ Charts - HIPHOP - ELECTRO - DEEP HOUSE - DANCE - LOUNGE - CHILLOUT - SUMMER - IBIZA HOUSE - WEDDING - BACH - SOULFUL - BEACH - CLUB - GERMANY DJ RADIO - PARTY - BREAKZ - POOL - POP - URBAN - HOT NEW MUSIC [MP3 192]
 https://rautemusik.stream17.radiohost.de/breakz?ref=radiobrowser-mainstage&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzMTQ5JmQ9YjY2Y2E2ZTNkNTJlYzc2MjU5ODQ
@@ -1369,7 +1369,7 @@ https://stream-286.surfernetwork.com/5ez2dnpgixktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 https://stream-286.surfernetwork.com/5ez2dnpgixktv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1ZXoyZG5wZ2l4a3R2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ind5VzNjZDZJUnoyWUtCT0RIbzFhR0EiLCJpYXQiOjE3OTI1MzQ5MDMsImV4cCI6MTc5MjUzNDk2M30.BVvj-KV8J8THPELM3NIrvmraIuCXlDB9MUTHGCZLbNU
 #EXTINF:-1 tvg-id="st-orange-radio-ukraine-uk-90a111d9f2e22640" radio-endpoint-id="ep-32e110ecdb556086" radio-codec="aac" radio-bitrate="64" tvg-logo="https://radiospinner.com/media/logos/180/49269/logo_2ofWjPAex0.png" group-title="uk" tvg-country="UA" tvg-language="uk",Orange Radio Ukraine [AAC 64]
 https://stream.zeno.fm/5ez2dnpgixktv
-#EXTINF:-1 tvg-id="st-oriental-by-rautemusik-rm-fm-de-89204b37cc58bf7d" radio-endpoint-id="ep-640c381f114dd2b9" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__ORIENTAL__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-oriental-by-rautemusik-rm-fm-de-89204b37cc58bf7d" radio-endpoint-id="ep-640c381f114dd2b9" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",ORIENTAL by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/oriental?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyMTU3JmQ9YzQ2MmMwMzdiYWFiYjk3YWNlMzM
 #EXTINF:-1 tvg-id="st-orra-meu-radio-uk-a92eb18e7b58cae4" radio-endpoint-id="ep-4e92d719036b3976" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Orra Meu Radio [MP3 128]
 https://servidor27-1.brlogic.com:7570/live
@@ -1555,9 +1555,9 @@ https://rautemusik.stream25.radiohost.de/breakz?ref=radiobrowser-remix-partybrea
 https://replaynewsen.ice.infomaniak.ch/replaynewsen-128.mp3
 #EXTINF:-1 tvg-id="st-rfi-anglais-english-en-be6c2ae3eb24cc9f" radio-endpoint-id="ep-4b8913a21e103aa0" radio-codec="mp3" radio-bitrate="64" group-title="en" tvg-language="en",RFI Anglais - English [MP3 64]
 https://rfienanglais64k.ice.infomaniak.ch/rfienanglais-64.mp3
-#EXTINF:-1 tvg-id="st-rock-by-rautemusik-rm-fm-de-8a6ae1d031b2c3f0" radio-endpoint-id="ep-ee8a9eac687a75e7" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",__ROCK__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-rock-by-rautemusik-rm-fm-de-8a6ae1d031b2c3f0" radio-endpoint-id="ep-ee8a9eac687a75e7" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",ROCK by rautemusik (rm.fm) [MP3 128]
 https://f111.rndfnk.com/ard/ndr/ndr1niedersachsen/osnabrueck/mp3/128/stream.mp3?cid=01FBQ22P4AF1KQ8TXKTWT2V3TD&sid=3LKf1PGCuzRxtovFgpbIkc2Www6&token=f4naD1yVRqpKwcpqPa75Tl3iCdhl0k2nGQP4OA2fN2U&tvf=cPeRa1XU4hhmMTExLnJuZGZuay5jb20
-#EXTINF:-1 tvg-id="st-rock-by-rautemusik-rm-fm-de-8a6ae1d031b2c3f0" radio-endpoint-id="ep-6497cfedd192f77a" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__ROCK__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-rock-by-rautemusik-rm-fm-de-8a6ae1d031b2c3f0" radio-endpoint-id="ep-6497cfedd192f77a" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",ROCK by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream25.radiohost.de/rock?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTY3JmQ9OTMyYTRlOTI3MTc3NDBiZGY4OGQ
 #EXTINF:-1 tvg-id="st-rock-uk-840ebb26939eb754" radio-endpoint-id="ep-27db04fd326251a0" radio-codec="aac" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Rock [AAC 128]
 https://stream-286.surfernetwork.com/r6o4xljca6cvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJyNm80eGxqY2E2Y3Z2IiwiaG9zdCI6InN0cmVhbS0yODYuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Il94UV9lSUctUkJHWThHZUhMQm0xLUEiLCJpYXQiOjE3OTIyNTY4ODIsImV4cCI6MTc5MjI1Njk0Mn0.kmvVJRdIbfcvFvJu26zfwi-xIS4-cofAYc_9FtGpV9E
@@ -1569,11 +1569,11 @@ https://server7.servistreaming.com/proxy/rtvemmauseng?mp=%2Fstream
 http://91.218.213.49:8000/ur4-mp3
 #EXTINF:-1 tvg-id="st-s1lhoutte-phonk-fm-uk-cd05c9ce7d62547a" radio-endpoint-id="ep-a192901dca00fbc4" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",S1lhoutte Phonk FM [MP3 128]
 https://stream-288.surfernetwork.com/71ntub27u18uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3MW50dWIyN3UxOHV2IiwiaG9zdCI6InN0cmVhbS0yODguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InNHbFVKRGhJUzR1WDFmdy1QQVJBcmciLCJpYXQiOjE3OTIyNTY4ODksImV4cCI6MTc5MjI1Njk0OX0.UFwm-v0x4WsOlKrTyViUm44GjZH-cla6ItSWBu5Lu68
-#EXTINF:-1 tvg-id="st-salsa-by-rautemusik-rm-fm-de-cc8347eabb5baad0" radio-endpoint-id="ep-7a37cfb71f97172e" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__SALSA__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-salsa-by-rautemusik-rm-fm-de-cc8347eabb5baad0" radio-endpoint-id="ep-7a37cfb71f97172e" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",SALSA by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream48.radiohost.de/salsa?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNDI1JmQ9NWYxYzZmYjcxMDM5ZGU5Y2I5MjQ
-#EXTINF:-1 tvg-id="st-schlager-oldies-by-rautemusik-rm-fm-de-8cff64bfb6bcac05" radio-endpoint-id="ep-0c1f9f8758c3c3f5" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__SCHLAGER OLDIES__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-schlager-oldies-by-rautemusik-rm-fm-de-8cff64bfb6bcac05" radio-endpoint-id="ep-0c1f9f8758c3c3f5" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",SCHLAGER OLDIES by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream25.radiohost.de/rm-schlager-oldies_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzU2JmQ9ZTBhZjE1MmU3ZDJiZjE0NTM0YmE
-#EXTINF:-1 tvg-id="st-schlagerradio-fm-by-rautemusik-rm-fm-de-bee5c9b4a453112e" radio-endpoint-id="ep-751fc343a59b1594" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__SCHLAGERRADIO.FM__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-schlagerradio-fm-by-rautemusik-rm-fm-de-bee5c9b4a453112e" radio-endpoint-id="ep-751fc343a59b1594" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",SCHLAGERRADIO.FM by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/schlager?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNzI0JmQ9NzFmZmM2ZjVmNjJiOGM5N2RmOWY
 #EXTINF:-1 tvg-id="st-shalombeats-radio-english-en-4c2045461c27d3e5" radio-endpoint-id="ep-52ec013b85bdf5cb" radio-codec="mp3" radio-bitrate="256" group-title="en" tvg-language="en",ShalomBeats Radio - English [MP3 256]
 http://rd.shalombeatsradio.com:8190/stream/
@@ -1585,9 +1585,9 @@ https://stream.rcast.net/214887
 https://radio.sikhnet.com/proxy/sggsenglish/autodj
 #EXTINF:-1 tvg-id="st-smart-zeros-uk-6f629a08b2ee8cee" radio-endpoint-id="ep-ab8330ba47227ae2" radio-codec="mp3" radio-bitrate="64" group-title="uk" tvg-country="UA" tvg-language="uk",Smart Zeros [MP3 64]
 https://s61.radiolize.com//radio//8000//radio.mp3
-#EXTINF:-1 tvg-id="st-solopiano-by-rautemusik-rm-fm-de-7734581f09e817b8" radio-endpoint-id="ep-588da51edd9f1076" radio-codec="aac" group-title="de" tvg-language="de",__SOLOPIANO__ by rautemusik (rm.fm) [AAC]
+#EXTINF:-1 tvg-id="st-solopiano-by-rautemusik-rm-fm-de-7734581f09e817b8" radio-endpoint-id="ep-588da51edd9f1076" radio-codec="aac" group-title="de" tvg-language="de",SOLOPIANO by rautemusik (rm.fm) [AAC]
 https://edge85.streamonkey.net/energy-nuernberg?aggregator=shorty
-#EXTINF:-1 tvg-id="st-solopiano-by-rautemusik-rm-fm-de-7734581f09e817b8" radio-endpoint-id="ep-069bbf04bf37cb02" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__SOLOPIANO__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-solopiano-by-rautemusik-rm-fm-de-7734581f09e817b8" radio-endpoint-id="ep-069bbf04bf37cb02" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",SOLOPIANO by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/solopiano?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTU1JmQ9OTYwMzJhMjUxNzdhMzI3Y2NlMmY
 #EXTINF:-1 tvg-id="st-soulful-chanson-from-ukraine-uk-7c2b4d6cfe070b51" radio-endpoint-id="ep-a224dd58c737d02c" radio-codec="mp3" radio-bitrate="128" tvg-logo="https://radiospinner.com/media/logos/180/49244/logo_geAGUcJ5Ya.png" group-title="uk" tvg-country="UA" tvg-language="uk",\"Шансон Плюс\" Radio [MP3 128]
 https://radio.radioshansonplus.com:8055/radio
@@ -1595,7 +1595,7 @@ https://radio.radioshansonplus.com:8055/radio
 https://23153.live.streamtheworld.com/STARFM_AAC48.aac
 #EXTINF:-1 tvg-id="st-streaming-bible-english-en-99d9f8e2f87d6295" radio-endpoint-id="ep-c2f0f9b3fa7f24c2" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-language="en",Streaming Bible - English [MP3 128]
 https://bigrradio-edge1.cdnstream.com/5101_128
-#EXTINF:-1 tvg-id="st-study-by-rautemusik-rm-fm-de-2dc670f4466c205b" radio-endpoint-id="ep-992e3ae74557edad" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__STUDY__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-study-by-rautemusik-rm-fm-de-2dc670f4466c205b" radio-endpoint-id="ep-992e3ae74557edad" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",STUDY by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream25.radiohost.de/study?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNzA1JmQ9NGU5NjAwMDg2Mjc4NWEyZjQ0ZWE
 #EXTINF:-1 tvg-id="st-stutterer-and-software-engineer-english-en-d9fcc5ee04b26c6a" radio-endpoint-id="ep-debca768a44d76db" radio-codec="aac" radio-bitrate="224" group-title="en" tvg-country="US" tvg-language="en",Stutterer and software engineer english [AAC 224]
 https://stream.zeno.fm/c9cvb9qhhf9uv
@@ -1617,17 +1617,17 @@ https://online.svitle.org/hls/svitle/default.m3u8
 https://qurango.net/radio/mukhtasartafsir
 #EXTINF:-1 tvg-id="st-talksport-barclays-premier-league-english-en-bc7ba554245d07d0" radio-endpoint-id="ep-9dc15fb7a6c91c36" radio-codec="mp3" radio-bitrate="64" group-title="en" tvg-language="en",talkSPORT: Barclays Premier League (English) [MP3 64]
 https://live.talksport.com/channel1m-en
-#EXTINF:-1 tvg-id="st-techhouse-by-rautemusik-rm-fm-de-873db94f7b051fd1" radio-endpoint-id="ep-0176dd80a177b4be" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",__TECHHOUSE__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-techhouse-by-rautemusik-rm-fm-de-873db94f7b051fd1" radio-endpoint-id="ep-0176dd80a177b4be" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",TECHHOUSE by rautemusik (rm.fm) [MP3 128]
 https://f121.rndfnk.com/ard/ndr/ndrschlager/live/mp3/128/stream.mp3?cid=01FHT2AV8CV0BJ9C2Y36JE8P0E&sid=3LKf0WYy28PEcfGBOmSfFIFMTn2&token=E-fxpWR8xcW4clpONH7Tk79tgOukUTy3O98d3xh2_pA&tvf=LrDoe1PU4hhmMTIxLnJuZGZuay5jb20
-#EXTINF:-1 tvg-id="st-techhouse-by-rautemusik-rm-fm-de-873db94f7b051fd1" radio-endpoint-id="ep-4395657d547a7626" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__TECHHOUSE__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-techhouse-by-rautemusik-rm-fm-de-873db94f7b051fd1" radio-endpoint-id="ep-4395657d547a7626" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",TECHHOUSE by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream48.radiohost.de/techhouse?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyODM3JmQ9OGExM2E5OWFlMDMxYTc0MTFhZWI
-#EXTINF:-1 tvg-id="st-techno-by-rautemusik-fm-de-b79bcf52bd9553bb" radio-endpoint-id="ep-1908d08826acde76" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__TECHNO__ by rautemusik.fm [MP3 192]
+#EXTINF:-1 tvg-id="st-techno-by-rautemusik-fm-de-b79bcf52bd9553bb" radio-endpoint-id="ep-1908d08826acde76" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",TECHNO by rautemusik.fm [MP3 192]
 https://rautemusik.stream43.radiohost.de/rautemusik-techno_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTYyJmQ9Njc3OTEyNzJmOWMxOTlmZjkyYmI
-#EXTINF:-1 tvg-id="st-techno-by-rautemusik-fm-de-b79bcf52bd9553bb" radio-endpoint-id="ep-77c6c7e731db5cff" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",__TECHNO__ by rautemusik.fm [MP3 128]
+#EXTINF:-1 tvg-id="st-techno-by-rautemusik-fm-de-b79bcf52bd9553bb" radio-endpoint-id="ep-77c6c7e731db5cff" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",TECHNO by rautemusik.fm [MP3 128]
 https://the-world-wont-listen.stream.laut.fm/the-world-wont-listen?uuid=fd84e038-9f1c-102f-9f0d-701608b3af58&t302=2026-10-31_07-48-31
-#EXTINF:-1 tvg-id="st-the-christmas-channel-by-rautemusik-rm-fm-de-71cc38523c467010" radio-endpoint-id="ep-f16701aef19912d3" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__THE CHRISTMAS CHANNEL__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-the-christmas-channel-by-rautemusik-rm-fm-de-71cc38523c467010" radio-endpoint-id="ep-f16701aef19912d3" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",THE CHRISTMAS CHANNEL by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream37.radiohost.de/christmas?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYxNzY3JmQ9YjQ0MWExYzdlZGNiZTdiNmI2N2E
-#EXTINF:-1 tvg-id="st-the-christmas-channel-by-rautemusik-rm-fm-de-71cc38523c467010" radio-endpoint-id="ep-ab6e291f98a32cd0" radio-codec="aac" group-title="de" tvg-country="DE" tvg-language="de",__THE CHRISTMAS CHANNEL__ by rautemusik (rm.fm) [AAC]
+#EXTINF:-1 tvg-id="st-the-christmas-channel-by-rautemusik-rm-fm-de-71cc38523c467010" radio-endpoint-id="ep-ab6e291f98a32cd0" radio-codec="aac" group-title="de" tvg-country="DE" tvg-language="de",THE CHRISTMAS CHANNEL by rautemusik (rm.fm) [AAC]
 https://s1-webradio.antenne.de/70er-hits/stream/aacp
 #EXTINF:-1 tvg-id="st-the-english-909-en-a320f50b11e9f466" radio-endpoint-id="ep-fdba9795bb17c80d" radio-codec="mp3" radio-bitrate="192" tvg-logo="https://radio.streamitter.com/images/logos/Q9P9Q5.png" group-title="en" tvg-country="GB" tvg-language="en",The English 909 [MP3 192]
 https://www.radioking.com/play/the-english-909/523475
@@ -1663,19 +1663,19 @@ https://topradio.stream.laut.fm/topradio?t302=2026-10-18_20-12-45&uuid=44e09993-
 https://topradio.stream.laut.fm/topradio?t302=2026-10-27_01-13-59&uuid=6701604a-4657-e114-3e1e-72bd134a6cee
 #EXTINF:-1 tvg-id="st-top-radio-from-ukraine-to-spain-uk-1afac27d110592e8" radio-endpoint-id="ep-99e4891225ac1aac" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Top Radio FROM UKRAINE TO SPAIN [MP3 128]
 https://topradio.stream.laut.fm/topradio?uuid=55a1b245-b311-e7ac-dd02-033398db1684&t302=2026-10-21_11-01-42
-#EXTINF:-1 tvg-id="st-top40-by-rautemusik-rm-fm-de-0fc6519f4b423409" radio-endpoint-id="ep-3978cdfea03b3de8" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__TOP40__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-top40-by-rautemusik-rm-fm-de-0fc6519f4b423409" radio-endpoint-id="ep-3978cdfea03b3de8" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",TOP40 by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/top40?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzMTM5JmQ9NjNhNzBjZTE4MTkyNjdmOWMxZWM
-#EXTINF:-1 tvg-id="st-trance-by-rautemusik-rm-fm-de-6effe1e7377d19e2" radio-endpoint-id="ep-6beafccad775f5e4" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",__TRANCE__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-trance-by-rautemusik-rm-fm-de-6effe1e7377d19e2" radio-endpoint-id="ep-6beafccad775f5e4" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",TRANCE by rautemusik (rm.fm) [MP3 128]
 https://1000oldies.stream.laut.fm/1000oldies?t302=2018-01-16_15-40-29
-#EXTINF:-1 tvg-id="st-trance-by-rautemusik-rm-fm-de-6effe1e7377d19e2" radio-endpoint-id="ep-51c97844e2df0b34" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__TRANCE__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-trance-by-rautemusik-rm-fm-de-6effe1e7377d19e2" radio-endpoint-id="ep-51c97844e2df0b34" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",TRANCE by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/trance?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjUzNTM5JmQ9ZWVmYjE0ZGY5N2U1MTBlOTJiNTA
 #EXTINF:-1 tvg-id="st-trance-is-star-radio-uk-846a64cdc2ea5074" radio-endpoint-id="ep-9017beb8057dd58f" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",TRANCE IS STAR RADIO [MP3 320]
 https://listen2.myradio24.com/tisradio
 #EXTINF:-1 tvg-id="st-trans-world-radio-ukraine-192-ukraine-uk-9bd0d19150cf2a20" radio-endpoint-id="ep-40f403ad2bb010b9" group-title="uk" tvg-country="UA" tvg-language="uk",Trans World Radio Ukraine - 192 - Ukraine
 https://eclipse-radio.eclipse-streaming.co.za/public/transworldradioukraine/playlist.pls
-#EXTINF:-1 tvg-id="st-trap-by-rautemusik-rm-fm-de-7399ddf214f59cfe" radio-endpoint-id="ep-b0d737312786c2f9" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",__TRAP__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-trap-by-rautemusik-rm-fm-de-7399ddf214f59cfe" radio-endpoint-id="ep-b0d737312786c2f9" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",TRAP by rautemusik (rm.fm) [MP3 128]
 https://mp3.ffh.de/ffhchannels/hqeurodance.mp3?aw_0_req.gdpr=true
-#EXTINF:-1 tvg-id="st-trap-by-rautemusik-rm-fm-de-7399ddf214f59cfe" radio-endpoint-id="ep-3415cae6f1fbead7" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__TRAP__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-trap-by-rautemusik-rm-fm-de-7399ddf214f59cfe" radio-endpoint-id="ep-3415cae6f1fbead7" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",TRAP by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream38.radiohost.de/trap?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5ODAxJmQ9ZTM5ZjIxMjdjMjJlZWI3YTk4Zjg
 #EXTINF:-1 tvg-id="st-true-black-metal-radio-ukraine-kharkiv-uk-b6a08d7a096286c8" radio-endpoint-id="ep-618194971f6700be" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",True Black Metal Radio - Ukraine - Kharkiv [MP3 128]
 https://trueblackmetalradio.com:666/radio
@@ -1811,7 +1811,7 @@ https://stream-178.surfernetwork.com/xghp3v1ugpeuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzd
 https://stream-178.surfernetwork.com/xghp3v1ugpeuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4Z2hwM3YxdWdwZXV2IiwiaG9zdCI6InN0cmVhbS0xNzguc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImhfZVNIM0RzVDl5RnZRUzFJc2Y4RHciLCJpYXQiOjE3OTI1Nzg2MDQsImV4cCI6MTc5MjU3ODY2NH0.HOxbZ716ZpSYpAxVX-b3afmn25Fwfldt6JgGjvfWNCE
 #EXTINF:-1 tvg-id="st-voa-learning-english-en-e50214715004ed7f" radio-endpoint-id="ep-3bcb51b7ec64b945" radio-codec="hls" group-title="en" tvg-language="en",SmoothJazz.com 128k mp3 [HLS]
 https://voa-ingest.akamaized.net/hls/live/2035234/160_342L/playlist.m3u8
-#EXTINF:-1 tvg-id="st-volksmusik-fm-by-rautemusik-rm-fm-de-6249ca1fdc83a39f" radio-endpoint-id="ep-03caeb5d62b67b2c" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__VOLKSMUSIK.FM__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-volksmusik-fm-by-rautemusik-rm-fm-de-6249ca1fdc83a39f" radio-endpoint-id="ep-03caeb5d62b67b2c" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",VOLKSMUSIK.FM by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream43.radiohost.de/volksmusik?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MTU0JmQ9NjgwYzVjY2MyOGQ1NDIxNTliZWY
 #EXTINF:-1 tvg-id="st-w249ch-bbn-english-97-7-en-87036edc778be9cd" radio-endpoint-id="ep-bb84f12a14418d7e" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-language="en",W249CH - BBN English - 97.7 [AAC 64]
 https://audio-edge-w4d68.yul.o.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f
@@ -1819,9 +1819,9 @@ https://audio-edge-w4d68.yul.o.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f
 https://wusf.streamguys1.com/wsmr-web?uuid=m18uzylfq
 #EXTINF:-1 tvg-id="st-w282ae-bbn-english-fm-104-3-en-f540d681d92fe1b6" radio-endpoint-id="ep-57bfd35587f8c036" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-language="en",W282AE - BBN English FM - 104.3 [AAC 64]
 https://audio-edge-vqwx4.yyz.g.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f
-#EXTINF:-1 tvg-id="st-wackenradio-by-rautemusik-rm-fm-de-01188d1efc7f3e6e" radio-endpoint-id="ep-34d084bedda9a751" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",__WACKENRADIO__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-wackenradio-by-rautemusik-rm-fm-de-01188d1efc7f3e6e" radio-endpoint-id="ep-34d084bedda9a751" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-language="de",WACKENRADIO by rautemusik (rm.fm) [MP3 128]
 https://d131.rndfnk.com/ard/hr/hr4/live/mp3/128/stream.mp3?cid=01FBPYFP189GDB4TY2ZT6BWBBB&sid=3LKext7E0L0iWxVlzN0Fy6yhUfJ&token=LqU9ZT1J-kvu6cLb0cRTDw0rkc0V218oy_uJZq5u3d4&tvf=GEhIx07U4hhkMTMxLnJuZGZuay5jb20
-#EXTINF:-1 tvg-id="st-wackenradio-by-rautemusik-rm-fm-de-01188d1efc7f3e6e" radio-endpoint-id="ep-91c4b02b30f8da51" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__WACKENRADIO__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-wackenradio-by-rautemusik-rm-fm-de-01188d1efc7f3e6e" radio-endpoint-id="ep-91c4b02b30f8da51" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",WACKENRADIO by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream48.radiohost.de/metal_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyNDk4JmQ9ZjU5NjQzNjFlZTQzMDFlNjI5YmM
 #EXTINF:-1 tvg-id="st-wefunk-radio-raw-uncut-funk-classic-underground--24c257f878bb8f5e" radio-endpoint-id="ep-6fc065a099fa40f3" radio-codec="mp3" radio-bitrate="64" group-title="en" tvg-country="CA" tvg-language="en",((( WEFUNK Radio ))) . raw uncut funk . classic & underground hip-hop . playlist & archive on wefunkradio.com [MP3 64]
 https://s-14.wefunkradio.com:8443/wefunk64.mp3
@@ -1829,9 +1829,9 @@ https://s-14.wefunkradio.com:8443/wefunk64.mp3
 https://hfc.streamguys1.com/icatholicradio?_w=icatholicradio
 #EXTINF:-1 tvg-id="st-wlc-english-en-d2aa75c067a8bb81" radio-endpoint-id="ep-69bba3affd8dc841" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en",WLC English [MP3 128]
 https://stream.zeno.fm/txswvwmagc9uv
-#EXTINF:-1 tvg-id="st-workout-by-rautemusik-rm-fm-de-49f3cfe81d23cdec" radio-endpoint-id="ep-92f597ba39c55e28" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",__WORKOUT__ by rautemusik (rm.fm) [MP3 192]
+#EXTINF:-1 tvg-id="st-workout-by-rautemusik-rm-fm-de-49f3cfe81d23cdec" radio-endpoint-id="ep-92f597ba39c55e28" radio-codec="mp3" radio-bitrate="192" group-title="de" tvg-country="DE" tvg-language="de",WORKOUT by rautemusik (rm.fm) [MP3 192]
 https://rautemusik.stream25.radiohost.de/workout?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNjk2JmQ9MTcwN2NmOWMyYjEzMThjZTYxYzM
-#EXTINF:-1 tvg-id="st-workout-by-rautemusik-rm-fm-de-49f3cfe81d23cdec" radio-endpoint-id="ep-701bcd46c3b24666" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",__WORKOUT__ by rautemusik (rm.fm) [MP3 128]
+#EXTINF:-1 tvg-id="st-workout-by-rautemusik-rm-fm-de-49f3cfe81d23cdec" radio-endpoint-id="ep-701bcd46c3b24666" radio-codec="mp3" radio-bitrate="128" group-title="de" tvg-country="DE" tvg-language="de",WORKOUT by rautemusik (rm.fm) [MP3 128]
 https://topradio.stream05.radiohost.de/kissfm-urbanbeats_mp3-128?agend=true&upd-meta&upd-scheme=https&ref=internetradio&amsparams=internetradio&_art=dD0xNzkzMjA3NzYzJmQ9Y2RlNmFiNjg5OTc2NTY4ZWE5ZDQ
 #EXTINF:-1 tvg-id="st-world-radio-network-wrn-in-english-for-europe-en-58147060884d123f" radio-endpoint-id="ep-566213a5e21a1854" radio-codec="mp3" radio-bitrate="96" group-title="en" tvg-country="GB" tvg-language="en",WRN Europe [MP3 96]
 http://shoutcast.wrn.org:8026/

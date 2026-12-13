@@ -3102,7 +3102,7 @@
   },
   {
     "id": "st-12punks-fm-by-rautemusik-rm-fm-de-20c426a41cd1c5d7",
-    "name": "__12PUNKS.FM__ by rautemusik (rm.fm)",
+    "name": "12PUNKS.FM by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream25.radiohost.de/12punks?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzOTczJmQ9M2JjZjA0OTBkMmE2MjNlMzQ3ODU",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -4950,7 +4950,7 @@
   },
   {
     "id": "st-80s-by-rautemusik-rm-fm-de-882654b8a8dd9e33",
-    "name": "__80S__ by rautemusik (rm.fm)",
+    "name": "80S by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream48.radiohost.de/rm-80s_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0NTY4JmQ9Y2E1ZmM5MjAyN2E5NDU1YTM4NWM",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -5069,7 +5069,7 @@
   },
   {
     "id": "st-90s-by-rautemusik-rm-fm-de-92b9e43a4a46b78c",
-    "name": "__90S__ by rautemusik (rm.fm)",
+    "name": "90S by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream38.radiohost.de/90s?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5NzgzJmQ9YThlNjg0MWY0YmQ3MGI2Y2I0ZDI",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -5965,7 +5965,7 @@
   },
   {
     "id": "st-bass-by-rautemusik-rm-fm-de-06984a441d49ccdc",
-    "name": "__BASS__ by rautemusik (rm.fm)",
+    "name": "BASS by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream37.radiohost.de/rm-bass_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzY3JmQ9N2EwOGI3NjU5OTM3MWQzY2Q5YzU",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6095,7 +6095,7 @@
   },
   {
     "id": "st-best-of-schlager-by-rautemusik-rm-fm-de-fc614475b0b8aa9d",
-    "name": "__BEST OF SCHLAGER__ by rautemusik (rm.fm)",
+    "name": "BEST OF SCHLAGER by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream38.radiohost.de/rm-best-of-schlager_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5Nzk2JmQ9NjI3NGRjODE0NmQyYTg5YzAxMzY",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6135,7 +6135,7 @@
   },
   {
     "id": "st-bigcitybeats-fm-by-rautemusik-rm-fm-de-912c67033806edb9",
-    "name": "__BIGCITYBEATS.FM__ by rautemusik (rm.fm)",
+    "name": "BIGCITYBEATS.FM by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/charthits?upd-meta&upd-scheme=https&ref=radiobrowser&amsparams=radiobrowser&_art=dD0xNzkyMjYzNDIxJmQ9OWM0OTIwMzNkZDcyZTg4MzU1ZmU",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6174,7 +6174,7 @@
   },
   {
     "id": "st-breakz-fm-by-rm-fm-rautemusik-de-58e9597e4dfc2735",
-    "name": "__BREAKZ.FM__ by rm.fm (rautemusik)",
+    "name": "BREAKZ.FM by rm.fm (rautemusik)",
     "streamUrl": "https://rautemusik.stream48.radiohost.de/breakz?ref=radiobrowserinfo&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyMTY3JmQ9OGQ3NzBkOWEyYmJjZjJmYWFkZTU",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6266,7 +6266,7 @@
   },
   {
     "id": "st-charthits-fm-by-rautemusik-rm-fm-de-f4feec0d1375184e",
-    "name": "__CHARTHITS.FM__ by rautemusik (rm.fm)",
+    "name": "CHARTHITS.FM by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream38.radiohost.de/charthits?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYxNzYxJmQ9YTdkY2QxZDlmYzFlYjQxYjI0YTI",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6318,7 +6318,7 @@
   },
   {
     "id": "st-christmas-chor-by-rautemusik-rm-fm-de-7ea2e4a156e8c7f1",
-    "name": "__CHRISTMAS CHOR__ by rautemusik (rm.fm)",
+    "name": "CHRISTMAS CHOR by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/rm-christmas-chor_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0Mzc0JmQ9OTZmYjMwOWFkNzJhMDg2N2IzZTg",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6331,7 +6331,7 @@
   },
   {
     "id": "st-christmas-schlager-by-rautemusik-rm-fm-de-34fac0d75ca0e2d1",
-    "name": "__CHRISTMAS SCHLAGER__ by rautemusik (rm.fm)",
+    "name": "CHRISTMAS SCHLAGER by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream25.radiohost.de/rm-christmas-schlager_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNjk4JmQ9YjEzNGM3YWYwOWNhYmRkODQwNWU",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6357,7 +6357,7 @@
   },
   {
     "id": "st-club-by-rautemusik-rm-fm-de-dbbc05596ee530c0",
-    "name": "__CLUB__ by rautemusik (rm.fm)",
+    "name": "CLUB by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream17.radiohost.de/club?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU4MTI0JmQ9NDE3ZWExNTM5NWFlZGYzNDdhYjk",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6409,7 +6409,7 @@
   },
   {
     "id": "st-deutsche-hits-by-rautemusik-rm-fm-de-9821ab86effbc696",
-    "name": "__DEUTSCHE HITS__ by rautemusik (rm.fm)",
+    "name": "DEUTSCHE HITS by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream37.radiohost.de/rm-deutsche-hits_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzE0JmQ9ZGNkMDliZDBhZjJiZWFiOWMzM2Q",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6435,7 +6435,7 @@
   },
   {
     "id": "st-deutschrap-by-rautemusik-rm-fm-de-4d7c4828b090d982",
-    "name": "__DEUTSCHRAP__ by rautemusik (rm.fm)",
+    "name": "DEUTSCHRAP by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream48.radiohost.de/deutschrap?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzMTQ1JmQ9NjRlYjQ3MGQ2NzkyOTBhMTZmMGU",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6448,7 +6448,7 @@
   },
   {
     "id": "st-deutschrap-charts-by-rautemusik-rm-fm-de-ddc6a3f1d2c38f32",
-    "name": "__DEUTSCHRAP CHARTS__ by rautemusik (rm.fm)",
+    "name": "DEUTSCHRAP CHARTS by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream48.radiohost.de/rm-deutschrap-charts_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5NzkwJmQ9YzU4YTAzYmE3YjkxMzNlMTcxZDU",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -6461,7 +6461,7 @@
   },
   {
     "id": "st-deutschrap-classic-by-rautemusik-rm-fm-de-6c696964e0f5a018",
-    "name": "__DEUTSCHRAP CLASSIC__ by rautemusik (rm.fm)",
+    "name": "DEUTSCHRAP CLASSIC by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream48.radiohost.de/rm-deutschrap-classic_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyNTEyJmQ9YmQ2NDMyOTZkYzRkMmI4YmEwNDg",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -7347,7 +7347,7 @@
   },
   {
     "id": "st-goldies-by-rautemusik-rm-fm-de-bef553b5e922f5ef",
-    "name": "__GOLDIES__ by rautemusik (rm.fm)",
+    "name": "GOLDIES by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream17.radiohost.de/goldies?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzcwJmQ9ODk1ZTg5NmE4Nzc3OWE5MDUzYWM",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -7386,7 +7386,7 @@
   },
   {
     "id": "st-happy-by-rautemusik-rm-fm-de-cb8de790fe0de916",
-    "name": "__HAPPY__ by rautemusik (rm.fm)",
+    "name": "HAPPY by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream37.radiohost.de/happy?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzIyJmQ9NTYyNmMzODFhMzIyYWQ2N2JhZjA",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -7412,7 +7412,7 @@
   },
   {
     "id": "st-harder-by-rautemusik-rm-fm-de-eb8154999eba3ca6",
-    "name": "__HARDER__ by rautemusik (rm.fm)",
+    "name": "HARDER by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream48.radiohost.de/harder?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzOTU0JmQ9N2E4MmIxMDk5ZWU5MmIwZGIyMmY",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -7516,7 +7516,7 @@
   },
   {
     "id": "st-house-by-rautemusik-rm-fm-de-29315ac942861d0b",
-    "name": "__HOUSE__ by rautemusik (rm.fm)",
+    "name": "HOUSE by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream17.radiohost.de/house?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzY4JmQ9ZWU0OTE2ZGI3ZmFjOWE5NzU0YTQ",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -7568,7 +7568,7 @@
   },
   {
     "id": "st-i-i-uk-4b81f87e4f62e9dd",
-    "name": "Радiо Марiя",
+    "name": "Радіо Марія",
     "streamUrl": "http://dreamsiteradiocp.com:8022/stream",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "+checked+/u/ukraine.m3u",
@@ -7750,7 +7750,7 @@
   },
   {
     "id": "st-karneval-by-rautemusik-rm-fm-de-6a8cc0a7ba5ddc64",
-    "name": "__KARNEVAL__ by rautemusik (rm.fm)",
+    "name": "KARNEVAL by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/rm-karneval_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1NjEwJmQ9YThiZDk0YmM3OTU4ZDI4OTUzNmQ",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -8067,7 +8067,7 @@
   },
   {
     "id": "st-klassik-by-rautemusik-rm-fm-de-53b9c70d3a5515fa",
-    "name": "__KLASSIK__ by rautemusik (rm.fm)",
+    "name": "KLASSIK by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream37.radiohost.de/klassik?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MzI2JmQ9ZmNmNzhjNDYwNGQzMzg1MDQxZWM",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -8189,7 +8189,7 @@
   },
   {
     "id": "st-lounge-by-rautemusik-rm-fm-de-a09fdbe88fefc6ef",
-    "name": "__LOUNGE__ by rautemusik (rm.fm)",
+    "name": "LOUNGE by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream17.radiohost.de/lounge?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzU0JmQ9NTE4MjUzZjk3MTUzY2EwOWQzYjI",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -8254,7 +8254,7 @@
   },
   {
     "id": "st-lovehits-by-rautemusik-rm-fm-de-8b65ffb9e71127d1",
-    "name": "__LOVEHITS__ by rautemusik (rm.fm)",
+    "name": "LOVEHITS by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/lovehits?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1ODQ0JmQ9ZTM3MGJkN2I5YjgxNTg2YTg5MWI",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -8397,7 +8397,7 @@
   },
   {
     "id": "st-main-by-rautemusik-rm-fm-de-3835896bbcad74ce",
-    "name": "__MAIN__ by rautemusik (rm.fm)",
+    "name": "MAIN by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/main?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY2NDMyJmQ9OGMwYTNjMmUyMTViMDJkZDFkNTE",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -8709,7 +8709,7 @@
   },
   {
     "id": "st-oriental-by-rautemusik-rm-fm-de-89204b37cc58bf7d",
-    "name": "__ORIENTAL__ by rautemusik (rm.fm)",
+    "name": "ORIENTAL by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/oriental?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyMTU3JmQ9YzQ2MmMwMzdiYWFiYjk3YWNlMzM",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -9840,7 +9840,7 @@
   },
   {
     "id": "st-rock-by-rautemusik-rm-fm-de-8a6ae1d031b2c3f0",
-    "name": "__ROCK__ by rautemusik (rm.fm)",
+    "name": "ROCK by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream25.radiohost.de/rock?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTY3JmQ9OTMyYTRlOTI3MTc3NDBiZGY4OGQ",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -9918,7 +9918,7 @@
   },
   {
     "id": "st-salsa-by-rautemusik-rm-fm-de-cc8347eabb5baad0",
-    "name": "__SALSA__ by rautemusik (rm.fm)",
+    "name": "SALSA by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream48.radiohost.de/salsa?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNDI1JmQ9NWYxYzZmYjcxMDM5ZGU5Y2I5MjQ",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -9931,7 +9931,7 @@
   },
   {
     "id": "st-schlager-oldies-by-rautemusik-rm-fm-de-8cff64bfb6bcac05",
-    "name": "__SCHLAGER OLDIES__ by rautemusik (rm.fm)",
+    "name": "SCHLAGER OLDIES by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream25.radiohost.de/rm-schlager-oldies_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYwMzU2JmQ9ZTBhZjE1MmU3ZDJiZjE0NTM0YmE",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -9944,7 +9944,7 @@
   },
   {
     "id": "st-schlagerradio-fm-by-rautemusik-rm-fm-de-bee5c9b4a453112e",
-    "name": "__SCHLAGERRADIO.FM__ by rautemusik (rm.fm)",
+    "name": "SCHLAGERRADIO.FM by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/schlager?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNzI0JmQ9NzFmZmM2ZjVmNjJiOGM5N2RmOWY",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -10009,7 +10009,7 @@
   },
   {
     "id": "st-solopiano-by-rautemusik-rm-fm-de-7734581f09e817b8",
-    "name": "__SOLOPIANO__ by rautemusik (rm.fm)",
+    "name": "SOLOPIANO by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/solopiano?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTU1JmQ9OTYwMzJhMjUxNzdhMzI3Y2NlMmY",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -10061,7 +10061,7 @@
   },
   {
     "id": "st-study-by-rautemusik-rm-fm-de-2dc670f4466c205b",
-    "name": "__STUDY__ by rautemusik (rm.fm)",
+    "name": "STUDY by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream25.radiohost.de/study?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNzA1JmQ9NGU5NjAwMDg2Mjc4NWEyZjQ0ZWE",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -10204,7 +10204,7 @@
   },
   {
     "id": "st-techhouse-by-rautemusik-rm-fm-de-873db94f7b051fd1",
-    "name": "__TECHHOUSE__ by rautemusik (rm.fm)",
+    "name": "TECHHOUSE by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream48.radiohost.de/techhouse?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyODM3JmQ9OGExM2E5OWFlMDMxYTc0MTFhZWI",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -10217,7 +10217,7 @@
   },
   {
     "id": "st-techno-by-rautemusik-fm-de-b79bcf52bd9553bb",
-    "name": "__TECHNO__ by rautemusik.fm",
+    "name": "TECHNO by rautemusik.fm",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/rautemusik-techno_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY0MTYyJmQ9Njc3OTEyNzJmOWMxOTlmZjkyYmI",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -10230,7 +10230,7 @@
   },
   {
     "id": "st-the-christmas-channel-by-rautemusik-rm-fm-de-71cc38523c467010",
-    "name": "__THE CHRISTMAS CHANNEL__ by rautemusik (rm.fm)",
+    "name": "THE CHRISTMAS CHANNEL by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream37.radiohost.de/christmas?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYxNzY3JmQ9YjQ0MWExYzdlZGNiZTdiNmI2N2E",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -10412,7 +10412,7 @@
   },
   {
     "id": "st-top40-by-rautemusik-rm-fm-de-0fc6519f4b423409",
-    "name": "__TOP40__ by rautemusik (rm.fm)",
+    "name": "TOP40 by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/top40?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzMTM5JmQ9NjNhNzBjZTE4MTkyNjdmOWMxZWM",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -10425,7 +10425,7 @@
   },
   {
     "id": "st-trance-by-rautemusik-rm-fm-de-6effe1e7377d19e2",
-    "name": "__TRANCE__ by rautemusik (rm.fm)",
+    "name": "TRANCE by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/trance?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjUzNTM5JmQ9ZWVmYjE0ZGY5N2U1MTBlOTJiNTA",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -10464,7 +10464,7 @@
   },
   {
     "id": "st-trap-by-rautemusik-rm-fm-de-7399ddf214f59cfe",
-    "name": "__TRAP__ by rautemusik (rm.fm)",
+    "name": "TRAP by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream38.radiohost.de/trap?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjU5ODAxJmQ9ZTM5ZjIxMjdjMjJlZWI3YTk4Zjg",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -11244,7 +11244,7 @@
   },
   {
     "id": "st-volksmusik-fm-by-rautemusik-rm-fm-de-6249ca1fdc83a39f",
-    "name": "__VOLKSMUSIK.FM__ by rautemusik (rm.fm)",
+    "name": "VOLKSMUSIK.FM by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream43.radiohost.de/volksmusik?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjY1MTU0JmQ9NjgwYzVjY2MyOGQ1NDIxNTliZWY",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -11296,7 +11296,7 @@
   },
   {
     "id": "st-wackenradio-by-rautemusik-rm-fm-de-01188d1efc7f3e6e",
-    "name": "__WACKENRADIO__ by rautemusik (rm.fm)",
+    "name": "WACKENRADIO by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream48.radiohost.de/metal_mp3-192?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYyNDk4JmQ9ZjU5NjQzNjFlZTQzMDFlNjI5YmM",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
@@ -11348,7 +11348,7 @@
   },
   {
     "id": "st-workout-by-rautemusik-rm-fm-de-49f3cfe81d23cdec",
-    "name": "__WORKOUT__ by rautemusik (rm.fm)",
+    "name": "WORKOUT by rautemusik (rm.fm)",
     "streamUrl": "https://rautemusik.stream25.radiohost.de/workout?ref=radiobrowser&upd-meta&upd-scheme=https&_art=dD0xNzkyMjYzNjk2JmQ9MTcwN2NmOWMyYjEzMThjZTYxYzM",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "zin_music/checked/germany.m3u",
