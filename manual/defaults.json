@@ -7,12 +7,12 @@
       "maximumStations": 250
     },
     "en": {
-      "requiredStationIds": ["manual-bbn-radio-english"],
+      "requiredStationIds": ["manual-bbc-radio-fourfm"],
       "preferredStationIds": [],
       "maximumStations": 300
     },
     "de": {
-      "requiredStationIds": ["manual-bbn-radio-german"],
+      "requiredStationIds": [],
       "preferredStationIds": [],
       "maximumStations": 150
     },

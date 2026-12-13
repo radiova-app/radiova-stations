@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="manual-bbc-radio-fourfm" radio-endpoint-id="manual-bbc-radio-fourfm-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;talk" radiova-tags="bbc",BBC Radio 4 [HLS 128]
+https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=128000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-fourfm" radio-endpoint-id="manual-bbc-radio-fourfm-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;talk" radiova-tags="bbc",BBC Radio 4 [HLS 48]
+https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=48000.norewind.m3u8
 #EXTINF:-1 tvg-id="manual-bbn-radio-english" radio-endpoint-id="manual-bbn-radio-english-radiomast-yul" radio-codec="aac" radio-bitrate="64" group-title="en" tvg-country="US" tvg-language="en" radiova-category="talk" radiova-tags="christian;bbn",BBN Radio English [AAC 64]
 https://audio-edge-tw2kt.yul.o.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f
 #EXTINF:-1 tvg-id="st-07-4-felovebible-english-en-6d32a49fa21a0d4c" radio-endpoint-id="ep-5cbc6a3df49eac9c" radio-codec="mp3" radio-bitrate="128" group-title="en" tvg-language="en",07.4 felovebible english [MP3 128]

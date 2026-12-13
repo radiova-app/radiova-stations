@@ -1,5 +1,18 @@
 [
   {
+    "id": "manual-bbc-radio-fourfm",
+    "name": "BBC Radio 4",
+    "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=128000.norewind.m3u8",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-bbc-radio-fourfm-hls-128",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
     "id": "candidate-00b7bd9df364ae54c4fe",
     "sourceId": "m3u-radio-music-playlists",
     "sourcePath": "deutsch.m3u",

@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="manual-bbc-radio-fourfm" radio-endpoint-id="manual-bbc-radio-fourfm-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;talk" radiova-tags="bbc",BBC Radio 4 [HLS 128]
+https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=128000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-fourfm" radio-endpoint-id="manual-bbc-radio-fourfm-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;talk" radiova-tags="bbc",BBC Radio 4 [HLS 48]
+https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=48000.norewind.m3u8
 #EXTINF:-1 tvg-id="candidate-00b7bd9df364ae54c4fe" tvg-logo="http://radio.pervii.com/logo/1403609467.png" group-title="DEUTSCH Radio" tvg-country="DE" radiova-tags="deutsch" ,radio B2 Deutschland - 128 kbit/s
 https://radiob2--di--nacs-ais-lgc--01--cdn.cast.addradio.de/radiob2/national/mp3/high/stream.mp3?redacted
 #EXTINF:-1 tvg-id="candidate-09a0f0e96d34adf77489" tvg-logo="http://radio.pervii.com/im/9/1563629429.jpg" group-title="JAZZ Radio" radiova-category="jazz" radiova-tags="jazz" ,no name - 96 kbit/s

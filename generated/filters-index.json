@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "stations": 729,
+  "stations": 730,
   "languages": [
     {
       "id": "en",
-      "count": 259
+      "count": 260
     },
     {
       "id": "uk",
@@ -30,7 +30,7 @@
     },
     {
       "id": "GB",
-      "count": 48
+      "count": 49
     },
     {
       "id": "CA",
@@ -52,7 +52,11 @@
     },
     {
       "id": "talk",
-      "count": 2
+      "count": 3
+    },
+    {
+      "id": "news",
+      "count": 1
     }
   ],
   "tags": [
@@ -71,6 +75,10 @@
     {
       "id": "christian",
       "count": 2
+    },
+    {
+      "id": "bbc",
+      "count": 1
     }
   ],
   "codecs": [
@@ -84,7 +92,7 @@
     },
     {
       "id": "hls",
-      "count": 23
+      "count": 24
     }
   ]
 }

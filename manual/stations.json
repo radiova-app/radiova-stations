@@ -2,84 +2,59 @@
   "schemaVersion": 1,
   "stations": [
     {
-      "id": "manual-bbn-radio-english",
-      "name": "BBN Radio English",
-      "aliases": ["BBN English", "Bible Broadcasting Network English"],
-      "countryCode": "US",
-      "languageCodes": ["en"],
-      "genres": ["christian", "talk"],
-      "tags": ["manual", "bbn"],
+      "id": "manual-bbc-radio-fourfm",
+      "name": "BBC Radio 4",
+      "aliases": [
+        "BBC Radio 4 FM"
+      ],
+      "countryCode": "GB",
+      "languageCodes": [
+        "en"
+      ],
+      "genres": [
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "manual",
+        "bbc"
+      ],
       "enabled": true,
-      "notes": {
-        "uk": "Англомовний сервіс BBN, доданий як стабільний ручний запис.",
-        "en": "English BBN service added as a stable manual record.",
-        "de": "Englischer BBN-Dienst als stabiler manueller Eintrag."
-      },
       "endpoints": [
         {
-          "id": "manual-bbn-radio-english-mp3-128",
-          "url": "https://ais-sa3.cdnstream1.com/2628_128.mp3",
-          "codec": "mp3",
-          "bitrateKbps": 128,
+          "id": "manual-bbc-radio-fourfm-hls-96",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=96000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 96,
           "priority": 100,
           "enabled": true,
           "source": {
             "type": "manual",
-            "label": "Radiova curated catalog",
-            "path": "playlists/en.m3u"
+            "label": "BBC Radio 4"
           }
         },
         {
-          "id": "manual-bbn-radio-english-radiomast-yul",
-          "url": "https://audio-edge-tw2kt.yul.o.radiomast.io/844b0a81-f4b9-485e-adaa-aab8d3ea9f7f",
-          "priority": 90,
-          "enabled": true,
-          "source": {
-            "type": "manual",
-            "label": "Radiova curated catalog",
-            "path": "playlists/en.m3u"
-          }
-        }
-      ]
-    },
-    {
-      "id": "manual-bbn-radio-german",
-      "name": "BBN Radio German",
-      "aliases": ["BBN German", "BBN German (Biblischer Hörfunk) Radio"],
-      "countryCode": "US",
-      "languageCodes": ["de"],
-      "genres": ["christian", "talk"],
-      "tags": ["manual", "bbn"],
-      "enabled": true,
-      "notes": {
-        "uk": "Німецькомовний сервіс BBN. Не належить до uk/en пакетів.",
-        "en": "German BBN service. It belongs to the German default package only.",
-        "de": "Deutschsprachiger BBN-Dienst für das deutsche Standardpaket."
-      },
-      "endpoints": [
-        {
-          "id": "manual-bbn-radio-german-hls-primary",
-          "url": "https://bbngerman-lh.akamaihd.net/i/BibleBroadcasting_Germanios@87762/index_48_a-p.m3u8?sd=10&rebase=on",
+          "id": "manual-bbc-radio-fourfm-hls-48",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=48000.norewind.m3u8",
           "codec": "hls",
           "bitrateKbps": 48,
-          "priority": 100,
-          "enabled": true,
-          "source": {
-            "type": "manual",
-            "label": "allradio.net/German.m3u",
-            "path": "allradio.net/German.m3u"
-          }
-        },
-        {
-          "id": "manual-bbn-radio-german-aac",
-          "url": "http://stream2.bbnradio.org:8000/german.aac",
-          "codec": "aac",
           "priority": 90,
           "enabled": true,
           "source": {
             "type": "manual",
-            "label": "allradio.net/German.m3u",
-            "path": "allradio.net/German.m3u"
+            "label": "BBC Radio 4"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-fourfm-hls-128",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=128000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 128,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 4"
           }
         }
       ]
