@@ -1,4 +1,52 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="manual-bbc-radio-one" radio-endpoint-id="manual-bbc-radio-one-hls-96" radio-codec="hls" radio-bitrate="96" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="pop;music" radiova-tags="bbc",BBC Radio 1 [HLS 96]
+https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=96000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-one" radio-endpoint-id="manual-bbc-radio-one-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="pop;music" radiova-tags="bbc",BBC Radio 1 [HLS 48]
+https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=48000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-one" radio-endpoint-id="manual-bbc-radio-one-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="pop;music" radiova-tags="bbc",BBC Radio 1 [HLS 128]
+https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=128000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-two" radio-endpoint-id="manual-bbc-radio-two-hls-96" radio-codec="hls" radio-bitrate="96" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="music" radiova-tags="bbc",BBC Radio 2 [HLS 96]
+https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio=96000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-two" radio-endpoint-id="manual-bbc-radio-two-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="music" radiova-tags="bbc",BBC Radio 2 [HLS 48]
+https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio=48000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-two" radio-endpoint-id="manual-bbc-radio-two-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="music" radiova-tags="bbc",BBC Radio 2 [HLS 128]
+https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio=128000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-three" radio-endpoint-id="manual-bbc-radio-three-hls-96" radio-codec="hls" radio-bitrate="96" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="classical;music" radiova-tags="bbc",BBC Radio 3 [HLS 96]
+https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=96000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-three" radio-endpoint-id="manual-bbc-radio-three-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="classical;music" radiova-tags="bbc",BBC Radio 3 [HLS 48]
+https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=48000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-three" radio-endpoint-id="manual-bbc-radio-three-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="classical;music" radiova-tags="bbc",BBC Radio 3 [HLS 128]
+https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=128000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-four-extra" radio-endpoint-id="manual-bbc-radio-four-extra-hls-96" radio-codec="hls" radio-bitrate="96" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="drama;comedy;talk" radiova-tags="bbc",BBC Radio 4 Extra [HLS 96]
+https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio=96000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-four-extra" radio-endpoint-id="manual-bbc-radio-four-extra-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="drama;comedy;talk" radiova-tags="bbc",BBC Radio 4 Extra [HLS 48]
+https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio=48000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-four-extra" radio-endpoint-id="manual-bbc-radio-four-extra-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="drama;comedy;talk" radiova-tags="bbc",BBC Radio 4 Extra [HLS 128]
+https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio=128000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-five-live" radio-endpoint-id="manual-bbc-radio-five-live-hls-96" radio-codec="hls" radio-bitrate="96" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;sports;talk" radiova-tags="bbc",BBC Radio 5 Live [HLS 96]
+https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio=96000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-five-live" radio-endpoint-id="manual-bbc-radio-five-live-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;sports;talk" radiova-tags="bbc",BBC Radio 5 Live [HLS 48]
+https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio=48000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-radio-five-live" radio-endpoint-id="manual-bbc-radio-five-live-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;sports;talk" radiova-tags="bbc",BBC Radio 5 Live [HLS 128]
+https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio=128000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-6music" radio-endpoint-id="manual-bbc-6music-hls-96" radio-codec="hls" radio-bitrate="96" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="alternative;music" radiova-tags="bbc",BBC Radio 6 Music [HLS 96]
+https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio=96000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-6music" radio-endpoint-id="manual-bbc-6music-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="alternative;music" radiova-tags="bbc",BBC Radio 6 Music [HLS 48]
+https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio=48000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-6music" radio-endpoint-id="manual-bbc-6music-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="alternative;music" radiova-tags="bbc",BBC Radio 6 Music [HLS 128]
+https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio=128000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-asian-network" radio-endpoint-id="manual-bbc-asian-network-hls-96" radio-codec="hls" radio-bitrate="96" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="music;talk" radiova-tags="bbc",BBC Asian Network [HLS 96]
+https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio=96000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-asian-network" radio-endpoint-id="manual-bbc-asian-network-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="music;talk" radiova-tags="bbc",BBC Asian Network [HLS 48]
+https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio=48000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-asian-network" radio-endpoint-id="manual-bbc-asian-network-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="music;talk" radiova-tags="bbc",BBC Asian Network [HLS 128]
+https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio=128000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-sounds-news" radio-endpoint-id="manual-bbc-sounds-news-hls-96" radio-codec="hls" radio-bitrate="96" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;talk" radiova-tags="bbc",BBC Live News [HLS 96]
+https://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio=96000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-sounds-news" radio-endpoint-id="manual-bbc-sounds-news-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;talk" radiova-tags="bbc",BBC Live News [HLS 48]
+https://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio=48000.norewind.m3u8
+#EXTINF:-1 tvg-id="manual-bbc-sounds-news" radio-endpoint-id="manual-bbc-sounds-news-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;talk" radiova-tags="bbc",BBC Live News [HLS 128]
+https://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio=128000.norewind.m3u8
 #EXTINF:-1 tvg-id="manual-bbc-radio-fourfm" radio-endpoint-id="manual-bbc-radio-fourfm-hls-128" radio-codec="hls" radio-bitrate="128" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;talk" radiova-tags="bbc",BBC Radio 4 [HLS 128]
 https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=128000.norewind.m3u8
 #EXTINF:-1 tvg-id="manual-bbc-radio-fourfm" radio-endpoint-id="manual-bbc-radio-fourfm-hls-48" radio-codec="hls" radio-bitrate="48" group-title="en" tvg-country="GB" tvg-language="en" radiova-category="news;talk" radiova-tags="bbc",BBC Radio 4 [HLS 48]

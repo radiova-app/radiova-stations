@@ -1,5 +1,122 @@
 [
   {
+    "id": "manual-bbc-radio-one",
+    "name": "BBC Radio 1",
+    "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=96000.norewind.m3u8",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-bbc-radio-one-hls-96",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "manual-bbc-radio-two",
+    "name": "BBC Radio 2",
+    "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio=96000.norewind.m3u8",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-bbc-radio-two-hls-96",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "manual-bbc-radio-three",
+    "name": "BBC Radio 3",
+    "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=96000.norewind.m3u8",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-bbc-radio-three-hls-96",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "manual-bbc-radio-four-extra",
+    "name": "BBC Radio 4 Extra",
+    "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio=96000.norewind.m3u8",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-bbc-radio-four-extra-hls-96",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "manual-bbc-radio-five-live",
+    "name": "BBC Radio 5 Live",
+    "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio=96000.norewind.m3u8",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-bbc-radio-five-live-hls-96",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "manual-bbc-6music",
+    "name": "BBC Radio 6 Music",
+    "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio=96000.norewind.m3u8",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-bbc-6music-hls-96",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "manual-bbc-asian-network",
+    "name": "BBC Asian Network",
+    "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio=96000.norewind.m3u8",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-bbc-asian-network-hls-96",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "manual-bbc-sounds-news",
+    "name": "BBC Live News",
+    "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio=96000.norewind.m3u8",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-bbc-sounds-news-hls-96",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "en"
+    ]
+  },
+  {
+    "id": "manual-bbc-radio-cymru",
+    "name": "BBC Radio Cymru",
+    "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio=96000.norewind.m3u8",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-bbc-radio-cymru-hls-96",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "cy"
+    ]
+  },
+  {
     "id": "manual-bbc-radio-fourfm",
     "name": "BBC Radio 4",
     "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=128000.norewind.m3u8",

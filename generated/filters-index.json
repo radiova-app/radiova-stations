@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "stations": 730,
+  "stations": 739,
   "languages": [
     {
       "id": "en",
-      "count": 260
+      "count": 268
     },
     {
       "id": "uk",
@@ -13,6 +13,10 @@
     {
       "id": "de",
       "count": 149
+    },
+    {
+      "id": "cy",
+      "count": 1
     }
   ],
   "countries": [
@@ -30,7 +34,7 @@
     },
     {
       "id": "GB",
-      "count": 49
+      "count": 58
     },
     {
       "id": "CA",
@@ -52,10 +56,38 @@
     },
     {
       "id": "talk",
-      "count": 3
+      "count": 8
+    },
+    {
+      "id": "music",
+      "count": 6
     },
     {
       "id": "news",
+      "count": 3
+    },
+    {
+      "id": "alternative",
+      "count": 1
+    },
+    {
+      "id": "classical",
+      "count": 1
+    },
+    {
+      "id": "comedy",
+      "count": 1
+    },
+    {
+      "id": "drama",
+      "count": 1
+    },
+    {
+      "id": "pop",
+      "count": 1
+    },
+    {
+      "id": "sports",
       "count": 1
     }
   ],
@@ -69,16 +101,16 @@
       "count": 34
     },
     {
+      "id": "bbc",
+      "count": 10
+    },
+    {
       "id": "bbn",
       "count": 2
     },
     {
       "id": "christian",
       "count": 2
-    },
-    {
-      "id": "bbc",
-      "count": 1
     }
   ],
   "codecs": [
@@ -92,7 +124,7 @@
     },
     {
       "id": "hls",
-      "count": 24
+      "count": 33
     }
   ]
 }

@@ -58,6 +58,502 @@
           }
         }
       ]
+    },
+    {
+      "id": "manual-bbc-radio-one",
+      "name": "BBC Radio 1",
+      "countryCode": "GB",
+      "languageCodes": [
+        "en"
+      ],
+      "genres": [
+        "pop",
+        "music"
+      ],
+      "tags": [
+        "manual",
+        "bbc"
+      ],
+      "enabled": true,
+      "endpoints": [
+        {
+          "id": "manual-bbc-radio-one-hls-96",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=96000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 96,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 1"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-one-hls-48",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=48000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 48,
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 1"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-one-hls-128",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=128000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 128,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-bbc-radio-two",
+      "name": "BBC Radio 2",
+      "countryCode": "GB",
+      "languageCodes": [
+        "en"
+      ],
+      "genres": [
+        "music"
+      ],
+      "tags": [
+        "manual",
+        "bbc"
+      ],
+      "enabled": true,
+      "endpoints": [
+        {
+          "id": "manual-bbc-radio-two-hls-96",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio=96000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 96,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 2"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-two-hls-48",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio=48000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 48,
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 2"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-two-hls-128",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio=128000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 128,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-bbc-radio-three",
+      "name": "BBC Radio 3",
+      "countryCode": "GB",
+      "languageCodes": [
+        "en"
+      ],
+      "genres": [
+        "classical",
+        "music"
+      ],
+      "tags": [
+        "manual",
+        "bbc"
+      ],
+      "enabled": true,
+      "endpoints": [
+        {
+          "id": "manual-bbc-radio-three-hls-96",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=96000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 96,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 3"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-three-hls-48",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=48000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 48,
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 3"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-three-hls-128",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=128000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 128,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 3"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-bbc-radio-four-extra",
+      "name": "BBC Radio 4 Extra",
+      "countryCode": "GB",
+      "languageCodes": [
+        "en"
+      ],
+      "genres": [
+        "drama",
+        "comedy",
+        "talk"
+      ],
+      "tags": [
+        "manual",
+        "bbc"
+      ],
+      "enabled": true,
+      "endpoints": [
+        {
+          "id": "manual-bbc-radio-four-extra-hls-96",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio=96000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 96,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 4 Extra"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-four-extra-hls-48",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio=48000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 48,
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 4 Extra"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-four-extra-hls-128",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio=128000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 128,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 4 Extra"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-bbc-radio-five-live",
+      "name": "BBC Radio 5 Live",
+      "countryCode": "GB",
+      "languageCodes": [
+        "en"
+      ],
+      "genres": [
+        "news",
+        "sports",
+        "talk"
+      ],
+      "tags": [
+        "manual",
+        "bbc"
+      ],
+      "enabled": true,
+      "endpoints": [
+        {
+          "id": "manual-bbc-radio-five-live-hls-96",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio=96000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 96,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 5 Live"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-five-live-hls-48",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio=48000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 48,
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 5 Live"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-five-live-hls-128",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio=128000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 128,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 5 Live"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-bbc-6music",
+      "name": "BBC Radio 6 Music",
+      "countryCode": "GB",
+      "languageCodes": [
+        "en"
+      ],
+      "genres": [
+        "alternative",
+        "music"
+      ],
+      "tags": [
+        "manual",
+        "bbc"
+      ],
+      "enabled": true,
+      "endpoints": [
+        {
+          "id": "manual-bbc-6music-hls-96",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio=96000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 96,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 6 Music"
+          }
+        },
+        {
+          "id": "manual-bbc-6music-hls-48",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio=48000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 48,
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 6 Music"
+          }
+        },
+        {
+          "id": "manual-bbc-6music-hls-128",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio=128000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 128,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio 6 Music"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-bbc-asian-network",
+      "name": "BBC Asian Network",
+      "countryCode": "GB",
+      "languageCodes": [
+        "en"
+      ],
+      "genres": [
+        "music",
+        "talk"
+      ],
+      "tags": [
+        "manual",
+        "bbc"
+      ],
+      "enabled": true,
+      "endpoints": [
+        {
+          "id": "manual-bbc-asian-network-hls-96",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio=96000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 96,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Asian Network"
+          }
+        },
+        {
+          "id": "manual-bbc-asian-network-hls-48",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio=48000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 48,
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Asian Network"
+          }
+        },
+        {
+          "id": "manual-bbc-asian-network-hls-128",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio=128000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 128,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Asian Network"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-bbc-sounds-news",
+      "name": "BBC Live News",
+      "countryCode": "GB",
+      "languageCodes": [
+        "en"
+      ],
+      "genres": [
+        "news",
+        "talk"
+      ],
+      "tags": [
+        "manual",
+        "bbc"
+      ],
+      "enabled": true,
+      "endpoints": [
+        {
+          "id": "manual-bbc-sounds-news-hls-96",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio=96000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 96,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Live News"
+          }
+        },
+        {
+          "id": "manual-bbc-sounds-news-hls-48",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio=48000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 48,
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Live News"
+          }
+        },
+        {
+          "id": "manual-bbc-sounds-news-hls-128",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_53367543/live/ww/bbc_sounds_news/bbc_sounds_news.isml/bbc_sounds_news-audio=128000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 128,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Live News"
+          }
+        }
+      ]
+    },
+    {
+      "id": "manual-bbc-radio-cymru",
+      "name": "BBC Radio Cymru",
+      "countryCode": "GB",
+      "languageCodes": [
+        "cy"
+      ],
+      "genres": [
+        "music",
+        "talk"
+      ],
+      "tags": [
+        "manual",
+        "bbc"
+      ],
+      "enabled": true,
+      "endpoints": [
+        {
+          "id": "manual-bbc-radio-cymru-hls-96",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio=96000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 96,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio Cymru"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-cymru-hls-48",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio=48000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 48,
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio Cymru"
+          }
+        },
+        {
+          "id": "manual-bbc-radio-cymru-hls-128",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_24792333/live/ww/bbc_radio_cymru/bbc_radio_cymru.isml/bbc_radio_cymru-audio=128000.norewind.m3u8",
+          "codec": "hls",
+          "bitrateKbps": 128,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "BBC Radio Cymru"
+          }
+        }
+      ]
     }
   ]
 }
