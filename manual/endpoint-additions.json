@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "additions": [
+    {
+      "stationId": "st-kiss-fm-edm-ukraine-uk-a9c2b6a74712329b",
+      "url": "https://online.kissfm.ua/KissFM",
+      "evidence": [
+        {
+          "rule": "stream-metadata",
+          "detail": "Broadcaster stream HTTP 200; ICY name Kiss FM; MP3 128 kbps; live audio bytes received 2026-12-14."
+        }
+      ]
+    },
+    {
+      "stationId": "st-kiss-fm-edm-ukraine-uk-a9c2b6a74712329b",
+      "url": "https://online.kissfm.ua/KissFM_Live",
+      "evidence": [
+        {
+          "rule": "stream-metadata",
+          "detail": "Broadcaster stream HTTP 200; ICY name Kiss FM; AAC 32 kbps; live audio bytes received 2026-12-14."
+        }
+      ]
+    },
+    {
+      "stationId": "st-kiss-fm-ukrainian-uk-9dbacc3348e68011",
+      "url": "https://online.kissfm.ua/KissFM_Ukr_Live",
+      "evidence": [
+        {
+          "rule": "stream-metadata",
+          "detail": "Broadcaster stream HTTP 200; ICY name Kiss FM Ukrainian; AAC 32 kbps; live audio bytes received 2026-12-14."
+        }
+      ]
+    },
+    {
+      "stationId": "st-kiss-fm-deep-uk-4dc8f56e35ae213c",
+      "url": "https://online.kissfm.ua/KissFM_Deep",
+      "evidence": [
+        {
+          "rule": "stream-metadata",
+          "detail": "Broadcaster stream HTTP 200; ICY name Kiss FM Deep; MP3 128 kbps; live audio bytes received 2026-12-14."
+        }
+      ]
+    },
+    {
+      "stationId": "st-kiss-fm-deep-uk-4dc8f56e35ae213c",
+      "url": "https://online.kissfm.ua/KissFM_Deep_HD",
+      "evidence": [
+        {
+          "rule": "stream-metadata",
+          "detail": "Broadcaster stream HTTP 200; ICY name Kiss FM Deep; MP3 320 kbps; live audio bytes received 2026-12-14."
+        }
+      ]
+    },
+    {
+      "stationId": "st-kiss-fm-deep-uk-4dc8f56e35ae213c",
+      "url": "https://online.kissfm.ua/KissFM_Deep_Live",
+      "evidence": [
+        {
+          "rule": "stream-metadata",
+          "detail": "Broadcaster stream HTTP 200; ICY name Kiss FM Deep; AAC 32 kbps; live audio bytes received 2026-12-14."
+        }
+      ]
+    },
+    {
+      "stationId": "st-kiss-fm-digital-uk-a97f9714d82447b6",
+      "url": "https://online.kissfm.ua/KissFM_Digital",
+      "evidence": [
+        {
+          "rule": "stream-metadata",
+          "detail": "Broadcaster stream HTTP 200; ICY name Kiss FM Digital; MP3 128 kbps; live audio bytes received 2026-12-14."
+        }
+      ]
+    },
+    {
+      "stationId": "st-kiss-fm-digital-uk-a97f9714d82447b6",
+      "url": "https://online.kissfm.ua/KissFM_Digital_HD",
+      "evidence": [
+        {
+          "rule": "stream-metadata",
+          "detail": "Broadcaster stream HTTP 200; ICY name Kiss FM Digital; MP3 320 kbps; live audio bytes received 2026-12-14."
+        }
+      ]
+    },
+    {
+      "stationId": "st-kiss-fm-digital-uk-a97f9714d82447b6",
+      "url": "https://online.kissfm.ua/KissFM_Digital_Live",
+      "evidence": [
+        {
+          "rule": "stream-metadata",
+          "detail": "Broadcaster stream HTTP 200; ICY name Kiss FM Digital; AAC 32 kbps; live audio bytes received 2026-12-14."
+        }
+      ]
+    }
+  ]
+}

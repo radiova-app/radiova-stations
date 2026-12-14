@@ -554,6 +554,72 @@
           }
         }
       ]
+    },
+    {
+      "id": "manual-ur-kultura-kazka",
+      "name": "Українське радіо: Казки",
+      "aliases": [
+        "Radio Kultura Kazka",
+        "Культура Казка",
+        "UA: Казки"
+      ],
+      "countryCode": "UA",
+      "languageCodes": [
+        "uk"
+      ],
+      "genres": [
+        "kids"
+      ],
+      "tags": [
+        "manual",
+        "suspilne",
+        "ukrainian-radio"
+      ],
+      "enabled": true,
+      "notes": {
+        "en": "Digital fairy-tale station of Ukrainian Radio. Three HTTPS streams from the broadcaster."
+      },
+      "endpoints": [
+        {
+          "id": "manual-ur-kultura-kazka-mp3-192",
+          "url": "https://radio.ukr.radio/urkazka-mp3",
+          "codec": "mp3",
+          "bitrateKbps": 192,
+          "priority": 100,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "Radiova curated catalog",
+            "path": "playlists/uk.m3u"
+          }
+        },
+        {
+          "id": "manual-ur-kultura-kazka-mp3-128",
+          "url": "https://radio.ukr.radio/urkazka-mp3-m",
+          "codec": "mp3",
+          "bitrateKbps": 128,
+          "priority": 90,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "Radiova curated catalog",
+            "path": "playlists/uk.m3u"
+          }
+        },
+        {
+          "id": "manual-ur-kultura-kazka-aac-52",
+          "url": "https://radio.ukr.radio/urkazka-aacplus",
+          "codec": "aac",
+          "bitrateKbps": 52,
+          "priority": 80,
+          "enabled": true,
+          "source": {
+            "type": "manual",
+            "label": "Radiova curated catalog",
+            "path": "playlists/uk.m3u"
+          }
+        }
+      ]
     }
   ]
 }

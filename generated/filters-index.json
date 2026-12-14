@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "stations": 739,
+  "stations": 740,
   "languages": [
     {
       "id": "en",
@@ -8,7 +8,7 @@
     },
     {
       "id": "uk",
-      "count": 240
+      "count": 241
     },
     {
       "id": "de",
@@ -22,7 +22,7 @@
   "countries": [
     {
       "id": "UA",
-      "count": 238
+      "count": 239
     },
     {
       "id": "DE",
@@ -83,6 +83,10 @@
       "count": 1
     },
     {
+      "id": "kids",
+      "count": 1
+    },
+    {
       "id": "pop",
       "count": 1
     },
@@ -111,16 +115,24 @@
     {
       "id": "christian",
       "count": 2
+    },
+    {
+      "id": "suspilne",
+      "count": 1
+    },
+    {
+      "id": "ukrainian-radio",
+      "count": 1
     }
   ],
   "codecs": [
     {
       "id": "mp3",
-      "count": 535
+      "count": 536
     },
     {
       "id": "aac",
-      "count": 162
+      "count": 167
     },
     {
       "id": "hls",

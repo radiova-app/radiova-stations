@@ -1,4 +1,10 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="manual-ur-kultura-kazka" radio-endpoint-id="manual-ur-kultura-kazka-mp3-192" radio-codec="mp3" radio-bitrate="192" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-category="kids" radiova-tags="suspilne;ukrainian-radio",Українське радіо: Казки [MP3 192]
+https://radio.ukr.radio/urkazka-mp3
+#EXTINF:-1 tvg-id="manual-ur-kultura-kazka" radio-endpoint-id="manual-ur-kultura-kazka-mp3-128" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-category="kids" radiova-tags="suspilne;ukrainian-radio",Українське радіо: Казки [MP3 128]
+https://radio.ukr.radio/urkazka-mp3-m
+#EXTINF:-1 tvg-id="manual-ur-kultura-kazka" radio-endpoint-id="manual-ur-kultura-kazka-aac-52" radio-codec="aac" radio-bitrate="52" group-title="uk" tvg-country="UA" tvg-language="uk" radiova-category="kids" radiova-tags="suspilne;ukrainian-radio",Українське радіо: Казки [AAC 52]
+https://radio.ukr.radio/urkazka-aacplus
 #EXTINF:-1 tvg-id="st-1-fm-amsterdam-trance-uk-569304880ba5d086" radio-endpoint-id="ep-ee2825b4eb3defb2" radio-codec="mp3" radio-bitrate="256" group-title="uk" tvg-country="UA" tvg-language="uk",1.FM - Amsterdam Trance [MP3 256]
 https://strm112.1.fm/atr_mobile_mp3
 #EXTINF:-1 tvg-id="st-1-uk-b88f4ca8ce99f1d7" radio-endpoint-id="ep-c72d50c471486c67" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",1] Авторадіо [MP3 128]
@@ -651,3 +657,21 @@ http://195.234.148.51:8000/stream.mp3?18
 http://195.234.148.51:8000/stream
 #EXTINF:-1 tvg-id="st-zhytomyrska-hvylia-ukraine-zhytomyr-uk-d2992d3d1b453f5b" radio-endpoint-id="ep-ef13c6f9f7d82f25" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Zhytomyrska Hvylia - Ukraine - Zhytomyr [MP3 128]
 https://radio.ukr.radio/ur1-zt-mp3-m
+#EXTINF:-1 tvg-id="st-kiss-fm-edm-ukraine-uk-a9c2b6a74712329b" radio-endpoint-id="ep-9f77b9822a1e9030" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM [MP3 128]
+https://online.kissfm.ua/KissFM
+#EXTINF:-1 tvg-id="st-kiss-fm-edm-ukraine-uk-a9c2b6a74712329b" radio-endpoint-id="ep-fe89b2781b390b52" radio-codec="aac" radio-bitrate="32" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM [AAC 32]
+https://online.kissfm.ua/KissFM_Live
+#EXTINF:-1 tvg-id="st-kiss-fm-ukrainian-uk-9dbacc3348e68011" radio-endpoint-id="ep-2fd5a60e52d4934c" radio-codec="aac" radio-bitrate="32" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Ukrainian [AAC 32]
+https://online.kissfm.ua/KissFM_Ukr_Live
+#EXTINF:-1 tvg-id="st-kiss-fm-deep-uk-4dc8f56e35ae213c" radio-endpoint-id="ep-39822f8b153ecee1" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Deep [MP3 128]
+https://online.kissfm.ua/KissFM_Deep
+#EXTINF:-1 tvg-id="st-kiss-fm-deep-uk-4dc8f56e35ae213c" radio-endpoint-id="ep-a9b3300d6f93c8de" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Deep [MP3 320]
+https://online.kissfm.ua/KissFM_Deep_HD
+#EXTINF:-1 tvg-id="st-kiss-fm-deep-uk-4dc8f56e35ae213c" radio-endpoint-id="ep-559d2d1f30b5ca38" radio-codec="aac" radio-bitrate="32" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Deep [AAC 32]
+https://online.kissfm.ua/KissFM_Deep_Live
+#EXTINF:-1 tvg-id="st-kiss-fm-digital-uk-a97f9714d82447b6" radio-endpoint-id="ep-cfb54c7a9fc39837" radio-codec="mp3" radio-bitrate="128" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Digital [MP3 128]
+https://online.kissfm.ua/KissFM_Digital
+#EXTINF:-1 tvg-id="st-kiss-fm-digital-uk-a97f9714d82447b6" radio-endpoint-id="ep-0835b40631f6a514" radio-codec="mp3" radio-bitrate="320" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Digital [MP3 320]
+https://online.kissfm.ua/KissFM_Digital_HD
+#EXTINF:-1 tvg-id="st-kiss-fm-digital-uk-a97f9714d82447b6" radio-endpoint-id="ep-d744289bd41a76b4" radio-codec="aac" radio-bitrate="32" group-title="uk" tvg-country="UA" tvg-language="uk",Kiss FM Digital [AAC 32]
+https://online.kissfm.ua/KissFM_Digital_Live

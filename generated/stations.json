@@ -1,5 +1,18 @@
 [
   {
+    "id": "manual-ur-kultura-kazka",
+    "name": "Українське радіо: Казки",
+    "streamUrl": "https://radio.ukr.radio/urkazka-mp3",
+    "sourceId": "m3u-radio-music-playlists",
+    "sourcePath": "manual/stations.json",
+    "sourceEntryId": "manual-ur-kultura-kazka-mp3-192",
+    "verified": true,
+    "enabled": true,
+    "languageCodes": [
+      "uk"
+    ]
+  },
+  {
     "id": "manual-bbc-radio-one",
     "name": "BBC Radio 1",
     "streamUrl": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=96000.norewind.m3u8",
