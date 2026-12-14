@@ -10,7 +10,8 @@
     "enabled": true,
     "languageCodes": [
       "uk"
-    ]
+    ],
+    "logo": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kazky.png"
   },
   {
     "id": "manual-bbc-radio-one",
@@ -8154,7 +8155,8 @@
     "enabled": true,
     "languageCodes": [
       "uk"
-    ]
+    ],
+    "logo": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-deep.png"
   },
   {
     "id": "st-kiss-fm-digital-uk-a97f9714d82447b6",
@@ -8167,7 +8169,8 @@
     "enabled": true,
     "languageCodes": [
       "uk"
-    ]
+    ],
+    "logo": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-digital.png"
   },
   {
     "id": "st-kiss-fm-edm-ukraine-uk-a9c2b6a74712329b",
@@ -8180,7 +8183,8 @@
     "enabled": true,
     "languageCodes": [
       "uk"
-    ]
+    ],
+    "logo": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-main.png"
   },
   {
     "id": "st-kiss-fm-ukraine-hd-uk-4b0bc48d316910d9",
@@ -8206,7 +8210,8 @@
     "enabled": true,
     "languageCodes": [
       "uk"
-    ]
+    ],
+    "logo": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-ukrainian.png"
   },
   {
     "id": "st-klassik-by-rautemusik-rm-fm-de-53b9c70d3a5515fa",

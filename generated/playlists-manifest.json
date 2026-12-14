@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T01:05:51.526Z",
+  "generatedAt": "2026-12-14T01:15:05.490Z",
   "source": "manual+automatic",
   "playlists": [
     {
       "path": "playlists/all.m3u",
       "stationCount": 784,
       "endpointCount": 971,
-      "sha256": "f7ce8f7f0c33790a2f0f32d3ef44660a2845c5678fbd9846139016934f4fa8b8",
-      "generatedAt": "2026-12-14T01:05:51.526Z",
+      "sha256": "3c7d8bea576fc9612c134e425d5316fcacb7bcc775ed8b8f1e5c2f08fd365466",
+      "generatedAt": "2026-12-14T01:15:05.490Z",
       "source": "manual+automatic"
     },
     {
@@ -39,8 +39,8 @@
       "path": "playlists/uk.m3u",
       "stationCount": 247,
       "endpointCount": 338,
-      "sha256": "2804fea0a40986297b19e5fe53af2f3a75e832f961a9ab87e21fd32301b840a0",
-      "generatedAt": "2026-12-14T01:05:51.526Z",
+      "sha256": "9058fae78184215cb542609dd5a8a6b72e2f8287c53bdd4dd1b165ad0d39a134",
+      "generatedAt": "2026-12-14T01:15:05.490Z",
       "source": "manual+automatic"
     }
   ]

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "logos": [
+    {
+      "stationId": "manual-ur-kultura-kazka",
+      "url": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kazky.png",
+      "source": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kazky.png",
+      "evidence": "Original Radiova artwork for this station; no broadcaster logo reproduced.",
+      "rightsBasis": "Original geometric artwork created for Radiova at the project owner request.",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "stationId": "st-kiss-fm-edm-ukraine-uk-a9c2b6a74712329b",
+      "url": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-main.png",
+      "source": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-main.png",
+      "evidence": "Original Radiova artwork for this station; no broadcaster logo reproduced.",
+      "rightsBasis": "Original geometric artwork created for Radiova at the project owner request.",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "stationId": "st-kiss-fm-ukrainian-uk-9dbacc3348e68011",
+      "url": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-ukrainian.png",
+      "source": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-ukrainian.png",
+      "evidence": "Original Radiova artwork for this station; no broadcaster logo reproduced.",
+      "rightsBasis": "Original geometric artwork created for Radiova at the project owner request.",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "stationId": "st-kiss-fm-deep-uk-4dc8f56e35ae213c",
+      "url": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-deep.png",
+      "source": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-deep.png",
+      "evidence": "Original Radiova artwork for this station; no broadcaster logo reproduced.",
+      "rightsBasis": "Original geometric artwork created for Radiova at the project owner request.",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "stationId": "st-kiss-fm-digital-uk-a97f9714d82447b6",
+      "url": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-digital.png",
+      "source": "https://raw.githubusercontent.com/radiova-app/radiova-stations/master/assets/station-icons/kiss-digital.png",
+      "evidence": "Original Radiova artwork for this station; no broadcaster logo reproduced.",
+      "rightsBasis": "Original geometric artwork created for Radiova at the project owner request.",
+      "reviewedAt": "2026-12-14"
+    }
+  ]
+}
